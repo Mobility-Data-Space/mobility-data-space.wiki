@@ -4,7 +4,7 @@ In these documents several abbreviations and technical component names are used.
 
 # Access to the Mobility Data Space 
 After the contract signing you get access to the Mobility Data Space in simple steps (estimated time for the test implementation is about one hour).
-![Process of accessing Mobility Data Space](https://user-images.githubusercontent.com/91048868/186435553-555b4180-ef54-4c80-9574-9050105d3feb.jpg" Process of accessing Mobility Data Space")
+![Process of accessing Mobility Data Space]("https://user-images.githubusercontent.com/91048868/186435553-555b4180-ef54-4c80-9574-9050105d3feb.jpg" Process of accessing Mobility Data Space")
 
 
 1. **Connector Certificate**  
