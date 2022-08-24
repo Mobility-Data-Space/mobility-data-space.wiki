@@ -3,10 +3,9 @@ The overview of the Mobility Data Space with explanations about component functi
 
 In these documents several abbreviations and technical component names are used. Please see the official [glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md) of International Data Spaces for further explanation or [Reference Architecture Model](https://github.com/International-Data-Spaces-Association/IDS-RAM_4_0) for detailed explanation.
 
-
 # Access to the Mobility Data Space 
 After the contract signing you get access to the Mobility Data Space in simple steps (estimated time for the test implementation is about one hour).
-![Process of accessing Mobility Data Space](https://user-images.githubusercontent.com/91048868/178003112-5814af5e-8927-4b52-8411-c6ddda2eda3b.jpg "Process of accessing Mobility Data Space")
+![Process of accessing Mobility Data Space](https://user-images.githubusercontent.com/91048868/186435553-555b4180-ef54-4c80-9574-9050105d3feb.jpg" Process of accessing Mobility Data Space")
 
 
 1. **Connector Certificate**  
