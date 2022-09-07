@@ -55,6 +55,11 @@ Transport Mode is optional and represented as enumeration.
 * Water
 * Air
 
+## Data Model
+Data Model is optional and represented as free string (e.g. DATEX II).
+
+## Georeference Method
+Georeference Method is optional and represented as free string (e.g. Open-LR).
 
 # Need for adjustments
 If you need additional attributes or expansion of the existing enumerations to better describe your data offering, please send your feedback to us or sign up to participate in technical working groups. The intent of the MDS is to further develop the data space in collaboration with participants.
