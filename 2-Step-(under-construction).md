@@ -77,5 +77,5 @@ Use [Postman](https://www.postman.com) and import collection located at `resourc
 To test Broker functionality, simply execute steps
 1. `Publish Asset 1`
 2. `Publish Policy 1`
-3. `Publish ContractDefinition 1`: You will see a notification about registering resource at broker, which will then be reflected at the[ MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/).https://catalog.test.mobility-dataspace.eu/
+3. `Publish ContractDefinition 1`: You will see a notification about registering resource at broker, which will then be reflected at the[ MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/).
 4. `Delete ContractDefinition 1`: You will see a notification about unregistering the resource at broker.
