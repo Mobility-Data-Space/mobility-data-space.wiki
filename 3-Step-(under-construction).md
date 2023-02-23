@@ -37,6 +37,11 @@
 
 <img src="https://user-images.githubusercontent.com/91048868/220883931-f82e3cb7-fad1-406e-b266-2d93e0fda78a.jpg" width=800>
 
+Congratulations! You have just defined your first MDS asset!
+
+<img src="https://user-images.githubusercontent.com/91048868/220886168-fbb16ca9-84dd-43f6-9d58-45afe0dbdb98.jpg" width=800>
+
+
 
 
     
