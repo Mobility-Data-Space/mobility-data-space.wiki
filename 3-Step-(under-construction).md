@@ -1,6 +1,6 @@
 # Data offering
 
-1. To offer data you need to define the data asset first. Go to `Assets` and click on `Create asset` 
+1. To offer data you need to define the data asset first. Open the `Assets` tab and click on `Create asset` 
 
 <img src="https://user-images.githubusercontent.com/91048868/220877676-23649b3b-a1df-44aa-bc44-087ec3c5094b.jpg" width=800>
 
@@ -41,7 +41,7 @@ Congratulations! You have just defined your first MDS asset!
 
 <img src="https://user-images.githubusercontent.com/91048868/220886168-fbb16ca9-84dd-43f6-9d58-45afe0dbdb98.jpg" width=800>
 
-6. Create a new usage policy pattern or select an already existing one. The following usage policies are currently implemented:
+6. Create a new usage policy pattern or select an already existing one using the `Policies` tab. The following usage policies are currently implemented:
      *   Connector restricted usage: Your data offer can be consumed only through connectors you have whitelisted.
      *   Time period restricted : Your data offer can be consumed within the given time range only.
      *   Always free: free access.
@@ -50,10 +50,14 @@ Congratulations! You have just defined your first MDS asset!
 
 <img src="https://user-images.githubusercontent.com/91048868/220887860-cc820b1c-8fe8-44e7-b82f-54d0b51fb039.jpg" width=800>
 
-7. Create a contract offer.
+7. Create a contract offer using the `Contract Definitions` tab. Choose an unique Id for your contract offer and select already defined policies and data asset(s).
 
+<img src="https://user-images.githubusercontent.com/91048868/220903137-d449af98-35db-4633-8cd0-1a37a1ca3e97.jpg" width=800>
 
+<img src="https://user-images.githubusercontent.com/91048868/220903927-00e947a3-4ba6-47ec-9d25-d39756fa3706.jpg" width=800>
 
+8. Great! Now your asset should be visible in the MDS Catalog (Broker). Use your asset name or keywords for search.
 
-    
+<img src="https://user-images.githubusercontent.com/91048868/220903589-5dbe8509-8c46-4ebf-b728-904d848cfc4a.jpg" width=800>
+  
 # Data consumption
