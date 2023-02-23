@@ -18,14 +18,14 @@ Clearing House, Broker and DAPS environment variables are pointing to the test e
 2. Customize `docker-compose.yaml` to your needs.
    * set the name of the connector as `EDC_CONNECTOR_NAME`
    * set the description of the connector as `EDC_IDS_DESCRIPTION`
-   * set the domain of the connector as `EDC_HOSTNAME`. Please be aware, that this attribute is aligned with the domain in [your sertificate](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/1.-Step-(Connector-Certificate)#mds-test-environment)  
+   * set the domain of the connector as `EDC_HOSTNAME`. Please be aware, that this attribute is aligned with the domain in [your certificate](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/1.-Step-(Connector-Certificate)#mds-test-environment)  
    * set the curator of the connector (i.e. the company, which owns data offerings) as URL as `EDC_IDS_CURATOR` 
    * if needed set the maintainer (i.e. the company, which publishes data offerings) of the connector as URL as `EDC_IDS_MAINTAINER`
 
 3. Configure the certificate. For this you need a jks certificate and a SKI:AKI combination
    * Make sure you're on Linux or on a bash console (e.g. WSL or Git Bash) and have openssl and keytool installed
    * Navigate in the console to the resources/docs directory
-   * Run the script `./get_client.sh [filepath].p12 [password]` and substitute [filepath] to the p12 certificate filepath and [password] to the certificate password (default: password). Please be aware that you are usung the p12 certificate issued for the MDS **test** environment.
+   * Run the script `./get_client.sh [filepath].p12 [password]` and substitute [filepath] to the p12 certificate filepath and [password] to the certificate password (default: password). Please be aware that you are using the p12 certificate issued for the MDS **test** environment.
    *  The jks file will be generated in the same folder as your p12 file and the SKI/AKI combination is printed out in the console. 
    *  Copy the SKI:AKI combination to the variable `EDC_OAUTH_CLIENT_ID` in the `docker-compose.yaml` (optionally also save it to your password manager)
    *  Check that the jks file is in the folder defined in the variable `EDC_KEYSTORE` (default: `resources/vault/edc/`) The path and keystore name can be changed if needed.
@@ -62,23 +62,23 @@ Unfortunately the Eclipse Dataspace Connector Core is currently not compatible w
 - standardLicense: "asset:prop:standardLicense"
 - endpointDocumentation: "asset:prop:endpointDocumentation"
 
-MDS-specific properties:
+MDS-specific attributes:
 - dataCategory: 'http://w3id.org/mds#dataCategory'
 - dataSubcategory: 'http://w3id.org/mds#dataSubcategory'
 - dataModel: 'http://w3id.org/mds#dataModel'
 - geoReferenceMethod: 'http://w3id.org/mds#geoReferenceMethod'
 - transportMode: 'http://w3id.org/mds#transportMode'
   ```
-For an example of how the API calls are to be made, see the postman collection, where examples of the properties are also shown.
+For the example of how the API calls are to be made, see the postman collection, where examples of the attributes are also shown.
 
 ### Postman collection
 Use [Postman](https://www.postman.com) and import the collection located at `resources/docs/postman_collection.json`. Depending on your configuration changes, you need to adjust variables on collection` MDV > Variables > Current Value`. Please note, that `api_key` needs to be aligned with `EDC_API_AUTH_KEY` in the `docker-compose.yaml`
 <br><br>
-To test Broker functionality, simply execute the following steps
+To test the Broker functionalities, simply execute the following steps
 1. `Publish Asset 1`
 2. `Publish Policy 1`
-3. `Publish ContractDefinition 1`: You will see a notification about registering resource at broker, which will then be reflected at the [MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/).
-4. `Delete ContractDefinition 1`: You will see a notification about unregistering the resource at broker.
+3. `Publish ContractDefinition 1`: You will see a notification about registering resource at the Broker, which will then be reflected at the [MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/).
+4. `Delete ContractDefinition 1`: You will see a notification about unregistering the resource at the Broker.
 
 # MDS Productive environment
 
