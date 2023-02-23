@@ -89,3 +89,5 @@ Change following environment variables in the `docker-compose.yaml` file.
     EDC_OAUTH_PROVIDER_JWKS_URL: https://daps.mobility-dataspace.eu/jwks.json
   ```
 Now they are pointing to the MDS productive environment. Then follow the steps described above. At step 3 please be aware that you are usung the p12 certificate issued for the MDS **productive** environment.
+
+**Please do not use the MDS Productive Catalog for test purposes!**
