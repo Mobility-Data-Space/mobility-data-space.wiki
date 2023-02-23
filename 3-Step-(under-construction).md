@@ -41,6 +41,19 @@ Congratulations! You have just defined your first MDS asset!
 
 <img src="https://user-images.githubusercontent.com/91048868/220886168-fbb16ca9-84dd-43f6-9d58-45afe0dbdb98.jpg" width=800>
 
+6. Create a new usage policy pattern or select an already existing one. 
+
+<img src="https://user-images.githubusercontent.com/91048868/220887767-15e77dad-e199-41f2-b963-0d41e0b99dba.jpg" width=800>
+
+The following usage policies are currently implemented:
+     *   Connector restricted usage: Your data offer can be consumed only through connectors you have whitelisted.
+     *   Time period restricted : Your data offer can be consumed within the given time range only.
+     *   Always free: free access.
+
+<img src="https://user-images.githubusercontent.com/91048868/220887860-cc820b1c-8fe8-44e7-b82f-54d0b51fb039.jpg" width=800>
+
+7. Create a contract offer.
+
 
 
 
