@@ -37,7 +37,7 @@ Clearing House, Broker and DAPS environment variables are pointing to the test e
 
 ![1](https://user-images.githubusercontent.com/91048868/220661900-2f3b5023-c2e7-45db-b7e5-a057db9c9725.jpg)
 
-Congratulations! You are now running the MDS vesrion of the EDC connector. Please check the [MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/connector). Your connector shall be visible at the broker.
+Congratulations! You are now running the MDS version of the EDC connector. Please check the [MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/connector). Your connector shall be visible at the broker.
 
 ## Further information
 
