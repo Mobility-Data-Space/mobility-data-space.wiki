@@ -33,7 +33,7 @@ Clearing House, Broker and DAPS environment variables are pointing to the test e
 4. Start the docker.
    *  Login into GitHub Container Registry (GHCR): `$ docker login ghcr.io` You can also login using [a GitHub token](https://github.com/settings/tokens): `echo [token] | docker login ghcr.io -u [username] --password-stdin ` 
    *  Start via `$ docker compose up` in the docker-compose file folder
-   *  Open the MDS EDC Frontend (in case of a local deployment by default under [localhost:11000/dashboard](localhost:11000/dashboard))
+   *  Open the MDS EDC Frontend (in case of a local deployment by default under localhost:11000/dashboard)
 
 ![1](https://user-images.githubusercontent.com/91048868/220661900-2f3b5023-c2e7-45db-b7e5-a057db9c9725.jpg)
 
