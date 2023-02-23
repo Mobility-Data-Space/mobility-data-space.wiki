@@ -90,4 +90,4 @@ Change following environment variables in the `docker-compose.yaml` file.
   ```
 Now they are pointing to the MDS productive environment. Then follow the steps described above. At step 3 please be aware that you are usung the p12 certificate issued for the MDS **productive** environment.
 
-**Please do not use the MDS Productive Catalog for test purposes!**
+**Please do not use the MDS Productive Environment Broker for test purposes!**
