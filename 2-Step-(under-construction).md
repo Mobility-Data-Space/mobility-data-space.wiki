@@ -15,25 +15,24 @@ Clearing House, Broker and DAPS environment variables are pointing to the test e
     EDC_OAUTH_TOKEN_URL: https://daps.test.mobility-dataspace.eu/token
     EDC_OAUTH_PROVIDER_JWKS_URL: https://daps.test.mobility-dataspace.eu/jwks.json
   ```
-2. Customize `docker-compose.yaml` to your needs.
-   * set the name of the connector as `EDC_CONNECTOR_NAME`
-   * set the description of the connector as `EDC_IDS_DESCRIPTION`
+2. Customize [docker-compose.yaml](https://github.com/sovity/edc-extensions/blob/main/docker-compose.yaml) to your needs as described in the repository's [README.md](https://github.com/sovity/edc-extensions/blob/main/README.md). As an excerpt:
+   * set the name and title of the connector to your needs (`EDC_IDS_TITLE` and `EDC_CONNECTOR_NAME`)
+   * set the description of the connector via `EDC_IDS_DESCRIPTION`
    * set the domain of the connector as `EDC_HOSTNAME`. Please be aware, that this attribute is aligned with the domain in [your certificate](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/1.-Step-(Connector-Certificate)#mds-test-environment)  
-   * set the curator of the connector (i.e. the company, which owns data offerings) as URL as `EDC_IDS_CURATOR` 
-   * if needed set the maintainer (i.e. the company, which publishes data offerings) of the connector as URL as `EDC_IDS_MAINTAINER`
+   * set the curator of the connector (i.e. the company, which owns data offerings) as URL via `EDC_IDS_CURATOR`
 
-3. Configure the certificate. For this you need a jks certificate and a SKI:AKI combination
+3. Use your certificate. For this you need a jks certificate and a SKI:AKI combination
    * Make sure you're on Linux or on a bash console (e.g. WSL or Git Bash) and have openssl and keytool installed
    * Navigate in the console to the resources/docs directory
    * Run the script `./get_client.sh [filepath].p12 [password]` and substitute [filepath] to the p12 certificate filepath and [password] to the certificate password (default: password). Please be aware that you are using the p12 certificate issued for the MDS **test** environment.
    *  The jks file will be generated in the same folder as your p12 file and the SKI/AKI combination is printed out in the console. 
-   *  Copy the SKI:AKI combination to the variable `EDC_OAUTH_CLIENT_ID` in the `docker-compose.yaml` (optionally also save it to your password manager)
-   *  Check that the jks file is in the folder defined in the variable `EDC_KEYSTORE` (default: `resources/vault/edc/`) The path and keystore name can be changed if needed.
+   *  Copy the SKI:AKI combination to the variable `EDC_OAUTH_CLIENT_ID` in the `docker-compose.yaml`
+   *  Move the generated jks keystore file into the folder `resources/vault/edc/` and adjust variable `EDC_KEYSTORE` in docker-compose to use the correct file name of your copied jks file.
 
-4. Start the docker.
+4. Start EDC via docker.
    *  Login into GitHub Container Registry (GHCR): `$ docker login ghcr.io` You can also login using [a GitHub token](https://github.com/settings/tokens): `echo [token] | docker login ghcr.io -u [username] --password-stdin ` 
    *  Start via `$ docker compose up` in the docker-compose file folder
-   *  Open the MDS EDC Frontend (in case of a local deployment by default under localhost:11000/dashboard)
+   *  Open the MDS EDC Frontend (in case of a local deployment by default under http://localhost:11000/dashboard)
 
 ![1](https://user-images.githubusercontent.com/91048868/220661900-2f3b5023-c2e7-45db-b7e5-a057db9c9725.jpg)
 
@@ -41,9 +40,9 @@ Congratulations! You are now running the MDS version of the EDC connector. Pleas
 
 ## Further information
 
-### Why can I not use the [Eclipse Dataspace Connector Core](https://github.com/eclipse-edc/Connector)?
+### Why can't I just use [EDC Connector](https://github.com/eclipse-edc/Connector)?
 
-Unfortunately the Eclipse Dataspace Connector Core is currently not compatible with MDS central components (Broker, Clearing House). Therefore we developed extensions which allow an interaction between the EDC and the MDS Broker or the MDS Clearing House. Additionally the MDS EDC Frontend was developed and is part of the package. 
+Unfortunately the Eclipse Dataspace Components Connector is not compatible with MDS central components, i.e. Broker and Clearing House. Therefore, we developed extensions which allow an interaction between the EDC and the MDS Broker or the MDS Clearing House. Additionally, the MDS EDC Frontend provides several enhancements, necessary for MDS interaction (it is also part docker-compose package). 
 
 ### What should the variable EDC_OAUTH_CLIENT_ID look like?
 
@@ -89,6 +88,6 @@ Change following environment variables in the `docker-compose.yaml` file.
     EDC_OAUTH_TOKEN_URL: https://daps.mobility-dataspace.eu/token
     EDC_OAUTH_PROVIDER_JWKS_URL: https://daps.mobility-dataspace.eu/jwks.json
   ```
-Now they are pointing to the MDS productive environment. Then follow the steps described above. At step 3 please be aware that you are usung the p12 certificate issued for the MDS **productive** environment.
+Now they are pointing to the MDS productive environment. Then follow the steps described above. Be aware that you are using the p12 certificate issued for the MDS **productive** environment.
 
 **Please do not use the MDS Productive Environment Broker for test purposes!**

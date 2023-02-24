@@ -25,7 +25,7 @@
 
 <img src="https://user-images.githubusercontent.com/91048868/220881219-894cf275-7d87-417a-9efd-a8e3b859380e.jpg" width=800>
 
-4. Define an external data source you want to offer. You can use a REST-API interface with different authentication types (none, basic auth or API key)
+4. Define a data source you want to offer. You can use a REST-API with different authentication types (none, basic auth or API key)
 
 <img src="https://user-images.githubusercontent.com/91048868/220882894-10b3ad15-d938-45f5-b404-844020bfecc1.jpg" width=800>
 
@@ -42,22 +42,23 @@ Congratulations! You have just defined your first MDS asset!
 <img src="https://user-images.githubusercontent.com/91048868/220886168-fbb16ca9-84dd-43f6-9d58-45afe0dbdb98.jpg" width=800>
 
 6. Create a new usage policy pattern or select an already existing one using the `Policies` tab. The following usage policies are currently implemented:
-     *   Connector restricted usage: Your data offer can be consumed only through connectors you have whitelisted.
-     *   Time period restricted : Your data offer can be consumed within the given time range only.
+     *   Connector restricted usage: Your data offer can be consumed only through connectors you have whitelisted. Be aware that the Connector ID usually equals your Connectors base URL (e.g. https://my-connector.com)
+     *   Time period restricted: Your data offer can be consumed within the given time range only.
      *   Always free: free access.
 
 <img src="https://user-images.githubusercontent.com/91048868/220887767-15e77dad-e199-41f2-b963-0d41e0b99dba.jpg" width=800>
 
 <img src="https://user-images.githubusercontent.com/91048868/220887860-cc820b1c-8fe8-44e7-b82f-54d0b51fb039.jpg" width=800>
 
-7. Create a contract offer using the `Contract Definitions` tab. Choose an unique Id for your contract offer and select already defined policies and data asset(s).
+7. Create a contract offer using the `Contract Definitions` tab. Choose a unique ID for your contract offer and select already defined policies and data asset(s).
 
 <img src="https://user-images.githubusercontent.com/91048868/220903137-d449af98-35db-4633-8cd0-1a37a1ca3e97.jpg" width=800>
 
 <img src="https://user-images.githubusercontent.com/91048868/220903927-00e947a3-4ba6-47ec-9d25-d39756fa3706.jpg" width=800>
 
-8. Great! Now your asset should be visible in the MDS Catalog (Broker). Use your asset name or keywords for search.
+8. Great! Now your asset will be visible in the MDS Catalog (Broker). Use your asset name or keywords for search.
 
 <img src="https://user-images.githubusercontent.com/91048868/220903589-5dbe8509-8c46-4ebf-b728-904d848cfc4a.jpg" width=800>
   
 # Data consumption
+TBD
