@@ -36,3 +36,7 @@ To test the Broker functionalities, simply execute the following steps
 2. `Publish Policy 1`
 3. `Publish ContractDefinition 1`: You will see a notification about registering resource at the Broker, which will then be reflected at the [MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/).
 4. `Delete ContractDefinition 1`: You will see a notification about unregistering the resource at the Broker.
+
+### Can I run a connector locally and consume data from an online connector?
+
+No, it is not possible. Either both connectors should run locally or both connectors should be online to exchange data. 
