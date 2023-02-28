@@ -41,6 +41,6 @@ To test the Broker functionalities, simply execute the following steps
 
 No, it is not possible. Either both connectors should run locally or both connectors should be online to exchange data. 
 
-## Do you have any further questions?
+### Do you have any further questions?
 
 Please don't hesitate to contact us via `support@mobility-dataspace.eu`
