@@ -1,0 +1,38 @@
+### Why can't I just use [EDC Connector](https://github.com/eclipse-edc/Connector)?
+
+Unfortunately the Eclipse Dataspace Components Connector is not compatible with MDS central components, i.e. Broker and Clearing House. Therefore, we developed extensions which allow an interaction between the EDC and the MDS Broker or the MDS Clearing House. Additionally, the MDS EDC Frontend provides several enhancements, necessary for MDS interaction (it is also part docker-compose package). 
+
+### What should the variable EDC_OAUTH_CLIENT_ID look like?
+
+`EDC_OAUTH_CLIENT_ID: 7X:7Y:...:B2:94:keyid:6A:2B:...:28:80`
+
+### Which meta information attributes can be sent to the MDS Broker?
+  ```
+- id: "asset:prop:id"
+- name: "asset:prop:name"
+- contentType: "asset:prop:contenttype"
+- description: "asset:prop:description"
+- version: "asset:prop:version"
+- keywords: "asset:prop:keywords"
+- language: 'asset:prop:language'
+- publisher: "asset:prop:publisher"
+- standardLicense: "asset:prop:standardLicense"
+- endpointDocumentation: "asset:prop:endpointDocumentation"
+
+MDS-specific attributes:
+- dataCategory: 'http://w3id.org/mds#dataCategory'
+- dataSubcategory: 'http://w3id.org/mds#dataSubcategory'
+- dataModel: 'http://w3id.org/mds#dataModel'
+- geoReferenceMethod: 'http://w3id.org/mds#geoReferenceMethod'
+- transportMode: 'http://w3id.org/mds#transportMode'
+  ```
+For the example of how the API calls are to be made, see the postman collection, where examples of the attributes are also shown.
+
+### Postman collection
+Use [Postman](https://www.postman.com) and import the collection located at `resources/docs/postman_collection.json`. Depending on your configuration changes, you need to adjust variables on collection` MDV > Variables > Current Value`. Please note, that `api_key` needs to be aligned with `EDC_API_AUTH_KEY` in the `docker-compose.yaml`
+<br><br>
+To test the Broker functionalities, simply execute the following steps
+1. `Publish Asset 1`
+2. `Publish Policy 1`
+3. `Publish ContractDefinition 1`: You will see a notification about registering resource at the Broker, which will then be reflected at the [MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/).
+4. `Delete ContractDefinition 1`: You will see a notification about unregistering the resource at the Broker.
