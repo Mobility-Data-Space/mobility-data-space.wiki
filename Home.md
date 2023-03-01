@@ -4,7 +4,7 @@ In these documents several abbreviations and technical component names are used.
 
 # Access to the Mobility Data Space 
 After the contract signing you get access to the Mobility Data Space in simple steps (estimated time for the test implementation is about one hour).
-<img src="https://user-images.githubusercontent.com/91048868/221536701-f9515537-0918-415b-bd23-201c0baf1cb7.jpg" alt="Process of accessing Mobility Data Space" width=700>)
+<img src="https://user-images.githubusercontent.com/91048868/221536701-f9515537-0918-415b-bd23-201c0baf1cb7.jpg" alt="Process of accessing Mobility Data Space" width=700>
 
 1. **Connector Certificate**  
 Register your connector to obtain your unique MDS Connector Certificate.
