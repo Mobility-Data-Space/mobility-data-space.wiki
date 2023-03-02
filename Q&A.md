@@ -1,6 +1,6 @@
 ### Why can't I just use [EDC Connector](https://github.com/eclipse-edc/Connector)?
 
-Unfortunately the Eclipse Dataspace Components Connector is not compatible with MDS central components, i.e. Broker and Clearing House. Therefore, we developed extensions which allow an interaction between the EDC and the MDS Broker or the MDS Clearing House. Additionally, the MDS EDC Frontend provides several enhancements, necessary for MDS interaction (it is also part docker-compose package). 
+Unfortunately the Eclipse Dataspace Components Connector is not compatible with MDS central components, i.e. Broker and Clearing House. Therefore, we developed extensions which allow an interaction between the EDC and the MDS Broker or the MDS Clearing House. Additionally, the MDS EDC Frontend provides several enhancements, necessary for MDS interaction (it is also part of docker-compose services). 
 
 ### What should the variable EDC_OAUTH_CLIENT_ID look like?
 
