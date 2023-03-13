@@ -7,6 +7,7 @@ Unfortunately the Eclipse Dataspace Components Connector is not compatible with 
 `EDC_OAUTH_CLIENT_ID: 7X:7Y:...:B2:94:keyid:6A:2B:...:28:80`
 
 ### Which meta information attributes can be sent to the MDS Broker?
+In the following, you find a map how values are mapped from frontend (right hand side) to backend (left hand side). Frontend variables are to be used along with the EDC API (e.g, Postman collection). EDC maps automatically the values to the IDS message format variable names (left hand side).
   ```
 - id: "asset:prop:id"
 - name: "asset:prop:name"
@@ -14,7 +15,7 @@ Unfortunately the Eclipse Dataspace Components Connector is not compatible with 
 - description: "asset:prop:description"
 - version: "asset:prop:version"
 - keywords: "asset:prop:keywords"
-- language: 'asset:prop:language'
+- language: "asset:prop:language"
 - publisher: "asset:prop:publisher"
 - standardLicense: "asset:prop:standardLicense"
 - endpointDocumentation: "asset:prop:endpointDocumentation"
