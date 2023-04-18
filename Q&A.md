@@ -33,7 +33,7 @@ For the example of how the API calls are to be made, see the postman collection,
 Use [Postman](https://www.postman.com) and import the collection located at `docs/postman_collection.json`. Depending on your configuration changes, you need to adjust variables on collection` MDV > Variables > Current Value`. Please note, that `api_key` needs to be aligned with `EDC_API_AUTH_KEY` in the `docker-compose.yaml`
 <br><br>
 To test the Broker functionalities, simply execute the following steps
-1. `1 Create Asset`
+1. `1 Create Asset MDS`
 2. `2 Create Policy`
 3. `3 Create ContractDefinition`: You will see a notification about registering resource at the Broker, which will then be reflected at the [MDS Test Environment Broker](https://catalog.test.mobility-dataspace.eu/).
 4. `Delete ContractDefinition`: You will see a notification about unregistering the resource at the Broker.
