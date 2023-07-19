@@ -7,7 +7,7 @@ After the contract signing you you have choice either to use our Connector as a 
 
 ## Connector as a Service
 
-![CaaS](https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/a1e165f6-ce11-440e-8bf3-7633d899eb58)
+<img src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/a1e165f6-ce11-440e-8bf3-7633d899eb58" alt="CaaS Process" width=700>
 
 1. **Request**  
 Request your CaaS using our order form.
