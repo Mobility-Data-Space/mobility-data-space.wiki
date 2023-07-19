@@ -3,7 +3,24 @@ The overview of the Mobility Data Space with explanations about component functi
 In these documents several abbreviations and technical component names are used. Please see the official [glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md) of International Data Spaces for further explanation or [Reference Architecture Model](https://github.com/International-Data-Spaces-Association/IDS-RAM_4_0) for detailed explanation.
 
 # Access to the Mobility Data Space 
-After the contract signing you get access to the Mobility Data Space in simple steps (estimated time for the test implementation is about one hour).
+After the contract signing you you have choice either to use our Connector as a Service or to install your own connector. In both cases you need to follow three simple steps to get access to the Mobility Data Space.
+
+## Connector as a Service
+
+![CaaS](https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/a1e165f6-ce11-440e-8bf3-7633d899eb58)
+
+1. **Request**  
+Request your CaaS using our order form.
+
+
+2. **Register**  
+Register and set up your profile!
+
+3. **Offering & Consuming data**  
+Congratulations! Now you can offer and/or consume mobility data via the MDS infrastructure.
+
+## Connector on premise
+
 <img src="https://user-images.githubusercontent.com/91048868/221536701-f9515537-0918-415b-bd23-201c0baf1cb7.jpg" alt="Process of accessing Mobility Data Space" width=700>
 
 1. **Connector Certificate**  
