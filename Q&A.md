@@ -42,6 +42,10 @@ To test the Broker functionalities, simply execute the following steps
 
 No, it is not possible. Either both connectors should run locally or both connectors should be online to exchange data. 
 
+### Can I consume data from my own connector?
+
+No, you need two connectors in the same environment to test the provider-consumer chain. However you can use [the permanently available MDS connector](https://catalog.test.mobility-dataspace.eu/connector/connector?id=https%3A%2F%2Fbroker.test.mobility-dataspace.eu%2Fcatalog%2F-958678592) as provider in the test environment.
+
 ### Do you have any further questions?
 
 Please don't hesitate to contact us via `support@mobility-dataspace.eu`
