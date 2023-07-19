@@ -1,6 +1,8 @@
 * [**Home**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
   * [**MDS Architecture Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
-  * **Access to the MDS**
+  * **Connector as a Service**
+    * [**CaaS Guide**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/CaaS-Guide)
+  * **Connector on premise**
     * [**1. Step (Connector Certificate)**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/1.-Step-(Connector-Certificate))
     * [**2. Step (Configuration)**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/2.-Step-(Configuration))
     * [**3. Step (Offering & Consuming data)**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/3.-Step-(Offering-&-Consuming-data))
