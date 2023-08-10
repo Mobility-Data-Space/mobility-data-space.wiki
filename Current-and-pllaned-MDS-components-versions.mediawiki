@@ -1,0 +1,92 @@
+== Current MDS components versions (MDS Release 1.2, 31.08.2023) ==
+
+{| class="wikitable" 
+|-
+! 
+! '''Test environment'''
+! '''Prod environment'''
+|-
+| '''Connector'''
+| EDC Extensions 4.1.0 [1]
+| EDC Extensions 4.1.0
+|-
+| '''Broker'''
+| MDS Broker 1.0.2 <br> catalog.test.mobility-dataspace.eu
+| MDS Broker 1.0.2 <br> catalog.mobility-dataspace.eu
+|-
+| '''DAPS'''
+| MDS DAPS 2.0.0 <br> daps.test.mobility-dataspace.eu
+| MDS DAPS 2.0.0 <br> daps.mobility-dataspace.eu
+|-
+| '''Portal'''
+|    ---
+| Temporary portal <br> registration.mobility-dataspace.eu
+|-
+| '''Clearing House'''
+| Clearing House AISEC <br> clearing.test.mobility-dataspace.eu
+| Clearing House AISEC <br> clearing.mobility-dataspace.eu
+|}
+
+[1] - based on EDC Core Milestone 8
+
+== Planned MDS components versions (MDS Release 1.3, 31.10.2023) ==
+
+{| class="wikitable" 
+|-
+! 
+! '''Test environment'''
+! '''Prod environment'''
+|-
+| '''Connector'''
+| EDC Extensions 4.*.* [1]
+| EDC Extensions 4.*.*
+|-
+| '''Broker'''
+| MDS Broker 1.*.* <br> catalog.test.mobility-dataspace.eu
+| MDS Broker 1.*.* <br> catalog.mobility-dataspace.eu
+|-
+| '''DAPS'''
+| MDS DAPS 2.0.0 <br> daps.test.mobility-dataspace.eu
+| MDS DAPS 2.0.0 <br> daps.mobility-dataspace.eu
+|-
+| '''Portal'''
+|    ---
+| MDS Portal 1.0.0 <br> tbd
+|-
+| '''Clearing House'''
+| Clearing House AISEC <br> clearing.test.mobility-dataspace.eu
+| Clearing House AISEC <br> clearing.mobility-dataspace.eu
+|}
+
+[1] - based on EDC Core Milestone 8
+
+== Planned MDS components versions (MDS Release 2.0, 31.01.2024) ==
+
+{| class="wikitable" 
+|-
+! 
+! '''Test environment'''
+! '''Prod environment'''
+|-
+| '''Connector'''
+| EDC Extensions 5.0.0 [1]
+| EDC Extensions 5.0.0
+|-
+| '''Broker'''
+| MDS Broker 2.*.* <br> catalog.test.mobility-dataspace.eu
+| MDS Broker 2.*.* <br> catalog.mobility-dataspace.eu
+|-
+| '''DAPS'''
+| MDS DAPS 2.0.0 <br> daps.test.mobility-dataspace.eu
+| MDS DAPS 2.0.0 <br> daps.mobility-dataspace.eu
+|-
+| '''Portal'''
+|    ---
+| MDS Portal 1.*.* <br> tbd
+|-
+| '''Clearing House'''
+| MDS Clearing House 1.0.0 <br> clearing.test.mobility-dataspace.eu
+| MDS Clearing House 1.0.0 <br> clearing.mobility-dataspace.eu
+|}
+
+[1] - based on EDC Core 0.2.*
