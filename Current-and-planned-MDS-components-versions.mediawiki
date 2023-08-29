@@ -15,8 +15,8 @@
 | MDS Broker 1.0.2 <br> catalog.mobility-dataspace.eu
 |-
 | '''DAPS'''
-| MDS DAPS 2.0.0 <br> daps.test.mobility-dataspace.eu
-| MDS DAPS 2.0.0 <br> daps.mobility-dataspace.eu
+| MDS DAPS 1.0.0 (Omejdn) <br> daps.test.mobility-dataspace.eu
+| MDS DAPS 1.0.0 (Omejdn) <br> daps.mobility-dataspace.eu
 |-
 | '''Portal'''
 |    ---
@@ -46,8 +46,8 @@
 | MDS Broker 1.*.* <br> catalog.mobility-dataspace.eu
 |-
 | '''DAPS'''
-| MDS DAPS 2.0.0 <br> daps.test.mobility-dataspace.eu
-| MDS DAPS 2.0.0 <br> daps.mobility-dataspace.eu
+| MDS DAPS 1.0.0 (Omejdn) <br> daps.test.mobility-dataspace.eu
+| MDS DAPS 1.0.0 (Omejdn) <br> daps.mobility-dataspace.eu
 |-
 | '''Portal'''
 |    ---
