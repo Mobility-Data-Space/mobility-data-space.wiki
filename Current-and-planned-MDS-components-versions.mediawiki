@@ -19,8 +19,8 @@
 | MDS DAPS 1.0.0 (Omejdn 1.7.1) <br> daps.mobility-dataspace.eu
 |-
 | '''Portal'''
-|    ---
-Registration 1.0.1 <br> registration.mobility-dataspace.eu
+| ---
+| Registration 1.0.1 <br> registration.mobility-dataspace.eu
 |-
 | '''Clearing House'''
 | Clearing House (AISEC 0.10.1) <br> clearing.test.mobility-dataspace.eu
