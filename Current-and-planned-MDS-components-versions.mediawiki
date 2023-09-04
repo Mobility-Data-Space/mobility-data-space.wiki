@@ -1,4 +1,4 @@
-== Current MDS components versions (MDS Release 1.2, 31.08.2023) ==
+== Current MDS components versions (MDS Release 1.2, 01.09.2023) ==
 
 {| class="wikitable" 
 |-
@@ -7,24 +7,24 @@
 ! '''Prod environment'''
 |-
 | '''Connector'''
-| EDC Extensions 4.1.0 [1]
-| EDC Extensions 4.1.0
+| EDC Extensions 4.2.0 [1]
+| EDC Extensions 4.2.0
 |-
 | '''Broker'''
-| MDS Broker 1.0.2 <br> catalog.test.mobility-dataspace.eu
-| MDS Broker 1.0.2 <br> catalog.mobility-dataspace.eu
+| MDS Broker 1.0.3 <br> catalog.test.mobility-dataspace.eu
+| MDS Broker 1.0.3 <br> catalog.mobility-dataspace.eu
 |-
 | '''DAPS'''
-| MDS DAPS 1.0.0 (Omejdn) <br> daps.test.mobility-dataspace.eu
-| MDS DAPS 1.0.0 (Omejdn) <br> daps.mobility-dataspace.eu
+| MDS DAPS 1.0.0 (Omejdn 1.7.1) <br> daps.test.mobility-dataspace.eu
+| MDS DAPS 1.0.0 (Omejdn 1.7.1) <br> daps.mobility-dataspace.eu
 |-
 | '''Portal'''
 |    ---
-| Temporary portal <br> registration.mobility-dataspace.eu
+Registration 1.0.1 <br> registration.mobility-dataspace.eu
 |-
 | '''Clearing House'''
-| Clearing House AISEC <br> clearing.test.mobility-dataspace.eu
-| Clearing House AISEC <br> clearing.mobility-dataspace.eu
+| Clearing House (AISEC 0.10.1) <br> clearing.test.mobility-dataspace.eu
+| Clearing House (AISEC 0.10.1) <br> clearing.mobility-dataspace.eu
 |}
 
 [1] - based on EDC Core Milestone 8
@@ -46,16 +46,16 @@
 | MDS Broker 1.*.* <br> catalog.mobility-dataspace.eu
 |-
 | '''DAPS'''
-| MDS DAPS 1.0.0 (Omejdn) <br> daps.test.mobility-dataspace.eu
-| MDS DAPS 1.0.0 (Omejdn) <br> daps.mobility-dataspace.eu
+| MDS DAPS 1.0.0 (Omejdn 1.7.1) <br> daps.test.mobility-dataspace.eu
+| MDS DAPS 1.0.0 (Omejdn 1.7.1) <br> daps.mobility-dataspace.eu
 |-
 | '''Portal'''
 |    ---
 | MDS Portal 1.0.0 <br> tbd
 |-
 | '''Clearing House'''
-| Clearing House AISEC <br> clearing.test.mobility-dataspace.eu
-| Clearing House AISEC <br> clearing.mobility-dataspace.eu
+| Clearing House (AISEC 0.10.1) <br> clearing.test.mobility-dataspace.eu
+| Clearing House (AISEC 0.10.1) <br> clearing.mobility-dataspace.eu
 |}
 
 [1] - based on EDC Core Milestone 8
