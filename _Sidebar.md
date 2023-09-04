@@ -1,5 +1,6 @@
 * [**Home**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
   * [**MDS Architecture Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
+  * [**Current and planned MDS components versions**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Current-and-planned-MDS-components-versions)
   * **Connector as a Service**
     * [**CaaS Guide**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/CaaS%E2%80%90Guide)
   * **Connector on premise**
