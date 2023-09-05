@@ -89,4 +89,4 @@
 | MDS Clearing House 1.0.0 <br> clearing.mobility-dataspace.eu
 |}
 
-[1] - based on EDC Core 0.2.*
+[1] - based on EDC Core 0.2.*; will be available for test purposes at the end of November 2023 
