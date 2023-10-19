@@ -11,8 +11,8 @@ Data Category is mandatory and represented as enumeration.
 * Traffic Signs and Speed Information
 * Weather Information
 * Public Transport Information
-* Car and Bike Sharing
-* Infrastructure
+* Shared and On-Demand Mobility
+* Infrastructure and Logistics
 * Various
 
 ## Data Subcategory
@@ -38,11 +38,11 @@ Data Subcategory is optional and represented as enumeration. Please find parent 
 * Location Information (Public Transport Information)  
 
 
-* General Information About Planning Of Routes (Infrastructure)
-* Pedestrian Networks (Infrastructure)
-* Cycling Networks (Infrastructure)
-* Road Network (Infrastructure)
-* Water Routes (Infrastructure)  
+* General Information About Planning Of Routes (Infrastructure and Logistics)
+* Pedestrian Networks (Infrastructure and Logistics)
+* Cycling Networks (Infrastructure and Logistics)
+* Road Network (Infrastructure and Logistics)
+* Water Routes (Infrastructure and Logistics)  
 
 
 * Cargo & Logistics (Various)
