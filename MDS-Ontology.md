@@ -7,7 +7,7 @@ Data Category is mandatory and represented as enumeration.
 * Roadworks and Road Conditions
 * Traffic Flow Information
 * Parking Information
-* Fuel Price and Electromobility
+* Electromobility
 * Traffic Signs and Speed Information
 * Weather Information
 * Public Transport Information
@@ -16,37 +16,49 @@ Data Category is mandatory and represented as enumeration.
 * Various
 
 ## Data Subcategory
-Data Subcategory is optional and represented as enumeration. Please find parent category in parentheses:
-* Roadworks (Roadworks and Road Conditions)
-* Road Conditions (Roadworks and Road Conditions)  
-
-
-* Realtime Traffic Flow Data (Traffic Flow Information)  
-
-
-* Fuel Price (Fuel Price and Electromobility)
-* Electromobility (Fuel Price and Electromobility)  
-
-
-* Dynamic Speed Information (Traffic Signs and Speed Information)
-* Dynamic Traffic Signs (Traffic Signs and Speed Information)
-* Static Traffic Signs (Traffic Signs and Speed Information)  
-
-
-* Timetables (Public Transport Information)
-* Fare (Public Transport Information)
-* Location Information (Public Transport Information)  
-
-
-* General Information About Planning Of Routes (Infrastructure and Logistics)
-* Pedestrian Networks (Infrastructure and Logistics)
-* Cycling Networks (Infrastructure and Logistics)
-* Road Network (Infrastructure and Logistics)
-* Water Routes (Infrastructure and Logistics)  
-
-
-* Cargo & Logistics (Various)
-* Toll Information (Various)
+Data Subcategory is optional and represented as enumeration.
+* Traffic Information
+     + Accidents 
+     + Hazard Warnings 
+* Roadworks and Road Conditions
+     + Roadworks 
+     + Road Conditions 
+* Traffic Flow Information
+     + Realtime Traffic Flow Data 
+     + Forecast Traffic Flow Data 
+* Parking Information
+     + Availability and Forecast  
+     + Prices
+* Electromobility
+     + Availability of Charging Station  
+     + Location of Charging Station
+     + Prices of Charging Station
+* Traffic Signs and Speed Information
+     + Dynamic Speed Information 
+     + Dynamic Traffic Signs
+     + Static Traffic Signs
+* Weather Information
+     + Current weather conditions
+     + Weather Forecast
+     + Special Events or Disruptions
+* Public Transport Information
+     + Timetables  
+     + Fare
+     + Location Information
+* Shared and On-Demand Mobility
+     + Vehicle information 
+     + Availability
+     + Location 
+     + Range
+* Infrastructure and Logistics
+     + General Information About Planning Of Routes
+     + Pedestrian Networks
+     + Cycling Networks
+     + Road Network
+     + Water Routes
+     + Cargo and Logistics
+     + Toll Information
+* Various
 
 ## Transport Mode
 Transport Mode is optional and represented as enumeration.
