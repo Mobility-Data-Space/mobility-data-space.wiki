@@ -3,7 +3,7 @@ The overview of the Mobility Data Space with explanations about component functi
 In these documents several abbreviations and technical component names are used. Please see the official [glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md) of International Data Spaces for further explanation or [Reference Architecture Model](https://github.com/International-Data-Spaces-Association/IDS-RAM_4_0) for detailed explanation.
 
 # Access to the Mobility Data Space 
-After the contract signing you you have choice either to use our Connector as a Service or to install your own connector. In both cases you need to follow three simple steps to get access to the Mobility Data Space.
+After the contract signing you have choice either to use our Connector as a Service or to install your own connector. In both cases you need to follow three simple steps to get access to the Mobility Data Space.
 
 ## Connector as a Service
 
