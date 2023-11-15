@@ -28,7 +28,7 @@ Register your connector to obtain your unique MDS Connector Certificate.
 
 
 2. **Connector Setup and Configuration**  
-We recommend to use the [MDS Version of the Eclipse Dataspace Connector](https://github.com/sovity/edc-extensions), which is used as reference for configuration. Nevertheless, you can use any other connector which is compatible with the EDC, MDS Catalog and MDS Clearing House
+We recommend to use the [MDS Version of the Eclipse Dataspace Connector](https://github.com/sovity/edc-extensions/releases/tag/v4.2.1), which is used as reference for configuration. Nevertheless, you can use any other connector which is compatible with the EDC, MDS Catalog and MDS Clearing House
 
 
 3. **Offering & Consuming data**  
