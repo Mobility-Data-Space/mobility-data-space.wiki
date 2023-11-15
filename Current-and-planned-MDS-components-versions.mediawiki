@@ -1,4 +1,4 @@
-== Current MDS components versions (MDS Release 1.2, 01.09.2023) ==
+== Current MDS components versions (MDS Release 1.2, 01.11.2023) ==
 
 {| class="wikitable" 
 |-
@@ -7,12 +7,12 @@
 ! '''Prod environment'''
 |-
 | '''Connector'''
-| EDC Extensions 4.2.0 [1]
-| EDC Extensions 4.2.0
+| EDC Extensions 4.2.1 [1]
+| EDC Extensions 4.2.1
 |-
 | '''Broker'''
-| MDS Broker 1.0.3 <br> catalog.test.mobility-dataspace.eu
-| MDS Broker 1.0.3 <br> catalog.mobility-dataspace.eu
+| MDS Broker 1.2.0 <br> catalog.test.mobility-dataspace.eu
+| MDS Broker 1.2.0 <br> catalog.mobility-dataspace.eu
 |-
 | '''DAPS'''
 | MDS DAPS 1.0.0 (Omejdn 1.7.1) <br> daps.test.mobility-dataspace.eu
