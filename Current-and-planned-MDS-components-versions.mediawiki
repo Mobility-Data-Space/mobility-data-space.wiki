@@ -38,8 +38,8 @@
 ! '''Prod environment'''
 |-
 | '''Connector'''
-| EDC Extensions 5.0.0 [1]
-| EDC Extensions 5.0.0
+| EDC Extensions 6.0.0 [1]
+| EDC Extensions 6.0.0
 |-
 | '''Broker'''
 | MDS Broker 2.*.* <br> catalog.test.mobility-dataspace.eu
