@@ -46,8 +46,8 @@
 | MDS Broker 2.*.* <br> catalog.mobility-dataspace.eu
 |-
 | '''DAPS'''
-| MDS DAPS 2.0.0 <br> daps.test.mobility-dataspace.eu
-| MDS DAPS 2.0.0 <br> daps.mobility-dataspace.eu
+| MDS DAPS 2.0.0 (Keycloak DAPS) <br> daps.test.mobility-dataspace.eu
+| MDS DAPS 2.0.0 (Keycloak DAPS) <br> daps.mobility-dataspace.eu
 |-
 | '''Portal'''
 |    ---
