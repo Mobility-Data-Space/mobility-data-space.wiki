@@ -42,8 +42,8 @@
 | EDC Extensions 7.0.0
 |-
 | '''Broker'''
-| MDS Broker 3.*.* <br> catalog.test.mobility-dataspace.eu
-| MDS Broker 3.*.* <br> catalog.mobility-dataspace.eu
+| MDS Broker 3.1.0 <br> catalog.test.mobility-dataspace.eu
+| MDS Broker 3.1.0 <br> catalog.mobility-dataspace.eu
 |-
 | '''DAPS'''
 | MDS DAPS 2.0.0 (Keycloak DAPS) <br> daps.test.mobility-dataspace.eu
