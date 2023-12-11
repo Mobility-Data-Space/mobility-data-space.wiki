@@ -2,19 +2,23 @@
 
 ## Request CaaS
 
-@sovity
+@sovity - u.a. Wie beantrage ich einen CaaS? Welche Vorraussetzungen muss ich erfüllen?
 
 ## Configure CaaS
 
-@sovity
+@sovity - u.a. Einrichten der 2FA, Hinweis auf Gültigkeit der Mail
+
+## Navigieren zum Connector UI
+
+@sovity - Wie komme ich zu meinem Connector?
 
 
 # On-premise installation
 
 ## Issue certificate
 
-@sovity
+@sovity - Wie sieht der Prozess aus?
 
 ## Installation guide
 
-@sovity - Bitte die verschiedenen Deploymentszenarien aufführen.
+@sovity - Bitte die verschiedenen Deploymentszenarien aufführen (Lokal, etc.)
