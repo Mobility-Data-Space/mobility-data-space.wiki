@@ -1,7 +1,7 @@
 ## User registration
 
-@sovity
+@sovity - u.a. Wie registriere ich mich? 
 
 ## Company registration
 
-@sovity
+@sovity - u.a. Wie registriere ich meine Firma?
