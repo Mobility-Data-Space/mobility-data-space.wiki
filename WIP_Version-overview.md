@@ -1,3 +1,7 @@
-Current versions and release notes
+## Current versions and release notes
 
-Release schedule
+@truzzt
+
+## Release schedule
+
+@MDS
