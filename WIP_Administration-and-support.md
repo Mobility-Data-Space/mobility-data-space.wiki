@@ -12,4 +12,4 @@
 
 ## Ticket system (MDS Support)
 
-@sovity + truzzt
+@truzzt
