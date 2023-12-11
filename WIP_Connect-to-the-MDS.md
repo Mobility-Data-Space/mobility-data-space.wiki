@@ -8,7 +8,7 @@
 
 @sovity - u.a. Einrichten der 2FA, Hinweis auf Gültigkeit der Mail
 
-## Navigieren zum Connector UI
+## Navigate to your CaaS
 
 @sovity - Wie komme ich zu meinem Connector?
 
