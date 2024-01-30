@@ -69,9 +69,16 @@ By clicking on a data offering, you can see more information on the data offerin
 ![Screenshot 2024-01-30 112225](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f5ca8879-b998-494e-a2c1-288a8aa8ae3f)
 
 
-
 ## Consume data
 
+If a suitable offer has been found in the MDS Broker and the Connector Endpoint has been noted or the Connector Endpoint of another connector is already known, it can be entered in the Catalog tab of your own connector. This will search and list the other connector's offerings that your connector is allowed to see, given the limitations of the offerings.
 
+![Screenshot 2024-01-30 113032](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/19cf00f9-7fde-4706-bc9f-5db2801d9579)
 
-@sovity - u.a. Wo finde ich die Connector Endpunkt ID, wie durchsuche ich einen Connector Catalog, wie kann ich die Policy einsehen, wie verhandel ich Verträge und wie funktioniert der Datentransfer? Was sind die Anforderungen an mein Backend für den Datentransfer?
+Clicking on a data offer opens the detail window with more details about the offer. By clicking on the Negotiate button, the contract negotiation between the two connectors starts.
+
+![Screenshot 2024-01-30 113201](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/a38b3732-5d66-4f5f-bc80-1898dbbddfd9)
+
+If the contract negotiation ends successfully with an agreement, the new contract will be visible in the Contracts tab. By clicking on the new contract and pressing the Transfer button, the actual data transfer can be started. Further information about the data sink where the transferred data should be stored need to be entered. 
+
+For test purposes and only for public data you can use services like [Webhook](https://webhook.site/), which show all information from incoming HTTP requests.
