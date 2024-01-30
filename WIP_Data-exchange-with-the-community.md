@@ -47,9 +47,9 @@ Example of creating a Time-Period-Restricted policy for 2024:
 
 Create a contract offer using the `Contract Definitions` tab. Choose a unique ID for your contract offer and select already defined policies and data asset(s).
 
-<img src="https://user-images.githubusercontent.com/91048868/220903137-d449af98-35db-4633-8cd0-1a37a1ca3e97.jpg" width=800>
+![Screenshot 2024-01-30 111353](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/50179f21-dc9a-4455-9ad4-6a5c39a61352)
 
-<img src="https://user-images.githubusercontent.com/91048868/220903927-00e947a3-4ba6-47ec-9d25-d39756fa3706.jpg" width=800>
+The data offering is now visible in the dataspace under the set conditions.
 
 ## Find data offers
 
