@@ -35,14 +35,15 @@ By clicking on the asset you created, you can see the details of the asset and c
 
 ![Screenshot 2024-01-30 105613](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/d412d515-7cd4-48c2-b22a-36b304c5fef1)
 
-Create a new usage policy pattern or select an already existing one using the `Policies` tab. The following usage policies are currently implemented:
-- Connector restricted usage: Your data offer can be consumed only through connectors you have whitelisted. Be aware that the Connector ID usually equals your Connectors base URL (e.g. https://my-connector.com)
-- Time period restricted: Your data offer can be consumed within the given time range only.
-- Always free: free access.
+If an offer for the created asset is to be published in the dataspace later, restrictions can be placed via policies on who should be able to see the offer or whether it should only be negotiable at a certain point in time. When a contract is later offered to the dataspace, assets are then linked to the policies. If such restrictions are intended, a policy must now be created that reflects these specific intended restrictions.
 
-<img src="https://user-images.githubusercontent.com/91048868/220887767-15e77dad-e199-41f2-b963-0d41e0b99dba.jpg" width=800>
+Click the `Policies` tab. The following policies are currently implemented and are either selectable when creating a new policy or already pre-defined:
+- Connector-Restricted-Usage: Your data offer can be consumed only through connectors you whitelist in this policy.
+- Time-Period-Restricted: Your data offer can be consumed within the given time range only.
+- always-true: The policy does not need to be created and is already predefined. The data offer can be viewed by everyone and a contract can be negotiated at any time and the data can be transferred at any time.
 
-<img src="https://user-images.githubusercontent.com/91048868/220887860-cc820b1c-8fe8-44e7-b82f-54d0b51fb039.jpg" width=800>
+Example of creating a Time-Period-Restricted policy for 2024:
+![Screenshot 2024-01-30 111117](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6c3a5db9-3594-4cd7-9ed6-b28a0c1d5843)
 
 Create a contract offer using the `Contract Definitions` tab. Choose a unique ID for your contract offer and select already defined policies and data asset(s).
 
