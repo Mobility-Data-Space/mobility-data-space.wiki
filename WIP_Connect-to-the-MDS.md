@@ -48,4 +48,6 @@ The Connectors page should now display the registered connector.
 
 ## Installation guide
 
-@sovity - Bitte die verschiedenen Deploymentszenarien aufführen (Lokal, etc.)
+We recommend to use the MDS Version of the Eclipse Dataspace Connector, which is used as reference for configuration. Nevertheless, you can use any other connector which is compatible with the MDS EDC, MDS DAPS, MDS Catalog and MDS Logging House.
+
+A deployment guide for self-hosting a functional MDS EDC can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/2.-Step-(Configuration)-MDS-EDC).
