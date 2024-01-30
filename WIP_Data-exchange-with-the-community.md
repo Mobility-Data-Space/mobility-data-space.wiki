@@ -1,3 +1,9 @@
+## Dashboard
+
+When the MDS EDC UI is opened, the dashboard first appears with information about the connector. All further steps start from here. The dashboard contains a lot of useful information about your connector, from the number of assets up to the connector endpoint or information about the DAPS to which the connector is connected.
+
+![Screenshot 2024-01-30 113928](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/b0b4ce19-84c5-49ce-9465-ec46b18c8c5c)
+
 ## Offer data
 
 To offer data you need to define the data asset first. Open the `Assets` tab and click on `Create asset`.
