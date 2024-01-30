@@ -53,8 +53,25 @@ The data offering is now visible in the dataspace under the set conditions.
 
 ## Find data offers
 
-@sovity - u.a. Wo finde ich Datenangebote (Broker), wie komme ich dahin und was kann ich in der Suche eingeben (nach welchen Attributen sucht der Broker)?
+The MDS Broker is the data catalog of the MDS, which displays the data offers provided by the members of the MDS via the Connector.
+The MDS Broker crawls the connector known to it at regular intervals and displays its data offerings so that an overview of the data offerings can be obtained.
+
+You can access the frontends of the differend MDS-environment Broker of the [MDS Dev Catalog](https://catalog.dev.mobility-dataspace.eu/), [MDS Test Catalog](https://catalog.test.mobility-dataspace.eu/) or [MDS Productive Catalog](https://catalog.mobility-dataspace.eu/) and browse all crawled resources. In the frontend you can also search for specific keywords, filter for various categories or switch between the standard tile view and a list view.
+
+![Screenshot 2024-01-30 112138](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/b6fb6253-1116-4995-ab4c-90a38daa5269)
+
+Same page as list view:
+
+![Screenshot 2024-01-30 112626](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e83eef7a-e769-4875-9e92-f92f2665312c)
+
+By clicking on a data offering, you can see more information on the data offering and also see the Connector Endpoint, under which the connector offering the data is available to be contacted from your connector. This connector endpoint can later be used to search the other connector with your own connector and to do contract negotiations for data offers.
+
+![Screenshot 2024-01-30 112225](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f5ca8879-b998-494e-a2c1-288a8aa8ae3f)
+
+
 
 ## Consume data
+
+
 
 @sovity - u.a. Wo finde ich die Connector Endpunkt ID, wie durchsuche ich einen Connector Catalog, wie kann ich die Policy einsehen, wie verhandel ich Verträge und wie funktioniert der Datentransfer? Was sind die Anforderungen an mein Backend für den Datentransfer?
