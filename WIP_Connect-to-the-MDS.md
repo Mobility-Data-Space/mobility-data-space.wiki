@@ -26,7 +26,25 @@ The email you receive from the CaaS operator contains all the information you ne
 
 ## Issue certificate
 
-@sovity - Wie sieht der Prozess aus?
+To configure and deploy a connector a certificate is required. Therefore the on-promise installation starts with issuing a certificate, which is done via the Authority Portal.
+
+Visit the Connectors page in the Authority Portal and click on “Register Connector”.
+ 
+![on-premise-installation-1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e0e19d93-01e8-458a-a19d-484f93411e80)
+
+Fill out the registration-mask. Make sure to provide the correct connector endpoint URL, which arises after or when deploying the connector.
+ 
+![on-premise-installation-2](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/a15e2a2a-7385-4a5a-a6c2-c23237641e38)
+
+Click on “Generate & Download Certificate”. Fill out the certificate generation form. All fields are mandatory.
+
+![on-premise-installation-3](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/00744520-b245-4856-ad13-4fcb244b78e6)
+ 
+Click on “Generate & Download” to receive the certificate. The certificate will automatically be attached to the connector registration process. Click on “Register” to finalize the connector registration process.
+
+The Connectors page should now display the registered connector. 
+
+![on-premise-installation-4](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6a11c8fb-806b-4f57-bd65-4cc9f3a6a4d1)
 
 ## Installation guide
 
