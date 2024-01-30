@@ -5,21 +5,21 @@ To offer data you need to define the data asset first. Open the `Assets` tab and
 ![1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/60db7674-256e-4dbb-94fe-20272e1b8232)
 
 Describe your meta-data. As general information you can set e.g.:
-     *   Name: The name of your data.
-     *   Description: A more detailed description of your data offering.
-     *   Keywords: To describe the data offering with keywords and make it searchable inside Broker. Press 'Enter' after each keyword.
-     *   Content Type: Content type of your offer, e.g. 'text/plain'.
-     *   Version: Version of your offer.
-     *   Language: The inherent language of your data.
+- Name: The name of your data.
+- Description: A more detailed description of your data offering.
+- Keywords: To describe the data offering with keywords and make it searchable inside Broker. Press 'Enter' after each keyword.
+- Content Type: Content type of your offer, e.g. 'text/plain'.
+- Version: Version of your offer.
+- Language: The inherent language of your data.
 
 ![Screenshot 2024-01-30 104126](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/79134e04-fee4-4ec6-888a-d888dfc8caa0)
 
 The Mobility Data Space uses a specific ontology for description of additional mobility related metadata attributes. You need to select at least a suitable data category at 'Advanced Information':
-    *    Data Category (mandatory)
-    *    Data Subcategory
-    *    Transport Mode
-    *    Data Model
-    *    Geo Reference Method
+- Data Category (mandatory)
+- Data Subcategory
+- Transport Mode
+- Data Model
+- Geo Reference Method
 
 ![Screenshot 2024-01-30 104430](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/c99eba3b-07b1-42e6-8436-6291aa178909)
 
@@ -36,9 +36,9 @@ By clicking on the asset you created, you can see the details of the asset and c
 ![Screenshot 2024-01-30 105613](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/d412d515-7cd4-48c2-b22a-36b304c5fef1)
 
 Create a new usage policy pattern or select an already existing one using the `Policies` tab. The following usage policies are currently implemented:
-     *   Connector restricted usage: Your data offer can be consumed only through connectors you have whitelisted. Be aware that the Connector ID usually equals your Connectors base URL (e.g. https://my-connector.com)
-     *   Time period restricted: Your data offer can be consumed within the given time range only.
-     *   Always free: free access.
+- Connector restricted usage: Your data offer can be consumed only through connectors you have whitelisted. Be aware that the Connector ID usually equals your Connectors base URL (e.g. https://my-connector.com)
+- Time period restricted: Your data offer can be consumed within the given time range only.
+- Always free: free access.
 
 <img src="https://user-images.githubusercontent.com/91048868/220887767-15e77dad-e199-41f2-b963-0d41e0b99dba.jpg" width=800>
 
