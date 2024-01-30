@@ -16,7 +16,7 @@ During the process, information must be provided, such as information about the 
 
 Additionaly you can choose which MDS environment the CaaS should be connected to. For example, the CaaS can be embedded in the test-environment or directly in the production-environment.
 
-If, in addition to access to the UI of the CaaS, you also need direct access to the backend APIs, called Management-API in the EDC, you can also request this and the CaaS operator will also provide you with the access information.
+If, in addition to access to the UI of the CaaS, you also need direct access to the backend APIs, called Management-API in the EDC, you can also request this and the CaaS operator will also provide you with these access information, if not done automatically.
 
 ## Navigate to your CaaS
 
