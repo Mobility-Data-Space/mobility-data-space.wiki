@@ -12,7 +12,7 @@ As a Participant Admin you are able to:
 
 The Organization Roles are defined as follows:
 -	<em>Participant User</em>: Is the basic role that allows a person to open multiple participant related sections in portal but basically cannot change anything.
--	<em>Participant Curator</em>: The role allows creating and editing of organization’s connectors and data offerings/requests
+-	<em>Participant Key User</em>: The role allows creating and editing of organization’s connectors and data offerings/requests
 -	<em>Participant Admin</em>: Can additionally manage users, invite new users and update organization’s profile.
 
 ## Organization management
@@ -21,7 +21,7 @@ Organization management is only available to Authority Admins and Authority User
 
 ![organization-management](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e6235b23-751b-4437-a1cf-8d77527bc72c)
 
-On the Organization page you can see all organizations registered in the Authority Portal. They can be sorted by:
+On the Organization page you can see all organizations registered in the MDS Portal. They can be sorted by:
 -	<em>Active</em>: Fully registered companies
 -	<em>Invited</em>: Organization invitation has been send, but not yet accepted
 -	<em>Pending</em>: Organization has send a registration request
