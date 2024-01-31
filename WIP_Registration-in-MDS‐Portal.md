@@ -15,7 +15,7 @@ After clicking "Submit", the MDS will receive the registration request. Once the
 Once received, click on the verification link in the email and wait for your organization to be approved or rejected by the Data Space Authority.
 
 ### Invitation
-Within the Authority Portal the Profile page provides an overview of your organization's information and by clicking on “User list” it displays a list of all registered users in your organization. From there, you can invite and register new users to your organization.
+Within the MDS Portal the Profile page provides an overview of your organization's information and by clicking on “User list” it displays a list of all registered users in your organization. From there, you can invite and register new users to your organization.
 
 ![user-registration-invitation](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f8bf2a04-6216-4b4a-a381-b0022b933ec0)
 
