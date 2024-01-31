@@ -3,7 +3,7 @@ In this Best Practice Example we will retrieve traffic jam messages in json form
 ## Data Offering
 
 Define General and advanced information for your offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/3.-Step-(Offering-&-Consuming-data))<br>
-You can additionally list in the field `Description` parameters which should be used on the consumer side.<br>
+Additionally you can list in the field `Description` parameters which should be used on the consumer side.<br>
 For the link to a documentaion please use the field `Endpoint Documentation`.
 <br><br>
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/0e2cec5e-4029-4c3a-bb82-2bee67b122fb width=600>
