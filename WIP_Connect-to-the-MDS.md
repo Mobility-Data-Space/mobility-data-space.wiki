@@ -26,7 +26,7 @@ The email you receive from the CaaS operator contains all the information you ne
 
 ## Issue certificate
 
-To configure and deploy a connector a certificate is required. Therefore the on-promise installation starts with issuing a certificate, which is done via the Authority Portal.
+To configure and deploy a connector a certificate is required. Therefore the on-premise installation starts with issuing a certificate, which is done via the MDS Portal.
 
 Visit the Connectors page in the Authority Portal and click on “Register Connector”.
  
