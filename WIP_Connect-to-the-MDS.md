@@ -28,7 +28,7 @@ The email you receive from the CaaS operator contains all the information you ne
 
 To configure and deploy a connector a certificate is required. Therefore the on-premise installation starts with issuing a certificate, which is done via the MDS Portal.
 
-Visit the Connectors page in the Authority Portal and click on “Register Connector”.
+Visit the Connectors page in the MDS Portal and click on “Register Connector”.
  
 ![on-premise-installation-1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e0e19d93-01e8-458a-a19d-484f93411e80)
 
