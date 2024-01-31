@@ -62,7 +62,7 @@ The data offering is now visible in the dataspace under the set conditions.
 The MDS Broker is the data catalog of the MDS, which displays the data offers provided by the members of the MDS via the Connector.
 The MDS Broker crawls the connector known to it at regular intervals and displays its data offerings so that an overview of the data offerings can be obtained.
 
-You can access the frontends of the differend MDS-environment Broker of the [MDS Dev Catalog](https://catalog.dev.mobility-dataspace.eu/), [MDS Test Catalog](https://catalog.test.mobility-dataspace.eu/) or [MDS Productive Catalog](https://catalog.mobility-dataspace.eu/) and browse all crawled resources. In the frontend you can also search for specific keywords, filter for various categories or switch between the standard tile view and a list view.
+You can access the frontends of the differend MDS-environment Broker of the [MDS Test Catalog](https://catalog.test.mobility-dataspace.eu/) or [MDS Productive Catalog](https://catalog.mobility-dataspace.eu/) and browse all crawled resources. In the frontend you can also search for specific keywords, filter for various categories or switch between the standard tile view and a list view.
 
 ![Screenshot 2024-01-30 112138](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/b6fb6253-1116-4995-ab4c-90a38daa5269)
 
