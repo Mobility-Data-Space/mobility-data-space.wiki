@@ -80,6 +80,10 @@ By clicking on a data offering, you can see more information on the data offerin
 
 ![300770230-f5ca8879-b998-494e-a2c1-288a8aa8ae3f](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f147c39c-769c-4bb4-88ba-5d4591fa7070)
 
+The data provider's policies linked to the data offer can also be viewed in the detail view. 
+
+![policies](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/9942e7ec-2214-47aa-9e14-d90128834ac7)
+
 ## Consume data
 
 If a suitable offer has been found in the MDS Broker and the Connector Endpoint has been noted or the Connector Endpoint of another connector is already known, it can be entered in the Catalog tab of your own connector. This will search and list the other connector's offerings that your connector is allowed to see, given the limitations of the offerings.
