@@ -64,6 +64,12 @@ The MDS Broker crawls the connector known to it at regular intervals and display
 
 You can access the frontends of the differend MDS-environment Broker of the [MDS Test Catalog](https://catalog.test.mobility-dataspace.eu/) or [MDS Productive Catalog](https://catalog.mobility-dataspace.eu/) and browse all crawled resources. In the frontend you can also search for specific keywords, filter for various categories, change the sorting or switch between the standard tile view and a list view.
 
+For sorting following options are available:
+- Most Recent: Default setting. Sorts by date the offers were added to the Broker.
+- By Title: Alphabetical sorting of offers by title.
+- By Connector: Alphabetical sorting by Connector-Endpoint URL.
+- By Popularity: Sorting by most clicked offers. The most clicked offers are at the top.
+
 ![300769895-b6fb6253-1116-4995-ab4c-90a38daa5269](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/72508753-aa8b-4d9e-91f1-465b447c388a)
 
 Same page as list view:
