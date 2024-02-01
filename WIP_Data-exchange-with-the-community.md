@@ -8,7 +8,7 @@ When the MDS EDC UI is opened, the dashboard first appears with information abou
 
 To offer data you need to define the data asset first. Open the `Assets` tab and click on `Create asset`.
 
-![1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/60db7674-256e-4dbb-94fe-20272e1b8232)
+![300753003-60db7674-256e-4dbb-94fe-20272e1b8232](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0eec5cc7-609d-48ce-9025-c5dbae23f139)
 
 Describe your meta-data. As general information you can set e.g.:
 - Name: The name of your data.
@@ -29,13 +29,13 @@ The Mobility Data Space uses a specific ontology for description of additional m
 
 ![Screenshot 2024-01-30 104430](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/c99eba3b-07b1-42e6-8436-6291aa178909)
 
-Define the data source of the asset you want to offer. In addition to the required fields, you can also input parameterization for the URL or method, add query params, add additional required headers or add an API authentication mechanism.
+Define the data source of the asset you want to offer. In addition to the required fields, you can also input parameterization for the URL or method, add query params, add additional required headers or add an API authentication mechanism. Clicking on the `Create` button will create the asset.
 
-![Screenshot 2024-01-30 105004](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/9add2a27-4a77-454c-91c5-bab456a03a5f)
+![300757511-9add2a27-4a77-454c-91c5-bab456a03a5f](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/90836db1-e1f1-4fdd-aaa5-b2b8d37900ab)
 
 Congratulations! You have just defined your first MDS asset!
 
-![Screenshot 2024-01-30 105505](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6e403b5b-ab1c-4edf-9fe5-80d0e24129d2)
+![300760045-6e403b5b-ab1c-4edf-9fe5-80d0e24129d2](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0da6fab0-0d61-4ed8-b3e9-1c8034980c67)
 
 By clicking on the asset you created, you can see the details of the asset and can also delete it again, if it has not been used in a contract.
 
@@ -49,11 +49,11 @@ Click the `Policies` tab. The following policies are currently implemented and a
 - always-true: The policy does not need to be created and is already predefined. The data offer can be viewed by everyone and a contract can be negotiated at any time and the data can be transferred at any time.
 
 Example of creating a Time-Period-Restricted policy for 2024:
-![Screenshot 2024-01-30 111117](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6c3a5db9-3594-4cd7-9ed6-b28a0c1d5843)
+![300766560-6c3a5db9-3594-4cd7-9ed6-b28a0c1d5843](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/731e7e71-1a55-4b6d-908c-62b07bfdf91e)
 
 Create a contract offer using the `Contract Definitions` tab. Choose a unique ID for your contract offer and select already defined policies and data asset(s).
 
-![Screenshot 2024-01-30 111353](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/50179f21-dc9a-4455-9ad4-6a5c39a61352)
+![300767246-50179f21-dc9a-4455-9ad4-6a5c39a61352](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/23f39ba4-a9c9-438e-97cc-a07275440ed0)
 
 The data offering is now visible in the dataspace under the set conditions.
 
@@ -62,18 +62,17 @@ The data offering is now visible in the dataspace under the set conditions.
 The MDS Broker is the data catalog of the MDS, which displays the data offers provided by the members of the MDS via the Connector.
 The MDS Broker crawls the connector known to it at regular intervals and displays its data offerings so that an overview of the data offerings can be obtained.
 
-You can access the frontends of the differend MDS-environment Broker of the [MDS Test Catalog](https://catalog.test.mobility-dataspace.eu/) or [MDS Productive Catalog](https://catalog.mobility-dataspace.eu/) and browse all crawled resources. In the frontend you can also search for specific keywords, filter for various categories or switch between the standard tile view and a list view.
+You can access the frontends of the differend MDS-environment Broker of the [MDS Test Catalog](https://catalog.test.mobility-dataspace.eu/) or [MDS Productive Catalog](https://catalog.mobility-dataspace.eu/) and browse all crawled resources. In the frontend you can also search for specific keywords, filter for various categories, change the sorting or switch between the standard tile view and a list view.
 
-![Screenshot 2024-01-30 112138](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/b6fb6253-1116-4995-ab4c-90a38daa5269)
+![300769895-b6fb6253-1116-4995-ab4c-90a38daa5269](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/72508753-aa8b-4d9e-91f1-465b447c388a)
 
 Same page as list view:
 
-![Screenshot 2024-01-30 112626](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e83eef7a-e769-4875-9e92-f92f2665312c)
+![300771687-e83eef7a-e769-4875-9e92-f92f2665312c](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/07e40690-8bcf-4ecb-bbf3-2be5e61ee189)
 
 By clicking on a data offering, you can see more information on the data offering and also see the Connector Endpoint, under which the connector offering the data is available to be contacted from your connector. This connector endpoint can later be used to search the other connector with your own connector and to do contract negotiations for data offers.
 
-![Screenshot 2024-01-30 112225](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f5ca8879-b998-494e-a2c1-288a8aa8ae3f)
-
+![300770230-f5ca8879-b998-494e-a2c1-288a8aa8ae3f](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f147c39c-769c-4bb4-88ba-5d4591fa7070)
 
 ## Consume data
 
