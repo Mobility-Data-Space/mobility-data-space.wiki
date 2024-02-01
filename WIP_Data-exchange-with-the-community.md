@@ -70,6 +70,8 @@ For sorting following options are available:
 - By Connector: Alphabetical sorting by Connector-Endpoint URL.
 - By Popularity: Sorting by most clicked offers. The most clicked offers are at the top.
 
+The following attributes of a data offer are searched through a search via the search-bar: Asset-ID, Asset-Title, Data-Category, Data-Subcategory, Description, Curator-Organisation-Name, Keywords, Connector Endpoint and Participant-ID.
+
 ![300769895-b6fb6253-1116-4995-ab4c-90a38daa5269](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/72508753-aa8b-4d9e-91f1-465b447c388a)
 
 In addition to the data offers, the Broker also displays a status of the connector where the data offer was found. If a connector is displayed as offline it means that these data offers cannot be negotiated at the moment, because the connector behind the data offer is e.g. in maintenance or offline on purpose. After a grace period these data offers will not be displayed anymore. However, if the connector is back online these assets will be displayed again. When determining the status, the Broker refers to its crawling mechanism. If the Broker cannot crawl the connector it knows about for technical reasons e.g. due to the connector being offline, it passes this on as a status to the Broker-UI. 
