@@ -1,43 +1,48 @@
 ## User management
 
-Managing users within your organization can be done on the Profile page. There click on “User list”. The User list shows a list of all registered Users in your organization. To manage a user click on the arrow under "Actions" next to the user.
+Managing users within your organization can be done on the organization profile page. There, click on “User list”. The User list shows a list of all registered users in your organization. To manage a user, click on the arrow under "Actions" next to the user.
 
 Only Participant Admins have the rights to make changes here!
  
-![user-management-1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f8afb3c2-9a36-46ee-bc21-40d69d512eb9)
+![user-management-1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/5308c009-bb57-4e85-9d88-98e65d3b0db0)
   
 As a Participant Admin you are able to:
--	change the organization role of a user
--	deactivate or reactive users
+- Change the organization role of a user
+- Deactivate or reactivate users
 
 The Organization Roles are defined as follows:
--	<em>Participant User</em>: Is the basic role that allows a person to open multiple participant related sections in portal but basically cannot change anything.
--	<em>Participant Key User</em>: The role allows creating and editing of organization’s connectors and data offerings/requests
--	<em>Participant Admin</em>: Can additionally manage users, invite new users and update organization’s profile.
+- Participant User: The basic role that allows a person to open multiple participant related sections in the MDS Portal, but basically cannot change anything
+- Participant Curator: The role allows creating and editing connectors for the user's organization
+- Participant Admin: Can additionally manage users, invite new users and deactivate existing users
 
 ## Organization management
 
 Organization management is only available to Authority Admins and Authority Users. If you have one of these application roles you can see the Authority section on the navigation bar.
 
-![organization-management](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e6235b23-751b-4437-a1cf-8d77527bc72c)
+![organization-management](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/a56b9126-4441-44d5-8b29-5e12f0ef79f0)
 
 On the Organization page you can see all organizations registered in the MDS Portal. They can be sorted by:
--	<em>Active</em>: Fully registered companies
--	<em>Invited</em>: Organization invitation has been send, but not yet accepted
--	<em>Pending</em>: Organization has send a registration request
--	<em>Rejected</em>: Organization registration request has been rejected
+- Active: Fully registered organizations
+- Invited: Organization invitation has been sent, but was not yet accepted
+- Pending: Organization has send a registration request
+- Rejected: Organization registration request has been rejected
 
-Click the arrow next to an organization to view the Organization Profile and the User list.
+Click the arrow next to an organization to view the organization profile and the user list.
 
 As an Authority User you have the rights to:
 - See the list of all registered, pending & invited organizations
-- Invite a new organizations and their first user, the Participant Admin
-- Accept pending requests
-- Reject and remove organizations
-- Access organization's profile
+- Invite new organizations and their first user, the Participant Admin
+- Accept & reject pending requests
+- Access any organization's profile
 
 As an Authority Admin you can additionally:
-- Change or update an organization's profile
+- Manage application roles (Authority Admin/User, Service Partner and Operator) of users of any organization via the user list of each organization
+
+## Connector Overview
+
+Under "All Connectors", Authority Users and Admins can see all registered connectors of all organizations in the MDS Portal. Also, the connector details can be accessed from here.
+
+![connector-overview](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/05067a27-d951-4978-a2a7-bc48c0b322ba)
 
 ## Ticket system (MDS Support)
 
