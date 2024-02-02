@@ -5,37 +5,34 @@ Registration to the MDS as a user can be done on two ways:
 - By receiving an invitation
 
 ### Self-registration
-Self-registration is only suitable for the first user of an organization within the MDS Portal. 
-Start the process on the MDS Dataspace Authority Portal. Click on “Register” and follow the registration process. You will be asked to provide information about the user and the organization. You will not be able to edit this information later!
+Self-registration is only suitable for the first user of an organization within the MDS Portal. Start the process in the MDS Portal. Click on “Register” and follow the registration process. You will be asked to provide information about the user and the organization. You will not be able to edit this information later!
 
-![user-registration-self-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6a731e7a-f1ef-45b3-8018-088de937882b)
+![user-registration-self-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f0234c01-6136-4188-a4e0-33ae7e5e7737)
 
-After clicking "Submit", the MDS will receive the registration request. Once the request is validated, you will receive a verification email.
+After you finish entering your user information, you will receive a verification email.
 
 Once received, click on the verification link in the email and wait for your organization to be approved or rejected by the Data Space Authority.
 
 ### Invitation
-Within the MDS Portal the Profile page provides an overview of your organization's information and by clicking on “User list” it displays a list of all registered users in your organization. From there, you can invite and register new users to your organization.
+Within the MDS Portal, the organization profile page provides an overview of your organization's information and by clicking on “User list”, it displays a list of all registered users in your organization. From there, you can invite new users to your organization.
 
-![user-registration-invitation](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f8bf2a04-6216-4b4a-a381-b0022b933ec0)
+![user-registration-invitation](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/2275a3da-454f-4fff-936e-f53458bc7d18)
 
-To invite new users into your organization, you must have the role of Participant_Admin!
+To invite new users into your organization, you must have the role Participant Admin!
 
 Click on "Invite new User" and specify the user's name, email and role. Click on "Submit" to add the user to the list of registered users.
 
-The invited user will receive an invitation email with a link. When clicking the link, the user will be asked to set a password for their account and required to add a two-factor authentication.
+The invited user will receive an invitation email with a link. When clicking the link, the user will be asked to set a password for their account and to add two-factor authentication.
 
-## Company registration
+## Organization registration
 
-There are two ways to register with MDS as an organization:
-- Self-registration (see user self-registration)
+There are two ways to register in the MDS as an organization:
+- Self-registration (see User registration – Self-registration)
 - Invitations
 
 ### Organization invitations
-Invitations for organizations can only be sent by the Data Space Authority (MDS). 
-The process is as follows:
-1.	The Data Space Authority (MDS) sends an organization invitation to an organization representative. 
-2.	The organization representative receives an e-mail with a link to the user registration process (see user self-registration).
-3.	The invited person completes the missing user details for his profile.
+Invitations for organizations can only be sent by the Data Space Authority (MDS). The process is as follows:
+1. The Data Space Authority (MDS) sends an organization invitation to an organization representative.
+2. The organization representative receives an e-mail with a link to the user registration process (see User Self-Registration).
 
 The organization representative invited by the MDS will automatically be accepted and assigned with the Participation_Admin role.
