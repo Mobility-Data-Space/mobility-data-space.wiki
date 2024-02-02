@@ -26,25 +26,29 @@ The email you receive from the CaaS operator contains all the information you ne
 
 ## Issue certificate
 
-To configure and deploy a connector a certificate is required. Therefore the on-premise installation starts with issuing a certificate, which is done via the MDS Portal.
+To configure and deploy a connector, a certificate is required. Therefore, the on-premise installation starts with issuing a certificate, which is done via the MDS Portal.
 
 Visit the Connectors page in the MDS Portal and click on “Register Connector”.
  
-![on-premise-installation-1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e0e19d93-01e8-458a-a19d-484f93411e80)
+![on-premise-installation-1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/ada9522e-dc8d-458d-bef0-7b6849e75b3e)
 
 Fill out the registration-mask. Make sure to provide the correct connector endpoint URL, which arises after or when deploying the connector.
  
 ![on-premise-installation-2](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/a15e2a2a-7385-4a5a-a6c2-c23237641e38)
 
-Click on “Generate & Download Certificate”. Fill out the certificate generation form. All fields are mandatory.
+Fill out the registration-mask. Make sure to provide the correct connector base URL. Example base URL: https://test-connector.hosting-environment.io/ (For further information click on the "?" icon)
 
-![on-premise-installation-3](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/00744520-b245-4856-ad13-4fcb244b78e6)
- 
-Click on “Generate & Download” to receive the certificate. The certificate will automatically be attached to the connector registration process. Click on “Register” to finalize the connector registration process.
+![on-premise-installation-2](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/c84a680d-6d12-4479-87c6-864e6d82e2e2)
 
-The Connectors page should now display the registered connector. 
+Click on “Generate & Download Certificate” and fill out the certificate generation form. All fields are mandatory.
 
-![on-premise-installation-4](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6a11c8fb-806b-4f57-bd65-4cc9f3a6a4d1)
+![on-premise-installation-3](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/67b72c9a-84dc-4603-a5fb-66e7e0c2a843)
+
+Click on “Generate & Download” to receive the certificate. The certificate will automatically be filled into the respective field in the registration form and the download will be triggered. In case the download failed or was aborted, the "Download Certificate" button can be used to download the certificate again. Click on “Register” to finalize the connector registration process.
+
+The Connectors page should now display the registered connector.
+
+![on-premise-installation-4](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6ecff20c-ee3b-42e3-9313-06f9f53ad7f0)
 
 ## Installation guide
 
