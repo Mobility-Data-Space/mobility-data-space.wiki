@@ -1,6 +1,6 @@
 ## User registration
 
-Registration to the MDS as a user can be done on two ways:
+Registration to the MDS as a user can be done in two ways:
 - Self-registration
 - By receiving an invitation
 
