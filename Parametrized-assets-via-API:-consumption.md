@@ -24,8 +24,8 @@ Then you need to create a custom json request for transfer process initiating. P
       },
       "properties":{
          "method":"GET",
-         "pathSegments":"Please set your custom path e.g. /datasets/v1/verkehrslage/collections/verkehrslage/items",
-         "queryParams":"Please set parameters you needed e.g. f=json&zustandsklasse=dicht",
+         "pathSegments":"[Please set your custom path e.g. /datasets/v1/verkehrslage/collections/verkehrslage/items]",
+         "queryParams":"[Please set parameters you needed e.g. f=json&zustandsklasse=dicht]",
       }
    }
 }
