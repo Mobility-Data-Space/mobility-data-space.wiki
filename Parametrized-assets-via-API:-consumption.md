@@ -32,7 +32,7 @@ Then you need to create a custom json request for transfer process initiating. P
 </pre>
 
 Last but not least you need to send the json request to your Caas-API using the authorisation token. You can just use the following python script as example or write your own script.<br>
-Note: use the endpoint `POST [CaaS base url]/control/data/wrapper/ui/pages/contract-agreement-page/transfers` for starting the tranfer process.
+**Note:** use the endpoint `POST [CaaS base url]/control/data/wrapper/ui/pages/contract-agreement-page/transfers` for starting the tranfer process.
 <pre>
 import os
 import requests
