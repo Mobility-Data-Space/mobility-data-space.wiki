@@ -2,7 +2,7 @@ Let us consume the same data offer as described [hier](https://github.com/Mobili
 
 Pre-condition: the data offer exists and was successfully negotiated.
 
-First of all you need an access token to call your CaaS-API. Please contact your CaaS-Provider to get your client id, client secret and access token url of your CaaS. Then you can run the following auth script.
+First of all you need an access token to call your CaaS-API. Please contact your CaaS-Provider to get your client id, client secret and access token url of your CaaS. Then create the following auth script.
 <pre>
 curl \
 -d 'grant_type=client_credentials' \
@@ -11,7 +11,7 @@ curl \
 '[Please set the access token url]'
 </pre>
 
-Then you need to create a custom json request for transfer process initiating. Please use the following one as template. 
+Afterwards you need to create a custom json request for transfer process initiating. Please use the following one as template. 
 <pre>
 {
    "type":"PARAMS_ONLY",
@@ -31,7 +31,7 @@ Then you need to create a custom json request for transfer process initiating. P
 }
 </pre>
 
-Last but not least you need to send the json request to your Caas-API using the authorisation token. You can just use the following python script as example or write your own script.<br>
+Last but not least you need to send the json request to your Caas-API using the authorisation token from the auth script. You can just use the following python script as example or write your own script.<br>
 **Note:** use the endpoint `POST [CaaS base url]/control/data/wrapper/ui/pages/contract-agreement-page/transfers` for starting the tranfer process.
 <pre>
 import os
