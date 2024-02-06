@@ -74,7 +74,7 @@ def send_authenticated_request(api_url, json_file_path, token):
 
 if __name__ == "__main__":
     # Replace these values with your API URL, JSON file path, and authentication token
-    api_url = "https://connector-mds-test-003.prod-sovity.azure.sovity.io/control/data/wrapper/ui/pages/contract-agreement-page/transfers"
+    api_url = "[please set your CaaS-Address]/control/data/wrapper/ui/pages/contract-agreement-page/transfers"
     json_file_path = "[please set the path to the json request file]"
     script_path = "[please set the path to the auth script]"
 
