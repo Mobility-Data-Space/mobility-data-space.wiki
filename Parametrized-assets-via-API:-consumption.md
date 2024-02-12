@@ -1,4 +1,4 @@
-Let us consume the same data offer as described [hier](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-via-UI:-offering-und-consumption).
+Let us consume the same data offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-via-UI:-offering-und-consumption).
 
 Pre-condition: the data offer exists and was successfully negotiated.
 
