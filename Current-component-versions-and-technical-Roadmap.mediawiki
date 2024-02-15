@@ -32,5 +32,5 @@
 == Technical Roadmap 2024 (provisional) ==
 Latest state: February 2024
 
-![technical Roadmap 2024](https://github.com/Mobility-Data-Space/mobility-data-space/assets/126167440/ed4ffe1c-a47a-4293-863b-ed5594faffd1)
+<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/126167440/ed4ffe1c-a47a-4293-863b-ed5594faffd1 width=400>
 
