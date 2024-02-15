@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
   * [**MDS Architecture Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
-  * [**Current and planned MDS components versions**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Current-and-planned-MDS-components-versions)
+  * [**Current component versions and technical roadmap**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Current-component-versions-and-technical-Roadmap)
   * **Connector as a Service**
     * [**CaaS Guide**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/CaaS%E2%80%90Guide)
     * [**Parametrized assets via UI**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-via-UI:-offering-und-consumption)
