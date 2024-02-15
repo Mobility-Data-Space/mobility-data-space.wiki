@@ -29,33 +29,6 @@
 
 [1] - based on EDC Core Milestone 8
 
-== Planned MDS components versions (MDS Release 2.0, 31.01.2024) ==
-
-{| class="wikitable" 
-|-
-! 
-! '''Test environment'''
-! '''Prod environment'''
-|-
-| '''Connector'''
-| EDC Extensions 7.1.1 [1]
-| EDC Extensions 7.1.1
-|-
-| '''Broker'''
-| MDS Broker 3.2.0 <br> catalog.test.mobility-dataspace.eu
-| MDS Broker 3.2.0 <br> catalog.mobility-dataspace.eu
-|-
-| '''DAPS'''
-| MDS DAPS 2.0.0 (Keycloak DAPS) <br> daps.test.mobility-dataspace.eu
-| MDS DAPS 2.0.0 (Keycloak DAPS) <br> daps.mobility-dataspace.eu
-|-
-| '''Portal'''
-|    ---
-| MDS Portal 1.*.* <br> tbd
-|-
-| '''Clearing House'''
-| MDS Clearing House 1.0.0 <br> clearing.test.mobility-dataspace.eu
-| MDS Clearing House 1.0.0 <br> clearing.mobility-dataspace.eu
-|}
-
-[1] - based on EDC Core 0.2.*
+== Technical Roadmap 2024 (provisional) ==
+Latest state: February 2024
+![grafik](https://github.com/Mobility-Data-Space/mobility-data-space/assets/126167440/910d800f-6579-4472-b065-d830014d782f)
