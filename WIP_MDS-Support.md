@@ -2,7 +2,7 @@
 - Linking from MDS Portal
 - Login
 - How to create a ticket (with description of each field)?
-- MDS Support SLA
+- Reaction time 
 
   
 
