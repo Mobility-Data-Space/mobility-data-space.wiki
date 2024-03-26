@@ -31,8 +31,8 @@ Afterwards you need to create a custom json request for transfer process initiat
 }
 </pre>
 
-Last but not least you need to send the json request to your Caas-API using the authorisation token from the auth script. You can just use the following python script as example or write your own script.<br>
-**Note:** use the endpoint `POST [CaaS base url]/control/data/wrapper/ui/pages/contract-agreement-page/transfers` for starting the tranfer process.
+Last but not least you need to send the json request to your CaaS-API using the authorisation token from the auth script. You can just use the following python script as example or write your own script.<br>
+**Note:** use the endpoint `POST [CaaS base url]/control/data/wrapper/ui/pages/contract-agreement-page/transfers` for starting the transfer process.
 <pre>
 import os
 import requests
