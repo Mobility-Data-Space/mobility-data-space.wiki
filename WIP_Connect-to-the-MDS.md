@@ -1,57 +1,86 @@
 # Connector-as-a-Service (CaaS)
 
-## Request CaaS
+## Environments
 
-If you are interested in a Connector as a Service (CaaS), please send an email to: community@mobilitydataspace.eu
+The MDS Portal provides different deployment environments for you to use.
+Environments can be switched via the selector in the top bar of the MDS Portal.
 
-The MDS then decides whether you are entitled to a MDS CaaS.
+![environment-selector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/1351d31d-5dd2-4f23-86b4-05283e8a56ec)
 
-The MDS then sends the order to the CaaS operator ([sovity](https://sovity.de/)) so that the CaaS operator can set up a CaaS for you.
+The selection is global and affects all areas of the portal that deal with connectors.
+Also, the amount of free CaaS is limited per environment.
 
-After the successful deployment of your CaaS, you will receive an email with all the necessary information from the CaaS operator.
+## Connectors
 
-## Configure CaaS
+The Eclipse Dataspace Components (EDC) Connector is the key component for connecting to the MDS and providing and consuming data.
+There are two options to access the MDS with:
 
-During the process, information must be provided, such as information about the company for which the CaaS is being put into operation.
+- Connector-as-a-Service (CaaS)
+- On-premise installation
 
-Additionaly you can choose which MDS environment the CaaS should be connected to. For example, the CaaS can be embedded in the test-environment or directly in the production-environment.
+### Connector-as-a-Service
 
-If, in addition to access to the UI of the CaaS, you also need direct access to the backend APIs, called Management-API in the EDC, you can also request this and the CaaS operator will also provide you with these access information, if not done automatically.
+The CaaS is the simplest way to receive a registered and compliant connector.
 
-## Navigate to your CaaS
+If you seek to add a CaaS to your organization in the MDS, click "Add Connector".
 
-The email you receive from the CaaS operator contains all the information you need to access the CaaS. If you have any questions, you can either contact the MDS or the operator directly.
+![add-connector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/8ace87ce-d293-4b0c-98fb-64511acba9c6)
 
-# On-premise installation
+Select "I need a connector".
 
-## Issue certificate
+![choose-connector-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/4cc0d12a-d38a-4c82-a01d-93bc0bda9410)
 
-To configure and deploy a connector, a certificate is required. Therefore, the on-premise installation starts with issuing a certificate, which is done via the MDS Portal.
+In case the amount of free connectors for the selected environment is not exceeded, you will be able to proceed with the registration.
 
-Visit the Connectors page in the MDS Portal and click on “Register Connector”.
- 
-![on-premise-installation-1](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/ada9522e-dc8d-458d-bef0-7b6849e75b3e)
+<img width="609" alt="request-caas" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6e1114b0-0486-4f74-9cc4-5aea4f475c20">
 
-Fill out the registration-mask. Make sure to provide the correct connector endpoint URL, which arises after or when deploying the connector.
- 
-![on-premise-installation-2](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/a15e2a2a-7385-4a5a-a6c2-c23237641e38)
+Fill out the CaaS details and click "Request CaaS".
 
-Fill out the registration-mask. Make sure to provide the correct connector base URL. Example base URL: https://test-connector.hosting-environment.io/ (For further information click on the "?" icon)
+<img width="969" alt="request-caas-form" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/91eedc35-7d81-4a19-92af-7de0387e2692">
 
-![on-premise-installation-2](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/c84a680d-6d12-4479-87c6-864e6d82e2e2)
+After the registration, you will find your newly registered CaaS in the "Connectors" list.
+The provisioning process of your new connector may take some time and the current status can be tracked in the connector details.
 
-Click on “Generate & Download Certificate” and fill out the certificate generation form. All fields are mandatory.
+![connector-list-with-example-caas](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/aff1a48c-7dad-4dcc-8927-2a85bedc01f2)
 
-![on-premise-installation-3](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/67b72c9a-84dc-4603-a5fb-66e7e0c2a843)
+### On-premise installation
 
-Click on “Generate & Download” to receive the certificate. The certificate will automatically be filled into the respective field in the registration form and the download will be triggered. In case the download failed or was aborted, the "Download Certificate" button can be used to download the certificate again. Click on “Register” to finalize the connector registration process.
+The installation of an on-premise connector consists of two steps:
 
-The Connectors page should now display the registered connector.
+1. Register your connector 
+2. Set up and configure the connector
 
-![on-premise-installation-4](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6ecff20c-ee3b-42e3-9313-06f9f53ad7f0)
+#### 1. Register your connector
 
-## Installation guide
+If you seek to add a Connector to your organization in the MDS, click "Add Connector".
 
-We recommend to use the MDS Version of the Eclipse Dataspace Connector, which is used as reference for configuration. Nevertheless, you can use any other connector which is compatible with the MDS EDC, MDS DAPS, MDS Catalog and MDS Logging House.
+![add-connector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0c7c6837-6916-4119-937b-68582a2d3278)
+
+Select "I have a connector".
+
+![choose-connector-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/5ce7abed-034d-4477-9dc0-edbc91b61502)
+
+Fill out the "Add Connector Details" form and click "Next" to proceed.
+
+![register-connector-form](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/912b06ec-e61e-4506-828a-2598bf8017ec)
+
+After entering your Connector details, you now need to give the stated information in the "Generate Certificate" form and click "Generate & Download Certificate".
+
+![register-connector-generate-certificate](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/95c21bdb-aa42-495a-b0c4-231616f7b26f)
+
+The certificate will automatically be filled into the respective field in the registration form and the download will be triggered.
+Click on “Register Connector” to finalize the connector registration process.
+
+![register-connector-finish](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e7d3701d-ece1-4bb8-bcec-5c3d68cca53d)
+
+On the following page you will find further instructions on how to set up your on-premise Connector and a link to the open-source repository edc-extensions providing all you need to set up your Connector.
+
+Find your newly registered Connector in the "Connectors" list.
+
+![connector-list-with-example-edc](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/d96cd622-c9ba-46f6-a5f2-06da304b0de2)
+
+#### 2. Setup and configure the connector
+
+We recommend using the MDS version of the Eclipse Dataspace Connector, which is used as reference for configuration. Nevertheless, you can use any other connector which is compatible with the EDC, MDS Catalogue and MDS Logging House.
 
 A deployment guide for self-hosting a functional MDS EDC can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/2.-Step-(Configuration)-MDS-EDC).
