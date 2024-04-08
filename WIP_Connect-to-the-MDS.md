@@ -1,5 +1,3 @@
-# Connector-as-a-Service (CaaS)
-
 ## Environments
 
 The MDS Portal provides different deployment environments for you to use.
