@@ -1,7 +1,7 @@
 NEW
 * [**Home**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
 * [**Architecture Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
-* [**Versions Overview**] (https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
+* [**Versions Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
 * **User Guide**
   * Registration in MDS Portal
     * User registration
