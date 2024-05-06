@@ -20,7 +20,6 @@ NEW
     * Organisation management
     * Reportings
     * MDS Support
- Reportings
 * [**Q&A**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Q&A)  
 
 ARCHIVE
