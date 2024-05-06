@@ -1,6 +1,30 @@
+NEW
 * [**Home**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
-  * [**MDS Architecture Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
-  * [**Current component versions and technical roadmap**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Current-component-versions-and-technical-Roadmap)
+* [**Architecture Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
+* **Versions Overview**
+  * Current versions and release notes
+  * Release schedule
+* **User Guide**
+  * Registration in MDS Portal
+    * User registration
+    * Company registration
+  * Connect to the MDS
+    * Connector as a Service
+    * Connector on-premise
+  * Data exchange with the community
+    * Offer data
+    * Find data offers
+    * Consume data
+  * Administration and Support
+    * User management
+    * Organisation management
+    * Reportings
+    * MDS Support
+ Reportings
+* [**Q&A**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Q&A)  
+
+ARCHIVE
+* [**Home**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
   * **Connector as a Service**
     * [**CaaS Guide**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/CaaS%E2%80%90Guide)
     * [**Parametrized assets via UI**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-via-UI:-offering-und-consumption)
@@ -10,5 +34,4 @@
     * [**2. Step (Configuration)**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/2.-Step-(Configuration))
     * [**3. Step (Offering & Consuming data)**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/3.-Step-(Offering-&-Consuming-data))
   * [**New MDS Broker**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/New-MDS-Broker)
-* [**Q&A**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Q&A)  
 * [**MDS Ontology**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology)
