@@ -1,3 +1,0 @@
-<Illustration>
-
-Component descriptions
