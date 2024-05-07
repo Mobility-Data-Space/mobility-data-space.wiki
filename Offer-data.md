@@ -1,3 +1,5 @@
+## Offer data via Frontend
+
 When the MDS EDC UI is opened, the dashboard first appears with information about the connector. All further steps start from here. The dashboard contains a lot of useful information about your connector, from the number of assets up to the connector endpoint or information about the DAPS to which the connector is connected.
 
 ![image](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/9acb7a21-d468-4c12-bf48-b4bd9ed60fa9)
@@ -58,3 +60,19 @@ Utilize the access policy to determine how the data offer can be accessed and vi
 To ensure that consumption requires prior negotiation and agreement, employ the "connector-restricted" policy as the contract policy. Specify your connector endpoint URL as the connector. This combination allows the data offer to be visible to all, but only your specified connector can successfully negotiate access to the data offer.
 
 Should a request for consumption arise from another member, you'll need to create a new connector-restricted policy and link it with the existing asset. No additional asset creation is necessary in this process.
+
+## Offer data via Frontend using parametrization 
+
+Define General and advanced information for your offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community#offer-data)
+
+Additionally you can list in the field `Description` parameters which should be used on the consumer side. For the link to a documentaion please use the field `Endpoint Documentation`.
+
+<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/0e2cec5e-4029-4c3a-bb82-2bee67b122fb width=600>
+
+In the `Datasource Information` part enable the Method parametrization, Path parametrization and Query Param parametrization and set the base URL (e.g. https://api.hamburg.de)
+
+<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/fd079cfc-b102-42eb-8d2b-a96ab2b53a04 width=600>
+
+Press `Create` to create an offer. Then create a Contract offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community#offer-data). In a short time you will see this offer in the Catalog.
+
+<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/99f1c593-94e8-496c-97df-e4e3c91c076b width=400>
