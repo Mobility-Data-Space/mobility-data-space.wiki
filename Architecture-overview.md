@@ -33,7 +33,7 @@ The MDS portal includes a wide range of functionalities, which are relevant for 
 <br/>
 
 # Environments
-There are two separate environments of the Mobility Data Space. There is a test environment and a productive environment. As the name implies, the test environment is used to test new connectors and resources. If you implemented or installed a new connector, you should first test it in the test environment.
+There are two separate environments of the Mobility Data Space. There is a test environment and a productive environment. As the name implies, the test environment is used to test new connectors and resources. If you implement or install a new connector, you should first test it in the test environment. **Important: The productive environment shall only be used for productive use and not for test purposes.**
 
 ## Components in the test environment
 * Catalog (website for human user's browsing): https://catalog-next.test.mobility-dataspace.eu
