@@ -10,6 +10,7 @@
       * [Setup](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC)
   * [**Data exchange within the community**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community)
     * Offer data
+      * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
     * Find data offers
     * Consume data
   * [**Administration**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
