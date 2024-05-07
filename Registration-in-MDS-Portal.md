@@ -19,10 +19,25 @@ After you finish entering your user and organization details, you will receive a
 
 Once received, click on the verification link in the email and wait for your organization to be approved or rejected by the Data Space Authority.
 
-## User Registration
+## Roles & Rights
+
+As a participant in the MDS, you can have one of the following roles:
+
+- _User_: The basic role that allows a person to open multiple participant related sections in the MDS Portal, but basically cannot change anything
+- _Key User_: The role allows creating and editing connectors for the user's organization
+- _Admin_: Can additionally manage users, invite new users and deactivate existing users
+
+## User Registration & Profile
 
 If your organization is already registered in the MDS Portal, you can register as a user by receiving an invitation from an organization Admin.
 Therefore, please ask one of your Admins to send you an invitation.
+
+A user can see their profile by clicking on their name in the top right corner and then "My Profile".
+
+Any user is able to edit their own information by maneuvering to his own profile and clicking "Edit".
+First name, last name, job title, email and phone number can be updated and changes persisted by clicking "Update".
+
+Also, a user can see the roles assigned to them here.
 
 ## The Portal
 
