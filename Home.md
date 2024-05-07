@@ -1,4 +1,4 @@
-# **THIS PAGE IS ACTUALLY UNDER CONSTRUCTION. **
+# **THIS PAGE IS CURRENTLY UNDER CONSTRUCTION. **
 
 ##  Welcome to the Mobility Data Space Wiki
 
