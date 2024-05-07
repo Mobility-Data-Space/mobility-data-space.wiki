@@ -1,1 +1,23 @@
--
+### Why can't I just use [EDC Connector](https://github.com/eclipse-edc/Connector)?
+
+Unfortunately the Eclipse Dataspace Components Connector is not compatible with MDS central components. Therefore, we developed extensions which allow an interaction between the EDC and the MDS central components. Additionally, the MDS EDC Frontend provides several enhancements, necessary for MDS interaction.
+
+### What should the variable EDC_OAUTH_CLIENT_ID look like?
+
+`EDC_OAUTH_CLIENT_ID: 7X:7Y:...:B2:94:keyid:6A:2B:...:28:80`
+
+### Postman collection
+
+Use [Postman](https://www.postman.com/) and import the collection located at docs/postman_collection.json. Depending on your configuration changes, you need to adjust variables on collection `MDV > Variables > Current Value`. Please note, that `api_key` needs to be aligned with `EDC_API_AUTH_KEY` in the docker-compose.yaml
+
+### Can I run a connector locally and consume data from an online connector?
+
+No, it is not possible. Either both connectors should run locally or both connectors should be online to exchange data.
+
+### Can I consume data from my own connector?
+
+No, you need two connectors in the same environment to test the provider-consumer chain. However you can use the permanently available MDS connector as provider in the test environment (just insert the address https://connector-mds-test-001.prod-sovity.azure.sovity.io/control/api/v1/ids/data in the field Catalog Browser/Connector Endpoint of your connector).
+
+Do you have any further questions?
+
+Please don't hesitate to contact us via the [MDS Support System](https://mobility-dataspace.online)
