@@ -10,6 +10,10 @@
       * [Setup](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC)
   * Data exchange within the community
     * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
+      * Offer data via Frontend 
+      * Offer data via Frontend using parametrization
+      * Offer data via API
+      * Offer data via API using parametrization
     * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
     * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data)
     * [Parametrized assets using Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-using-Frontend)
