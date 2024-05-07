@@ -7,7 +7,7 @@
     * Connector as a Service
     * Connector on-premise
       * Registration
-      * Setup
+      * [Setup](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC)
   * [**Data exchange within the community**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community)
     * Offer data
     * Find data offers
