@@ -13,7 +13,7 @@ The CaaS is based on the current operating version of the MDS Connector and has 
 <br/>
 
 ## Metadata Broker (Catalog)
-The metadata broker is a service for displaying and searching metadata of data offers that are available in the data space.
+The metadata broker is a service for displaying and searching metadata of data offers that are available in the data space. The broker features a crawling mechanism that periodically retrieves data offers from all known connectors and lists them in the broker's UI. If a connector is unreachable, the associated data offers in the broker are displayed as offline. If the connection cannot be restored for an extended period, the data offers from the connector will no longer be displayed in the broker until the connector is online again. This approach ensures that only actually available data offers are displayed and that temporary unavailability is clearly identifiable.
 
 <br/>
 
