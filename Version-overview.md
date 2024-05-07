@@ -14,8 +14,7 @@
 |-----------|---------|------|--------------|
 | Prod-Next |  4.2.0  |  NA  | 1.0.0-beta.3 |
 | Test-Next |  4.2.0  |  NA  | 1.0.0-beta.3 |
-|    Demo   |  4.2.0  |  NA  | 1.0.0-beta.3 |
-|    Dev    |  4.2.0  |  NA  | 1.0.0-beta.3 |
+
 
 ## DAPS [] - 
 Not available 
