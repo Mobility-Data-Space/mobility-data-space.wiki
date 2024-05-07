@@ -16,7 +16,7 @@ The wiki is organized into four main chapters, aiming to provide our members wit
 
 * [User guide:](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/WIP_User-guide) Here, you'll find a step-by-step manual for registering in the MDS, establishing connections to the data space, and participating in data exchange.
 
-* [Q&A](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Q&A) This section addresses common queries, offering comprehensive answers for users.
+* [FAQ](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Q&A) This section addresses common queries, offering comprehensive answers for users.
 
 <br/>
 
