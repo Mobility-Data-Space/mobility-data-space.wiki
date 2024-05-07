@@ -1,7 +1,5 @@
 ![Architecture Overview](https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/5056682e-b419-49cf-b084-826cead75085)
 
-<br/>
-
 ## Connector 
 A connector is a software component for data exchange in data spaces. As a dedicated point of data exchange and the enforcement of usage policies, the connector is the central component of the data space concept. It enables a participant to access the data space. 
 
