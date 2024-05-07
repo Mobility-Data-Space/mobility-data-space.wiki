@@ -1,7 +1,7 @@
-The MDS Broker is the data catalog of the MDS, which displays the data offers provided by the members of the MDS via the Connector.
+The MDS Broker is the data catalogue of the MDS, which displays the data offers provided by the members of the MDS via the Connector.
 The MDS Broker crawls the connector known to it at regular intervals and displays its data offerings so that an overview of the data offerings can be obtained.
 
-You can access the frontends of the differend MDS-environment Broker of the [MDS Test Catalog](https://catalog.test.mobility-dataspace.eu/) or [MDS Productive Catalog](https://catalog.mobility-dataspace.eu/) and browse all crawled resources. In the frontend you can also search for specific keywords, filter for various categories, change the sorting or switch between the standard tile view and a list view.
+You can access the frontends of the differend MDS-environment Broker of the [MDS Test Catalogue](https://catalog.test.mobility-dataspace.eu/) or [MDS Productive Catalogue](https://catalog.mobility-dataspace.eu/) and browse all crawled resources. In the frontend you can also search for specific keywords, filter for various categories, change the sorting or switch between the standard tile view and a list view.
 
 For sorting following options are available:
 - Most Recent: Default setting. Sorts by date the offers were added to the Broker.
@@ -15,7 +15,7 @@ The following attributes of a data offer are searched through a search via the s
 
 In addition to the data offers, the Broker also displays a status of the connector where the data offer was found. If a connector is displayed as offline it means that these data offers cannot be negotiated at the moment, because the connector behind the data offer is e.g. in maintenance or offline on purpose. After a grace period these data offers will not be displayed anymore. However, if the connector is back online these assets will be displayed again. When determining the status, the Broker refers to its crawling mechanism. If the Broker cannot crawl the connector it knows about for technical reasons e.g. due to the connector being offline, it passes this on as a status to the Broker-UI. 
 
-The Broker crawling mechanism works like the catalog request between two connectors. The Broker, which itself builds upon a connector, queries the catalogs of the him known connectors and displays the data offers found.
+The Broker crawling mechanism works like the catalogue request between two connectors. The Broker, which itself builds upon a connector, queries the catalogs of the him known connectors and displays the data offers found.
 
 Same page as list view:
 
