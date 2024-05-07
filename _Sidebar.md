@@ -8,10 +8,10 @@
     * Connector on-premise
       * Registration
       * [Setup](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC)
-  * [**Data exchange within the community**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community)
-    * Offer data   
-    * Find data offers
-    * [Consume data] (https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data)
+  * Data exchange within the community
+    * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
+    * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
+    * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data)
     * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
     * [Parametrized assets using Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-using-Frontend)
   * [**Administration**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
