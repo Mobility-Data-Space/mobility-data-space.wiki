@@ -8,11 +8,11 @@ A connector is a software component for data exchange in data spaces. As a dedic
 ## CaaS (Connector as a service)
 The Connector-as-a-Service (CaaS) is a data space connector that is provided as a service in the MDS design. <br/>
 The CaaS is intended to simplify access to the data space for participants. If this offer is made use of, the participant does not have to install a connector in their own environment. <br/>
-The CaaS is based on the current operating version of the MDS Connector and has all its basic functionalities. The CaaS is currently provided in a free version to all MDS participants once each in the test and productive environment and can be easily requested via the user interface in the MDS portal.
+The CaaS is based on the current operating version of the MDS Connector and has all its basic functionalities. The CaaS is currently provided in a free version to all MDS members once each in the test and productive environment and can be easily requested via the user interface in the MDS portal.
 
 <br/>
 
-## Metadata Broker (Catalog)
+## Metadata Broker (Catalogue)
 The metadata broker is a service for displaying and searching metadata of data offers that are available in the data space. The broker features a crawling mechanism that periodically retrieves data offers from all known connectors and lists them in the broker's UI. If a connector is unreachable, the associated data offers in the broker are displayed as offline. If the connection cannot be restored for an extended period, the data offers from the connector will no longer be displayed in the broker until the connector is online again. This approach ensures that only actually available data offers are displayed and that temporary unavailability is clearly identifiable.
 
 <br/>
@@ -36,12 +36,12 @@ The MDS portal includes a wide range of functionalities, which are relevant for 
 There are two separate environments of the Mobility Data Space. There is a test environment and a productive environment. As the name implies, the test environment is used to test new connectors and resources. If you implement or install a new connector, you should first test it in the test environment. **Important: The productive environment shall only be used for productive use and not for test purposes.**
 
 ## Components in the test environment
-* Catalog (website for human user's browsing): https://catalog-next.test.mobility-dataspace.eu
+* Catalogue (website for human user's browsing): https://catalog-next.test.mobility-dataspace.eu
 * DAPS (technical endpoint for connector configuration): https://daps-next.test.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/token (EDC token URL); https://daps-next.test.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/certs (EDC JWKS URL)
 * Logging House (technical endpoint for  connector configuration): https://clearing-next.test.mobility-dataspace.eu
 
 ## Components in the productive environment
-* Catalog (website for human user's browsing): https://catalog-next.mobility-dataspace.eu
+* Catalogue (website for human user's browsing): https://catalog-next.mobility-dataspace.eu
 * DAPS (technical endpoint for connector configuration): https://daps-next.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/token (EDC token URL); https://daps-next.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/certs (EDC JWKS URL)
 * Logging House (technical endpoint for  connector configuration): https://clearing-next.mobility-dataspace.eu
 
