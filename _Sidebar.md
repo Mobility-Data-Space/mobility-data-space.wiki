@@ -13,7 +13,7 @@
     * Offer data   
     * Find data offers
     * Consume data
-    * [Paramertized assets using Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-using-Frontend)
+    * [Parametrized assets using Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-using-Frontend)
   * [**Administration**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
     * User management
     * Organisation management
