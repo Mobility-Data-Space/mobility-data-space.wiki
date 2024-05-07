@@ -76,3 +76,11 @@ In the `Datasource Information` part enable the Method parametrization, Path par
 Press `Create` to create an offer. Then create a Contract offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community#offer-data). In a short time you will see this offer in the Catalog.
 
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/99f1c593-94e8-496c-97df-e4e3c91c076b width=400>
+
+## Offer data via API
+
+tbd
+
+## Offer data via API using parametrization 
+
+tbd
