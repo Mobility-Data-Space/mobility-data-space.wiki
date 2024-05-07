@@ -11,7 +11,7 @@
   * [**Data exchange within the community**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community)
     * Offer data   
     * Find data offers
-    * Consume data
+    * [Consume data] (https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data)
     * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
     * [Parametrized assets using Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-using-Frontend)
   * [**Administration**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
