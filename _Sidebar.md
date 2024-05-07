@@ -3,9 +3,7 @@ NEW
 * [**Architecture Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
 * [**Versions Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
 * **User Guide**
-  * Registration in MDS Portal
-    * User registration
-    * Company registration
+  * [**Registration in MDS Portal**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS%E2%80%90Portal)
   * Connect to the MDS
     * Connector as a Service
     * Connector on-premise
