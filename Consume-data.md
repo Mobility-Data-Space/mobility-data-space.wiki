@@ -29,3 +29,11 @@ Define the custom method (usually GET), subpath (as part of the URL between the 
 You will see the results on the webhook site. Only messages with "zustandsklasse=dicht" should be transferred.
 
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/a50bdfdb-1fb0-4e03-a087-8bcea7316637 width=600>
+
+## Consume data via API 
+
+tbd
+
+## Consume data via API using parametrization
+
+tbd
