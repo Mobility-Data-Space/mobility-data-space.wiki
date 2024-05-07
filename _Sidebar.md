@@ -18,7 +18,7 @@
     * Reportings
   * [**MDS Support**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
 * **Useful Information**
-  * [**Frequently asked questions**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ)
+  * [**FAQ**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ)
   * **Glossary**
   * [**MDS Ontology**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology)
   * **Tools**
