@@ -6,6 +6,8 @@
   * [**Connect to the MDS**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS)
     * Connector as a Service
     * Connector on-premise
+      * Registration
+      * Setup
   * [**Data exchange within the community**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community)
     * Offer data
     * Find data offers
