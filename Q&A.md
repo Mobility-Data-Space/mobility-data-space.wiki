@@ -18,6 +18,6 @@ No, it is not possible. Either both connectors should run locally or both connec
 
 No, you need two connectors in the same environment to test the provider-consumer chain. However you can use the permanently available MDS connector as provider in the test environment (just insert the address https://mds-test-next-001.prod-sovity.azure.sovity.io/api/dsp in the field Catalog Browser/Connector Endpoint of your connector).
 
-Do you have any further questions?
+### Do you have any further questions?
 
 Please don't hesitate to contact us via the [MDS Support System](https://mobility-dataspace.online)
