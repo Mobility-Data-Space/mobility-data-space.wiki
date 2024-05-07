@@ -16,6 +16,10 @@
       * Offer data via API using parametrization
     * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
     * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data)
+      * Consume data via Frontend 
+      * Consume data via Frontend using parametrization
+      * Consume data via API
+      * Consume data via API using parametrization
     * [Parametrized assets using Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-using-Frontend)
   * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
     * User management
