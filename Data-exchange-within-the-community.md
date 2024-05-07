@@ -4,6 +4,7 @@ When the MDS EDC UI is opened, the dashboard first appears with information abou
 
 ![image](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/9acb7a21-d468-4c12-bf48-b4bd9ed60fa9)
 
+
 To offer data you need to define the data asset first. Open the `Assets` tab and click on `Create asset`.
 
 ![300753003-60db7674-256e-4dbb-94fe-20272e1b8232](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0eec5cc7-609d-48ce-9025-c5dbae23f139)
