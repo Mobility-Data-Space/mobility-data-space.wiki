@@ -1,8 +1,8 @@
 NEW
 * [**Home**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
-* [**Architecture Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
-* [**Versions Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
-* **User Guide**
+* [**Architecture overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
+* [**Versions overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
+* **User guide**
   * [**Registration in MDS Portal**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal)
   * [**Connect to the MDS**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS)
     * Connector as a Service
@@ -11,7 +11,7 @@ NEW
     * Offer data
     * Find data offers
     * Consume data
-  * [**Administration and Support**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
+  * [**Administration**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
     * User management
     * Organisation management
     * Reportings
