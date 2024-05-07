@@ -2,29 +2,18 @@ In this Best Practice Example we will retrieve traffic jam messages in json form
 
 ## Data Offering
 
-Define General and advanced information for your offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/3.-Step-(Offering-&-Consuming-data))<br>
-Additionally you can list in the field `Description` parameters which should be used on the consumer side.<br>
-For the link to a documentaion please use the field `Endpoint Documentation`.
-<br><br>
+Define General and advanced information for your offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community#offer-data)
+
+Additionally you can list in the field `Description` parameters which should be used on the consumer side. For the link to a documentaion please use the field `Endpoint Documentation`.
+
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/0e2cec5e-4029-4c3a-bb82-2bee67b122fb width=600>
 
-In the `Datasource Information` part select the `Custom Datasource Config (JSON)` type and post the following json snippet
-{
-  "properties": {
-    "type": "HttpData",
-    "baseUrl": "https://api.hamburg.de",
-    "proxyPath": "true",
-    "proxyBody": "true",
-    "proxyMethod": "true",
-    "proxyQueryParams": "true"
-  }
-}
- <br>
-<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/fbaae436-001c-499f-bc30-c5c0d72f74f8 width=600>
+In the `Datasource Information` part enable the Method parametrization, Path parametrization and Query Param parametrization and set the base URL (e.g. https://api.hamburg.de.
 
-Don't forget to change the 'base url' link if you want to test another REST API.<br>
-Press `Create` to create an offer. Then create a Contract offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/3.-Step-(Offering-&-Consuming-data)). In a short time you will see this offer in the Catalog.
- <br><br>
+<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/fd079cfc-b102-42eb-8d2b-a96ab2b53a04 width=600>
+
+Press `Create` to create an offer. Then create a Contract offer as described [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-exchange-within-the-community#offer-data). In a short time you will see this offer in the Catalog.
+
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/99f1c593-94e8-496c-97df-e4e3c91c076b width=400>
 
 ## Data Consumption
