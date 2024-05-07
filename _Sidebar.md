@@ -20,7 +20,6 @@
       * Consume data via Frontend using parametrization
       * Consume data via API
       * Consume data via API using parametrization
-    * [Parametrized assets using Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-using-Frontend)
   * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
     * User management
     * Organisation management
