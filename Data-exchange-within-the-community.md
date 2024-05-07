@@ -18,6 +18,8 @@ Describe your meta-data. As general information you can set e.g.:
 - Version: Version of your offer.
 - Language: The inherent language of your data.
 
+The complete list of the MDS asset attributes with explanations and examples please find [[here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)]().
+
 ![Screenshot 2024-01-30 104126](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/79134e04-fee4-4ec6-888a-d888dfc8caa0)
 
 The Mobility Data Space uses a specific ontology for description of additional mobility related metadata attributes. You need to select at least a suitable data category at 'Advanced Information':
