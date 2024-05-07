@@ -20,6 +20,4 @@ The wiki is organized into four main chapters, aiming to provide our members wit
 
 <br/>
 
-#### Background information
-
-The documents contain numerous abbreviations and technical component names. For detailed explanations, please refer to the official [glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md) provided by the International Data Spaces Association.
+This documentation contains numerous abbreviations and technical component names. For detailed explanations, please refer to the official [glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md) provided by the International Data Spaces Association.
