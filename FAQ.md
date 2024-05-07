@@ -30,4 +30,4 @@ No, you need two connectors in the same environment to test the provider-consume
 
 ### Do you have any further questions?
 
-Please don't hesitate to contact us via the [MDS Support System](https://mobility-dataspace.online)
+Please don't hesitate to contact us via the [MDS Support System](https://support.mobility-dataspace.eu/)
