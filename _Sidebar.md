@@ -1,5 +1,4 @@
-NEW
-* [**Home**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
+* [**Welcome to the MDS**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
 * [**Architecture overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
 * [**Version overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
 * **User guide**
