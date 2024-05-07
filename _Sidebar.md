@@ -4,7 +4,7 @@ NEW
 * [**Versions Overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
 * **User Guide**
   * [**Registration in MDS Portal**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal)
-  * Connect to the MDS
+  * [**Connect to the MDS**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS)
     * Connector as a Service
     * Connector on-premise
   * Data exchange with the community
