@@ -2,8 +2,8 @@
 * [**Architecture overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview)
 * [**Version overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
 * **User guide**
-  * [**Registration in MDS Portal**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal)
-  * [**Connect to the MDS**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS)
+  * [Registration in MDS Portal](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal)
+  * [Connect to the MDS](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS)
     * Connector as a Service
     * Connector on-premise
       * Registration
@@ -12,15 +12,15 @@
     * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
     * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
     * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data)
-    * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
     * [Parametrized assets using Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Parametrized-assets-using-Frontend)
-  * [**Administration**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
+  * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
     * User management
     * Organisation management
     * Reportings
-  * [**MDS Support**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
+  * [MDS Support](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
 * **Useful information**
-  * [**FAQ**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ)
-  * **Glossary**
-  * [**MDS Ontology**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology)
-  * **Tools**
+  * [FAQ](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ)
+  * Glossary
+  * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
+  * [MDS Ontology](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology)
+  * Tools
