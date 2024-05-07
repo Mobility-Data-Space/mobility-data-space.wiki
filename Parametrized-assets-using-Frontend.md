@@ -8,7 +8,7 @@ Additionally you can list in the field `Description` parameters which should be 
 
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/0e2cec5e-4029-4c3a-bb82-2bee67b122fb width=600>
 
-In the `Datasource Information` part enable the Method parametrization, Path parametrization and Query Param parametrization and set the base URL (e.g. https://api.hamburg.de.
+In the `Datasource Information` part enable the Method parametrization, Path parametrization and Query Param parametrization and set the base URL (e.g. https://api.hamburg.de)
 
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/fd079cfc-b102-42eb-8d2b-a96ab2b53a04 width=600>
 
