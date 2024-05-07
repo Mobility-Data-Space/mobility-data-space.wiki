@@ -19,7 +19,7 @@ Moving on, the user guide presents a step-by-step manual on registering in the M
 Finally, a FAQ section addresses common queries, providing comprehensive answers for users.
 
 ## Background information
-For a comprehensive understanding of the Mobility Data Space, including detailed explanations of component functionalities and currently operational environments, please refer to the [MDS Architecture Overview](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview).
+For a comprehensive understanding of the Mobility Data Space, including detailed explanations of component functionalities and currently operational environments, please refer to the [Architecture Overview](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Architecture-Overview).
 
 The documents contain numerous abbreviations and technical component names. For detailed explanations, please refer to the official [glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md) provided by the International Data Spaces Association.
 
