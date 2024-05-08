@@ -1,6 +1,6 @@
 To access the Mobility Data Space in a convenient way you have to install and configure the MDS Version of the Eclipse Dataspace Connector.
 
-These instructions provide a brief overview of the steps necessary to get a **local** instance of MDS EDC running. At the end of the guide there are also tips for a deployment in a company infrastructure.
+These instructions provide a brief overview of the steps necessary to get a **local** instance of MDS EDC Connector running. At the end of the guide, there are also tips for a deployment in a company infrastructure.
 
 _Expected audience of this tutorial: We assume, the reader of this tutorial to be familiar with software development and software deployment in corporate infrastructures. Thus, no introduction is given to setup the basics like **Java**, **Docker**, etc. Please also take measures to secure the Connector (change default passwords etc.)_ 
 
