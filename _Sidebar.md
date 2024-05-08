@@ -1,33 +1,34 @@
-* [**General**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki)
+* [**General**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/General)
 * [**Architecture overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Architecture-Overview)
 * [**Version overview**](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview)
 * **User guide**
   * [Registration in MDS Portal](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal)
   * [Connect to the MDS](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS)
-    * [Connector as a Service](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS#connector-as-a-service)
+    * [Connector-as-a-Service](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS#connector-as-a-service)
     * [On-premise installation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS#on-premise-installation)
-      * Registration
-      * [Setup](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC)
+      * [Register your connector](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS#1-register-your-connector)
+      * [Setup MDS EDC](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC)
   * Data exchange within the community
     * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
-      * Offer data via Frontend 
-      * Offer data via Frontend using parametrization
-      * Offer data via API
-      * Offer data via API using parametrization
+      * [Offer data via Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#offer-data-via-frontend) 
+      * [Offer data via Frontend using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#offer-data-via-frontend-using-parametrization)
+      * [Offer data via API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#offer-data-via-api)
+      * [Offer data via API using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#offer-data-via-api-using-parametrization)
     * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
     * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data)
-      * Consume data via Frontend 
-      * Consume data via Frontend using parametrization
-      * Consume data via API
-      * Consume data via API using parametrization
+      * [Consume data via Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#consume-data-via-frontend)
+      * [Consume data via Frontend using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#consume-data-via-frontend-using-parametrization)
+      * [Consume data via API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#consume-data-via-api)
+      * [Consume data via API using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#consume-data-via-api-using-parametrization)
   * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
-    * User management
-    * Organisation management
-    * Reportings
+    * [User management](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support#user-management)
+    * Organisation management --> fehlt
+    * [Dashboard and Reporting](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support#dashboard--reporting)
+    * Ticket system --> fehlt
   * [MDS Support](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
 * **Useful information**
   * [FAQ](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ)
-  * Glossary
+  * Glossary --> fehlt
   * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
   * [MDS Ontology](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology)
-  * Tools
+  * Tools --> fehlt
