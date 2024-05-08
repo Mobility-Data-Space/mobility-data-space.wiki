@@ -51,7 +51,7 @@ _Expected audience of this tutorial: We assume, the reader of this tutorial to b
 
 ## 5. Retrieve your certificate
 
-**Get your certificate** for the MDS test environment [as explained here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS). If you are not registered at the MDS Portal, [please register first](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal).
+**Get your certificate** for the MDS test environment [as explained here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Get-the-MDS-connector#1-register-your-connector). If you are not registered at the MDS Portal, [please register first](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal).
 
   * Please be aware, that the attributes in the `docker-compose.yaml` file are aligned with the data of your certificate.
 
