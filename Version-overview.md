@@ -28,7 +28,3 @@ Not available
 
 ## LoggingHouse
 [Release](https://github.com/ids-basecamp/clearinghouse/releases/tag/v1.0.0-beta.1)
-
-## Release schedule
-
-@MDS
