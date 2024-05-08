@@ -4,8 +4,8 @@
 * **User guide**
   * [Registration in MDS Portal](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal)
   * [Connect to the MDS](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS)
-    * Connector as a Service
-    * Connector on-premise
+    * [Connector as a Service](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS#connector-as-a-service)
+    * [On-premise installation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connect-to-the-MDS#on-premise-installation)
       * Registration
       * [Setup](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC)
   * Data exchange within the community
