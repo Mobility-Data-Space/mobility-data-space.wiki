@@ -41,7 +41,7 @@ Fill out the CaaS details and click "Request CaaS".
 <img width="969" alt="request-caas-form" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/91eedc35-7d81-4a19-92af-7de0387e2692">
 
 After the registration, you will find your newly registered CaaS in the "Connectors" list.
-The provisioning process of your new connector may take some time and the current status can be tracked in the connector details.
+The provisioning process of your new connector may take some time. The current status can be tracked in the connector details.
 
 ![connector-list-with-example-caas](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/aff1a48c-7dad-4dcc-8927-2a85bedc01f2)
 
@@ -62,8 +62,8 @@ After logging into the portal and clicking on Connectors, you can see the list o
 
 The installation of an on-premise connector consists of two steps:
 
-1. Register your connector 
-2. Set up and configure the connector
+1. Register your connector. 
+2. Set up and configure the connector.
 
 #### 1. Register your connector
 
