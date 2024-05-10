@@ -10,7 +10,7 @@
 
 ## Dataspace
 
-|           | Catalog | DAPS | LoggingHouse |
+|           | Catalogue | DAPS | LoggingHouse |
 |-----------|---------|------|--------------|
 | Prod-Next |  4.2.0  |  NA  | 1.0.0-beta.3 |
 | Test-Next |  4.2.0  |  NA  | 1.0.0-beta.3 |
@@ -23,7 +23,7 @@ Not available
 [Release](https://github.com/sovity/authority-portal/releases)
 
 
-## Catalog
+## Catalogue
 [Release](https://github.com/sovity/edc-broker-server-extension/releases)
 
 ## LoggingHouse
