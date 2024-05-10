@@ -1,14 +1,14 @@
 ![Architecture Overview](https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/5056682e-b419-49cf-b084-826cead75085)
 
 ## Connector 
-A connector is a software component for data exchange in data spaces. As a dedicated point of data exchange and the enforcement of usage policies, the connector is the central component of the data space concept. It enables a participant to access the data space. 
+A connector is a software component used for data exchange in data spaces. As a dedicated point of data exchange and the enforcement of usage policies, the connector is the central component of the data space concept. It enables a participant to access the data space. 
 
 <br/>
 
-## CaaS (Connector as a service)
+## CaaS (Connector-as-a-Service)
 The Connector-as-a-Service (CaaS) is a data space connector that is provided as a service in the MDS design. <br/>
 The CaaS is intended to simplify access to the data space for participants. If this offer is made use of, the participant does not have to install a connector in their own environment. <br/>
-The CaaS is based on the current operating version of the MDS Connector and has all its basic functionalities. The CaaS is currently provided in a free version to all MDS members once each in the test and productive environment and can be easily requested via the user interface in the MDS portal.
+The CaaS is based on the current operating version of the MDS Connector and has all its basic functionalities. The CaaS is currently provided in a free version to all MDS members one each in the test and productive environment. The CaaS can be easily requested via the user interface in the MDS portal.
 
 <br/>
 
