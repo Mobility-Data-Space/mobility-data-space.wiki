@@ -1,6 +1,6 @@
 ## Offer data via Frontend
 
-When the MDS EDC UI is opened, the dashboard first appears with information about the connector. All further steps start from here. The dashboard contains a lot of useful information about your connector, from the number of assets up to the connector endpoint or information about the DAPS to which the connector is connected.
+When the MDS EDC UI is opened, the dashboard with information about the connector is displayed. All further steps start from here. The dashboard contains a lot of useful information about your connector, from the number of assets up to the connector endpoint or information about the DAPS to which the connector is connected.
 
 ![image](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/9acb7a21-d468-4c12-bf48-b4bd9ed60fa9)
 
@@ -21,7 +21,7 @@ The complete list of the MDS asset attributes with explanations and examples ple
 
 ![Screenshot 2024-01-30 104126](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/79134e04-fee4-4ec6-888a-d888dfc8caa0)
 
-The Mobility Data Space uses a specific [ontology](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology) for description of additional mobility related metadata attributes. You need to select at least a suitable data category at 'Advanced Information'.
+The Mobility Data Space uses a specific [ontology](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology) for the description of additional mobility related metadata attributes. You need to select at least a suitable data category at 'Advanced Information'.
 
 ![Screenshot 2024-01-30 104430](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/c99eba3b-07b1-42e6-8436-6291aa178909)
 
@@ -42,7 +42,7 @@ If an offer for the created asset is to be published in the dataspace later, res
 Click the `Policies` tab. The following policies are currently implemented and are either selectable when creating a new policy or already pre-defined:
 - Connector-Restricted-Usage: Your data offer can be consumed only through connectors you whitelist in this policy.
 - Time-Period-Restricted: Your data offer can be consumed within the given time range only.
-- always-true: The policy does not need to be created and is already predefined. The data offer can be viewed by everyone and a contract can be negotiated at any time and the data can be transferred at any time.
+- always-true: This policy does not need to be created and is already predefined. The data offer can be viewed by everyone and a contract can be negotiated at any time and the data can be transferred at any time.
 
 Example of creating a Time-Period-Restricted policy for 2024:
 ![300766560-6c3a5db9-3594-4cd7-9ed6-b28a0c1d5843](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/731e7e71-1a55-4b6d-908c-62b07bfdf91e)
@@ -57,7 +57,7 @@ The data offering is now visible in the dataspace under the set conditions.
 
 Utilize the access policy to determine how the data offer can be accessed and viewed by others. Opt for the "always-true" policy to make the data offer visible to all members in the MDS.
 
-To ensure that consumption requires prior negotiation and agreement, employ the "connector-restricted" policy as the contract policy. Specify your connector endpoint URL as the connector. This combination allows the data offer to be visible to all, but only your specified connector can successfully negotiate access to the data offer.
+To ensure that consumption requires prior negotiation and agreement, employ the "connector-restricted" policy as the contract policy. Specify your own connector endpoint URL as the connector. This combination allows the data offer to be visible to all, but only your specified connector can successfully negotiate access to the data offer.
 
 Should a request for consumption arise from another member, you'll need to create a new connector-restricted policy and link it with the existing asset. No additional asset creation is necessary in this process.
 
