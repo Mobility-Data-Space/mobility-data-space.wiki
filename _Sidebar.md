@@ -20,10 +20,10 @@
       * [Consume data via Frontend using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#consume-data-via-frontend-using-parametrization)
       * [Consume data via API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#consume-data-via-api)
       * [Consume data via API using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#consume-data-via-api-using-parametrization)
-  * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support)
-    * [User management](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support#user-management)
+  * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration)
+    * [User management](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management)
     * Organisation management --> fehlt
-    * [Dashboard and Reporting](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration-and-support#dashboard--reporting)
+    * [Dashboard and Reporting](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#dashboard--reporting)
     * Ticket system --> fehlt
   * [MDS Support](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
 * **Useful information**
