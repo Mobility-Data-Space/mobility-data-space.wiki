@@ -32,10 +32,10 @@ As a participant in the MDS, you can have one of the following roles:
 If your organization is already registered in the MDS Portal, you can register as a user by receiving an invitation from an organization Admin.
 Therefore, please ask one of your Admins to send you an invitation.
 
-A user can see their role in the profile by clicking on their name in the top right corner and then "My Profile".
+A user can see their role in the profile by clicking on their name in the top right corner and then `My Profile`.
 
-Any user is able to edit their own information by maneuvering to his own profile and clicking "Edit".
-First name, last name, job title, email and phone number can be updated. Changes persisted by clicking "Update".
+Any user is able to edit their own information by maneuvering to his own profile and clicking `Edit`.
+First name, last name, job title, email and phone number can be updated. Changes persisted by clicking `Update`.
 
 Also, a user can see the roles assigned to them here.
 
