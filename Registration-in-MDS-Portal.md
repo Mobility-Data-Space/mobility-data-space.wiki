@@ -10,7 +10,7 @@ This would be an email invitation to the organization representative, which will
 ### Self-registration
 
 The other option is to register your organization yourself.
-To do so, click on “Register Organization” in the MDS Portal and follow the registration process.
+To do so, click on `Register Organization` in the MDS Portal and follow the registration process.
 During this process, you will be asked to provide information about your organization and the user who will be the organization representative.
 
 ![self-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6256ca0b-a142-490d-89dc-9d2cad6d5256)
