@@ -24,11 +24,11 @@ Together with our partner sovity we provide a platform that acts as a mediator b
 
 The CaaS is the simplest way to receive a registered and compliant connector.
 
-If you seek to add a CaaS to your organization in the MDS, click "Add Connector".
+If you seek to add a CaaS to your organization in the MDS, click `Add Connector`.
 
 ![add-connector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/8ace87ce-d293-4b0c-98fb-64511acba9c6)
 
-Select "I need a connector".
+Select `I need a connector`.
 
 ![choose-connector-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/4cc0d12a-d38a-4c82-a01d-93bc0bda9410)
 
@@ -36,11 +36,11 @@ In case the amount of free connectors for the selected environment is not exceed
 
 <img width="609" alt="request-caas" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6e1114b0-0486-4f74-9cc4-5aea4f475c20">
 
-Fill out the CaaS details and click "Request CaaS".
+Fill out the CaaS details and click `Request CaaS`.
 
 <img width="969" alt="request-caas-form" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/91eedc35-7d81-4a19-92af-7de0387e2692">
 
-After the registration, you will find your newly registered CaaS in the "Connectors" list.
+After the registration, you will find your newly registered CaaS in the Connectors list.
 The provisioning process of your new connector may take some time. The current status can be tracked in the connector details.
 
 ![connector-list-with-example-caas](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/aff1a48c-7dad-4dcc-8927-2a85bedc01f2)
@@ -67,24 +67,24 @@ The installation of an on-premise connector consists of two steps:
 
 #### 1. Register your connector
 
-If you seek to add a Connector to your organization in the MDS, click "Add Connector".
+If you seek to add a Connector to your organization in the MDS, click `Add Connector`.
 
 ![add-connector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0c7c6837-6916-4119-937b-68582a2d3278)
 
-Select "I have a connector".
+Select `I have a connector`.
 
 ![choose-connector-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/5ce7abed-034d-4477-9dc0-edbc91b61502)
 
-Fill out the "Add Connector Details" form and click "Next" to proceed.
+Fill out the "Add Connector Details" form and click `Next` to proceed.
 
 ![register-connector-form](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/912b06ec-e61e-4506-828a-2598bf8017ec)
 
-After entering your Connector details, you now need to give the stated information in the "Generate Certificate" form and click "Generate & Download Certificate".
+After entering your Connector details, you now need to give the stated information in the "Generate Certificate" form and click `Generate & Download Certificate`.
 
 ![register-connector-generate-certificate](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/95c21bdb-aa42-495a-b0c4-231616f7b26f)
 
 The certificate will automatically be filled into the respective field in the registration form and the download will be triggered.
-Click on “Register Connector” to finalize the connector registration process.
+Click on `Register Connector` to finalize the connector registration process.
 
 ![register-connector-finish](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e7d3701d-ece1-4bb8-bcec-5c3d68cca53d)
 
