@@ -1,6 +1,6 @@
 ## Offer data via Frontend
 
-When the MDS EDC UI is opened, the dashboard with information about the connector is displayed. All further steps start from here. The dashboard contains a lot of useful information about your Connector, from the number of assets up to the connector endpoint or information about the DAPS to which the Connector is connected.
+When the MDS EDC UI is opened, the dashboard with information about the Connector is displayed. All further steps start from here. The dashboard contains a lot of useful information about your Connector, from the number of assets up to the Connector endpoint or information about the DAPS to which the Connector is connected.
 
 ![image](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/9acb7a21-d468-4c12-bf48-b4bd9ed60fa9)
 
@@ -40,7 +40,7 @@ By clicking on the asset you created, you can see the details of the asset and c
 If an offer for the created asset is to be published in the dataspace later, restrictions can be placed via policies on who should be able to see the offer or whether it should only be negotiable at a certain point in time. When a contract is later offered to the dataspace, assets are then linked to the policies. If such restrictions are intended, a policy must now be created that reflects these specific intended restrictions.
 
 Click the `Policies` tab. The following policies are currently implemented and are either selectable when creating a new policy or already pre-defined:
-- Connector-Restricted-Usage: Your data offer can be consumed only through connectors you whitelist in this policy.
+- Connector-Restricted-Usage: Your data offer can be consumed only through Connectors you whitelist in this policy.
 - Time-Period-Restricted: Your data offer can be consumed within the given time range only.
 - always-true: This policy does not need to be created and is already predefined. The data offer can be viewed by everyone and a contract can be negotiated at any time and the data can be transferred at any time.
 
@@ -57,7 +57,7 @@ The data offering is now visible in the dataspace under the set conditions.
 
 Utilize the access policy to determine how the data offer can be accessed and viewed by others. Opt for the "always-true" policy to make the data offer visible to all members in the MDS.
 
-To ensure that consumption requires prior negotiation and agreement, employ the "connector-restricted" policy as the contract policy. Specify your own connector endpoint URL as the Connector. This combination allows the data offer to be visible to all, but only your specified Connector can successfully negotiate access to the data offer.
+To ensure that consumption requires prior negotiation and agreement, employ the "connector-restricted" policy as the contract policy. Specify your own Connector endpoint URL as the Connector. This combination allows the data offer to be visible to all, but only your specified Connector can successfully negotiate access to the data offer.
 
 Should a request for consumption arise from another member, you'll need to create a new connector-restricted policy and link it with the existing asset. No additional asset creation is necessary in this process.
 
