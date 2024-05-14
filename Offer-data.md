@@ -92,7 +92,7 @@ curl \
  
 ## Offer data via API
 
-tbd
+Then you need to create a custom json request for the asset creation. Please use [this one](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/asset_creation_minimal.json) as minimal template or [this one](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/asset_creation_all_attributes.json) as template with all available attributes.
 
 ## Offer data via API using parametrization 
 
