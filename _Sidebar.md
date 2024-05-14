@@ -12,6 +12,7 @@
     * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
       * [Offer data via Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#offer-data-via-frontend) 
       * [Offer data via Frontend using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#offer-data-via-frontend-using-parametrization)
+      * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#access-to-api)
       * [Offer data via API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#offer-data-via-api)
       * [Offer data via API using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#offer-data-via-api-using-parametrization)
     * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
