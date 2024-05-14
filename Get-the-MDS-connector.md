@@ -8,6 +8,8 @@ Environments can be switched via the selector in the top bar of the MDS Portal.
 The selection is global and affects all areas of the portal that deal with connectors.
 Also, the amount of free CaaS is limited per environment.
 
+<br/>
+
 ## Connectors
 
 The Eclipse Dataspace Components (EDC) Connector is the key component for connecting to the MDS and providing and consuming data.
@@ -15,6 +17,7 @@ There are two options to access the MDS with:
 
 - Connector-as-a-Service (CaaS)
 - On-premise installation
+<br/>
 
 ### Connector-as-a-Service 
 
@@ -57,6 +60,7 @@ Once the account has been confirmed, a password and 2FA has been set up, users c
 After logging into the portal and clicking on Connectors, you can see the list of your connectors and, for example, use this list to access the frontend of your CaaS.
 
 ![image](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/2e090eb6-880a-4f49-8ede-4c1b4915f88c)
+<br/>
 
 ### On-premise installation
 
@@ -93,6 +97,7 @@ On the following page you will find further instructions on how to set up your o
 Find your newly registered Connector in the "Connectors" list.
 
 ![connector-list-with-example-edc](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/d96cd622-c9ba-46f6-a5f2-06da304b0de2)
+<br/>
 
 #### 2. Setup and configure the connector
 
