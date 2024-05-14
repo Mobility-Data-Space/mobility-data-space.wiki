@@ -96,4 +96,4 @@ Then you need to create a custom json request for the asset creation. Please use
 
 ## Offer data via API using parametrization 
 
-tbd
+Please use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/asset_creation_param.json) as example. Don't forget to set your own base URL. 
