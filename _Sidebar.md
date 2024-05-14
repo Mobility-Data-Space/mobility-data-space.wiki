@@ -22,13 +22,11 @@
       * [Consume data via API using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#consume-data-via-api-using-parametrization)
   * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration)
     * [User management](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management)
-    * Organisation management --> fehlt
     * [Dashboard and Reporting](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#dashboard--reporting)
-    * Ticket system --> fehlt
   * [MDS Support](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
 * **Useful information**
   * [FAQ](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ)
-  * Glossary --> fehlt
+  * Glossary
   * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
   * [MDS Ontology](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology)
-  * Tools --> fehlt
+  * Templates
