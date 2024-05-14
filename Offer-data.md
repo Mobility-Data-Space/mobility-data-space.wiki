@@ -77,6 +77,8 @@ Press `Create` to create an offer. Then create a Contract offer as described abo
 
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/99f1c593-94e8-496c-97df-e4e3c91c076b width=400>
 
+## Access to API
+
 ## Offer data via API
 
 tbd
