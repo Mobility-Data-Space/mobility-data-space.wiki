@@ -30,4 +30,4 @@
   * Glossary
   * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
   * [MDS Ontology](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology)
-  * Templates
+  * [Templates](https://github.com/Mobility-Data-Space/mobility-data-space/tree/main/templates)
