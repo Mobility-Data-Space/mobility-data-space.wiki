@@ -131,6 +131,8 @@ The requirements and concrete steps needed for the deployment of an EDC in a com
     - The Protocol API must be reachable via the internet.
     - Exposing the UI or the Management Endpoint to the internet requires an intermediate auth proxy.
 
+You can use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/connector_with_traefik.yaml) to deploy the connector with [Traefik reverse proxy](https://de.wikipedia.org/wiki/Traefik).
+
 **Adjustment of parameters**
 
 If the EDC is deployed in a company infrastructure, regardless of what the infrastructure actually looks like, some of the parameters also present in the docker-compose must be adjusted, to no longer point to localhost.
