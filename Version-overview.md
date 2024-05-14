@@ -1,4 +1,3 @@
-# Current versions and release notes
 
 ## Prod-next
 | Component       | Version      | Release Note                                                                                                                     |
