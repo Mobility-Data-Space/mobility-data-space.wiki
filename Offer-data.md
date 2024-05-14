@@ -79,7 +79,7 @@ Press `Create` to create an offer. Then create a Contract offer as described abo
 
 ## Access to API
 
-**For the CaaS** you need an access token to call your CaaS-API. Please contact your CaaS-Provider to get your client id, client secret and access token url of your CaaS. Then create the following auth script.
+**For the CaaS** you need an access token to call your CaaS-API. Please contact your CaaS-Provider to get your client id, client secret and access token url of your CaaS. Then create the following auth script or you can download this template from [here](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/api_authent_curl.sh).
 <pre>
 curl \
 -d 'grant_type=client_credentials' \
