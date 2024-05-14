@@ -1,7 +1,3 @@
-# **THIS PAGE IS CURRENTLY UNDER CONSTRUCTION. **
-
-***
-
 **This wiki is specifically designed for members of the Mobility Data Space who have already signed the membership contract and wish to actively participate in the data exchange. If you are not a member yet, please use the [contact form](https://mobility-dataspace.eu/contact?formselect-member-link=1#c786) on our website to reach out to our Community Team.**
 
 ***
