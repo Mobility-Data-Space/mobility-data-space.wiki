@@ -28,6 +28,8 @@ As a member of the Mobility Data Space, you can click the "Login as MDS User" bu
 
 <img width="1446" alt="Mds Support Ticket List" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/113348044/509df739-8e1c-4b90-8624-47dde78996be">
 
+After successfully logging in into the MDS Ticket-System you get an overview of all tickets.
+
 # 5. New Ticket – General
 
 <img width="1470" alt="Mds Support New Ticket" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/113348044/a489cd1b-41d1-4018-854c-31452fc0899e">
