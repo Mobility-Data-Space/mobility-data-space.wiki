@@ -10,7 +10,7 @@ The User Journey starts in the MDS Portal. When the User wants to get to the Sup
 
 By clicking on the "MDS Support" Button the User gets redirected to the Ticketing-System.
 
-# 2. Log in with MDS-ID
+# 2. Log in
 
 <img width="1098" alt="Mds Support Login" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/113348044/60b158fc-db4a-4246-9c93-b3e716029858">
 
