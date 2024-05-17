@@ -1,5 +1,6 @@
 ## Organization Registration
 
+You can access the MDS Portal at https://portal.mobility-dataspace.eu/ <br/>
 If your organization is not yet registered in the MDS Portal, there are two possibilities to get started.
 <br/>
 
