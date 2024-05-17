@@ -6,9 +6,9 @@ _Expected audience of this tutorial: We assume, the reader of this tutorial to b
 
 # MDS Test environment
 
-## 1. Get your docker-compose
+## 1. Get your docker-compose 
 
-**Download** the [docker-compose.zip](https://github.com/Mobility-Data-Space/mobility-data-space/files/15049127/docker-compose.zip)
+**Download** the [docker-compose.zip](https://github.com/Mobility-Data-Space/mobility-data-space/files/15345021/docker-compose.zip)
 
 ## 2. Extract
 
