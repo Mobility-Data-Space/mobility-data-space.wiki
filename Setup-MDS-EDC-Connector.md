@@ -8,7 +8,7 @@ _Expected audience of this tutorial: We assume, the reader of this tutorial to b
 
 ## 1. Get your docker-compose 
 
-**Download** the [docker-compose.zip](https://github.com/Mobility-Data-Space/mobility-data-space/files/15345021/docker-compose.zip)
+**Download** the [docker-compose.zip](https://github.com/user-attachments/files/15613742/docker-compose.zip)
 
 ## 2. Extract
 
