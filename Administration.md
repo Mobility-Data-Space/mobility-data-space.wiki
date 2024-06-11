@@ -23,12 +23,12 @@ As an Admin you are able to:
 ### User Invitation
 
 As described above, to invite new users into your organization, you must have the role Admin!
-New users can be invited by clicking on "Invite User".
+New users can be invited by clicking on `Invite User`.
 
 ![invitation-form](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/b6b7f478-7a05-496a-8c62-f1c96ea7062a)
 
 Specify the user's name, email and role.
-Click on "Send invitation" to add the user to the list of registered users.
+Click on `Send invitation` to add the user to the list of registered users.
 
 ![invited-user](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f7208138-e043-400a-b2a6-1ddb5700ac02)
 
