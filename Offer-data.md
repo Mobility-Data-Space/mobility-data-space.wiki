@@ -92,7 +92,7 @@ curl \
  
 ## Offer data via API
 
-Then you need to create a custom json request for the asset creation. Please use [this one](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/asset_creation_minimal.json) as minimal template or [this one](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/asset_creation_all_attributes.json) as template with all available attributes.
+Then you need to create a custom json request for the asset creation. Please use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/asset_creation_all_attributes.json) as template with all available attributes and just remove attributes you not needed.
 
 Last but not least you need to send the json request to your API (in case of CaaS using the authorisation token from the auth script). You can just use [this python script](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/api_request.py) as example or write your own script.
 Note: use the endpoint POST `[Connector base url]/api/management/v3/assets `for asset creation.
