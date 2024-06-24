@@ -97,7 +97,7 @@ After entering your Connector details, you now need to give the stated informati
 The certificate will automatically be filled into the respective field in the registration form and the download will be triggered.
 Click on `Register Connector` to finalize the connector registration process.
 
-![register-connector-finish](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/e7d3701d-ece1-4bb8-bcec-5c3d68cca53d)
+![register-connector-finish](https://github.com/Mobility-Data-Space/mobility-data-space/assets/150146110/0cefb130-a1a6-4209-afef-d57c91fe8923)
 
 On the following page you will find further instructions on how to set up your on-premise Connector and a link to the open-source repository edc-extensions providing all you need to set up your Connector.
 
