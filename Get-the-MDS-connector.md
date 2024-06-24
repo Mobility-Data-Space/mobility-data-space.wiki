@@ -64,12 +64,19 @@ After logging into the portal and clicking on Connectors, you can see the list o
 
 ### On-premise installation
 
-The installation of an on-premise connector consists of two steps:
+The installation of an on-premise connector consists of three steps:
 
-1. Register your connector. 
-2. Set up and configure the connector.
+1. Plan your deployment
+2. Register your connector. 
+3. Set up and configure the connector.
 
-#### 1. Register your connector
+
+#### 1. Plan your deployment
+In order to start the deployment, you need to define a (sub)domain for your connector. Through this domain your connector will be exposed to the internet and it will be the base-url of the connector's management-API.
+In order to secure the access to your connector, please follow our [guidelines](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC-Connector#tips-for-a-deployment-in-the-company-infrastructure).
+
+
+#### 2. Register your connector
 
 If you seek to add a Connector to your organization in the MDS, click `Add Connector`.
 
@@ -99,7 +106,7 @@ Find your newly registered Connector in the "Connectors" list.
 ![connector-list-with-example-edc](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/d96cd622-c9ba-46f6-a5f2-06da304b0de2)
 <br/>
 
-#### 2. Setup and configure the connector
+#### 3. Setup and configure the connector
 
 We recommend using the MDS version of the Eclipse Dataspace Connector, which is used as reference for configuration. Nevertheless, you can use any other connector which is compatible with the EDC, MDS Catalogue and MDS Logging House.
 
