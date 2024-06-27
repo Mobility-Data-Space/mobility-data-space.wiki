@@ -1,5 +1,5 @@
 
-## Prod-next
+## Prod-next (based on MDS-solution MDS 2.1.1)
 | Component       | Version      | Release Note                                                                                                                     |
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | MDS-Portal      | 2.3.0        | [https://github.com/sovity/authority-portal/releases](https://github.com/sovity/authority-portal/releases)                       |
@@ -10,7 +10,7 @@
 
 <br/>
 
-## Test-next
+## Test-next (based on MDS-solution MDS 2.1.1)
 | Component       | Version      | Release Note                                                                                                                     |
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | MDS-Portal      | 2.3.0        | [https://github.com/sovity/authority-portal/releases](https://github.com/sovity/authority-portal/releases)                       |
