@@ -94,7 +94,8 @@ After entering your Connector details, you now need to give the stated informati
 
 ![register-connector-generate-certificate](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/95c21bdb-aa42-495a-b0c4-231616f7b26f)
 
-The certificate will automatically be filled into the respective field in the registration form and the download will be triggered.
+The certificate will automatically be filled into the respective field in the registration form and the download will be triggered. You will need the cerificate later during the Connector setup.
+
 Click on `Register Connector` to finalize the connector registration process.
 
 ![register-connector-finish](https://github.com/Mobility-Data-Space/mobility-data-space/assets/150146110/0cefb130-a1a6-4209-afef-d57c91fe8923)
