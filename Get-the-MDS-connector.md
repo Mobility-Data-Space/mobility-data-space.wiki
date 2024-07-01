@@ -99,7 +99,7 @@ Click on `Register Connector` to finalize the connector registration process.
 
 ![register-connector-finish](https://github.com/Mobility-Data-Space/mobility-data-space/assets/150146110/0cefb130-a1a6-4209-afef-d57c91fe8923)
 
-On the following page you will find further instructions on how to set up your on-premise Connector and a link to the open-source repository edc-extensions providing all you need to set up your Connector.
+We recommend saving this data temporarily, you will need it later during the Connector setup. On the following page you will find further instructions on how to set up your on-premise Connector and a link to the open-source repository edc-extensions providing all you need to set up your Connector.
 
 Find your newly registered Connector in the "Connectors" list.
 
