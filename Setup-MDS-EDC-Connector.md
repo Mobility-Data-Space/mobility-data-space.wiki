@@ -27,7 +27,7 @@ Use the data you saved after the connector registration to adjust the following 
       EDC_LOGGINGHOUSE_EXTENSION_URL: https://clearing-next.test.mobility-dataspace.eu
   ```
 
-**Adjust the Connector name, description and company details.** Use the (sub)domain name you defined by deployment planning as Connector domain.
+**Adjust the Connector name, description, company details and Connector domain.** Use the (sub)domain name you defined by deployment planning as Connector domain.
  ```
    # Connector Localized Name / Title
    MY_EDC_TITLE: "EDC Connector"
