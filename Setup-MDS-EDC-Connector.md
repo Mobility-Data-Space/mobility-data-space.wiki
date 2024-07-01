@@ -83,8 +83,6 @@ Use the data you saved after the connector registration to adjust the following 
       EDC_OAUTH_PROVIDER_JWKS_URL: https://daps-next.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/certs
       EDC_LOGGINGHOUSE_EXTENSION_URL: https://clearing-next.mobility-dataspace.eu
   ```
-Now they are pointing to the MDS productive environment.
-
 Then follow the steps for [obtaining a certificate for the MDS Productive Environment](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/1.-Step-(Connector-Certificate)#mds-productive-environment) and the steps above under `Use your certificate` and replace your test certificate with the productive one.
 
 # Worth mentioning when coming from MDS EDC v4.2.1
