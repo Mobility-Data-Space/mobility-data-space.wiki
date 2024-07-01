@@ -46,7 +46,9 @@ Use the data you saved after the connector registration to adjust the following 
    MY_EDC_MAINTAINER_NAME: "Example GmbH"
 
    # Connector Domain
-   MY_EDC_FQDN: "connector.com"
+   MY_EDC_FQDN: "[your connector domain]"
+   EDC_UI_MANAGEMENT_API_URL: https://[your connector domain]/api/management
+   EDC_DSP_CALLBACK_ADDRESS: https://[your connector domain]/api/dsp
  ```
 
 **Use your certificate**
