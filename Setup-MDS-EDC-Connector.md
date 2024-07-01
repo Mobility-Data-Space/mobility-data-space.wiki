@@ -16,18 +16,18 @@ _Expected audience of this tutorial: We assume, the reader of this tutorial to b
 
 ## 3. Adjust your docker-compose
 
-**Check the settings.** Open the `docker-compose.yaml` file.
+**Open the `docker-compose.yaml` file and re-configure your Connector meta data**
 
-  * The settings are preconfigured to connect to the test environment, assuming the DAPS is a Keycloak DAPS in MDS 2.0:
+Use the data you saved after the connector registration to adjust the following attributes (settings are preconfigured for the test environement)
+
   ```
+      MY_EDC_PARTICIPANT_ID: [The value of this variable must correspond to the MDS-ID assigned to you by MDS]
       EDC_OAUTH_TOKEN_URL: https://daps-next.test.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/token
       EDC_OAUTH_PROVIDER_JWKS_URL: https://daps-next.test.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/certs
       EDC_LOGGINGHOUSE_EXTENSION_URL: https://clearing-next.test.mobility-dataspace.eu
   ```
 
-## 4. Configure your Connector meta data
-
-**Adjust the Connector metadata** in the `docker-compose.yaml` file, to make them suitable for your company details.
+**Adjust the Connector name, description and company details.** Use the (sub)domain name you defined by deployment planning as Connector domain.
  ```
    # Connector Localized Name / Title
    MY_EDC_TITLE: "EDC Connector"
@@ -49,24 +49,20 @@ _Expected audience of this tutorial: We assume, the reader of this tutorial to b
    MY_EDC_FQDN: "connector.com"
  ```
 
-## 5. Retrieve your certificate
-
-**Get your certificate** for the MDS test environment [as explained here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Get-the-MDS-connector#1-register-your-connector). If you are not registered at the MDS Portal, [please register first](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal).
-
-  * Please be aware, that the attributes in the `docker-compose.yaml` file are aligned with the data of your certificate.
-
-## 6. Use your certificate
+**Use your certificate**
  
   * Make sure you're on Linux or on a bash console (e.g. WSL or Git Bash) and have openssl and keytool installed (you can use [chocolatey](https://chocolatey.org/install) to easily install openssl and keytool)
   * Download the following script: [Generate SKI AKI](https://github.com/sovity/edc-extensions/blob/main/docs/deployment-guide/goals/production/generate_ski_aki.sh)
   * Run the script `./generate_ski_aki.sh [filepath].p12 [password]` and substitute [filepath] to the p12 certificate filepath and [password] to the certificate password.
   *  The jks file will be generated in the same folder as your p12 file and the SKI/AKI combination is printed out in the console. 
   *  Move the generated keystore jks file to the same folder as the `docker-compose.yaml` and please name the jks file to `keystore.jks`. Alternatively, the first part of the `volume` specification of the `keystore` entry of the `edc` in the `docker-compose.yaml` would have to be adjusted accordingly to the name and path of the keystore file, so it get's mounted into the edc docker container.
-  *  `EDC_OAUTH_CLIENT_ID`: Copy the SKI:AKI combination to this variable in the `docker-compose.yaml` file.
-  *  `EDC_KEYSTORE_PASSWORD`: Adjust this variable in the `docker-compose.yaml` file to your selected keystore password.
-  *  `MY_EDC_PARTICIPANT_ID`: The value of this variable must correspond to the MDS-ID assigned to you by MDS.
+   
+```
+    EDC_OAUTH_CLIENT_ID: [Copy the SKI:AKI combination you have just generated]
+    EDC_KEYSTORE_PASSWORD: [Adjust to your selected keystore password].
+ ```
 
-## 7. Start your EDC using docker
+## 4. Start your EDC using docker
   *  Login into GitHub Container Registry (GHCR): `$ docker login ghcr.io` You can also login using [a GitHub token](https://github.com/settings/tokens): `echo [token] | docker login ghcr.io -u [username] --password-stdin ` 
   *  Fetch latest images via `$ docker compose pull` in the docker-compose file folder
   *  Start via `$ docker compose up` in the docker-compose file folder
@@ -80,8 +76,9 @@ For further information (a.o. our Postman collection) see our [Q&A section](http
 
 # MDS Productive environment
 
-Change following environment variables in the `docker-compose.yaml` file, to point to the producitve MDS Keycloak DAPS in MDS 2.0: 
+Use the data you saved after the connector registration to adjust the following attributes (settings are preconfigured for the productive environement)
   ```
+      MY_EDC_PARTICIPANT_ID: [The value of this variable must correspond to the MDS-ID assigned to you by MDS]
       EDC_OAUTH_TOKEN_URL: https://daps-next.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/token
       EDC_OAUTH_PROVIDER_JWKS_URL: https://daps-next.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/certs
       EDC_LOGGINGHOUSE_EXTENSION_URL: https://clearing-next.mobility-dataspace.eu
