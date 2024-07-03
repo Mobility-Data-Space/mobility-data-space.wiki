@@ -55,9 +55,13 @@ The data offering is now visible in the dataspace under the set conditions.
 
 ### To publish a data offer in the Catalogue while ensuring it cannot be immediately consumed without prior agreement, follow this workaround:
 
-Utilize the access policy to determine how the data offer can be accessed and viewed by others. Opt for the "always-true" policy to make the data offer visible to all members in the MDS.
+This process applies to commerical data offerings which are not available for immediate consumption by other members and only serve the purpose of advertising a data offering in the MDS in the data catalogue.
 
-To ensure that consumption requires prior negotiation and agreement, employ the "connector-restricted" policy as the contract policy. Specify your own Connector endpoint URL as the Connector. This combination allows the data offer to be visible to all, but only your specified Connector can successfully negotiate access to the data offer.
+Please note, that you shall name a contact option in the asset description (e.g. e-mail address) so that other participants can get in touch with you.
+
+Utilize the access policy to determine how the data offer can be viewed by others. Opt for the "always-true" policy to make the data offer visible to all members in the MDS.
+
+To ensure that consumption requires prior negotiation and agreement, employ the "connector-restricted" policy as the contract policy. Specify your own Connector endpoint URL as the Connector. This combination allows the data offer to be visible to all, however negotitation of this data offer is not possible and results in an error message.
 
 Should a request for consumption arise from another member, you'll need to create a new connector-restricted policy and link it with the existing asset. No additional asset creation is necessary in this process.
 
