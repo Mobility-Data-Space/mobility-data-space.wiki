@@ -59,11 +59,11 @@ This process applies to commerical data offerings which are not available for im
 
 Please note, that you shall name a contact option in the asset description (e.g. e-mail address) so that other participants can get in touch with you.
 
-Utilize the access policy to determine how the data offer can be viewed by others. Opt for the "always-true" policy to make the data offer visible to all members in the MDS.
+Use the access policy to determine how the data offer can be viewed by others. Opt for the "always-true" policy to make the data offer visible to all members in the MDS.
 
-To ensure that consumption requires prior negotiation and agreement, employ the "connector-restricted" policy as the contract policy. Specify your own Connector endpoint URL as the Connector. This combination allows the data offer to be visible to all, however negotitation of this data offer is not possible and results in an error message.
+To ensure that consumption requires prior negotiation and agreement, set the "connector-restricted" policy as the contract policy. Specify your own Connector endpoint URL as the Connector. This combination allows the data offer to be visible to all, however negotitation of this data offer is not possible and results in an error message.
 
-Should a request for consumption arise from another member, you'll need to create a new connector-restricted policy and link it with the existing asset. No additional asset creation is necessary in this process.
+Should you get a request for consumption (per contact option you mentioned in the offer description) from another member and you are agreed on commercial conditions, you'll need to create a new connector-restricted policy with the connector URL of this member and link it with the existing asset. No additional asset creation is necessary in this process.
 
 ## Offer data via Frontend using parametrization 
 
