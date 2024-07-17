@@ -10,13 +10,14 @@
 | Content type |  0..*  |  String | Content type of the dataset | application/json |
 | Endpoint Documentation |  0..1  | URL | Documentation describing the dataset, its parameters and values | https://api.hamburg.de/datasets/v1/verkehrslage//api?f=html |
 | Publisher |  0..1  | URL | Homepage of the participant who makes the dataset available within the MDS | https://mobility-dataspace.eu/ |
+| Organization |  0..1  | String | Legal name of the participant who makes the dataset available within the MDS | DRM GmbH |
 | Standard licence |  0..1  | URL | License under which is the dataset available | https://www.govdata.de/dl-de/by-2-0 |
 | Data Category |  1  |  Enumeration | Vordefined [MDS Data Category](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#data-category) | Traffic Flow Information |
 | Data Subcategory |  0..1  |  Enumeration | Vordefined [MDS Data Subcategory](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#data-subcategory) | Realtime Traffic Flow Data |
 | Data Model |  0..1  |  String | Mobility Data Standard (e.g. DATEX II, TPEG) | Proprietary |
 | Transport Mode |  0..1  |  Enumeration | Vordefined [Transport Mode](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#transport-mode) | Road |
 | Geo Reference Model |  0..1  |  String | Geo Referencing Method (e.g. OpenLR) | GeoJSON |
-| Sovereign |  0..1  |  String | Owner of the dataset | LGV Hamburg |
+| Sovereign |  0..1  |  String | Legal name of the owner of the dataset | LGV Hamburg |
 | Data update frequency |  0..1  |  String | How often is the dataset updated. | Every 5 min. |
 | Geo location |  0..1  |  String | Simple description of the relevant geolocation. | Hamburg and vicinity |
 | NUTS location |  0..*  |  String | NUTS code(s) for the relevant geolocation. | DE60 |
