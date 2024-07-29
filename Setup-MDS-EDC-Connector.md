@@ -52,7 +52,7 @@ Use the data you saved after the connector registration to adjust the following 
 
    # Management API Key
    # high entropy recommended when configuring the value (length, complexity, e.g. [a-zA-Z0-9+special chars]{32+ chars})
-   EDC_API_AUTH_KEY: ApiKeyDefaultValue
+   EDC_API_AUTH_KEY: [your API Key value]
  ```
 
 **Use your certificate**
