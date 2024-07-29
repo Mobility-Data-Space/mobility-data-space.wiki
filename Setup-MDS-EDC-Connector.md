@@ -49,6 +49,10 @@ Use the data you saved after the connector registration to adjust the following 
    MY_EDC_FQDN: "[your connector domain]"
    EDC_UI_MANAGEMENT_API_URL: https://[your connector domain]/api/management
    EDC_DSP_CALLBACK_ADDRESS: https://[your connector domain]/api/dsp
+
+   # Management API Key
+   # high entropy recommended when configuring the value (length, complexity, e.g. [a-zA-Z0-9+special chars]{32+ chars})
+   EDC_API_AUTH_KEY: ApiKeyDefaultValue
  ```
 
 **Use your certificate**
