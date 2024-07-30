@@ -50,8 +50,9 @@ Use the data you saved after the connector registration to adjust the following 
    EDC_UI_MANAGEMENT_API_URL: https://[your connector domain]/api/management
    EDC_DSP_CALLBACK_ADDRESS: https://[your connector domain]/api/dsp
 
-   # Management API Key
+   # Management API Keys
    # high entropy recommended when configuring the value (length, complexity, e.g. [a-zA-Z0-9+special chars]{32+ chars})
+   EDC_UI_MANAGEMENT_API_KEY: [your API Key value]
    EDC_API_AUTH_KEY: [your API Key value]
  ```
 
