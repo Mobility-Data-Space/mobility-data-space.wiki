@@ -27,7 +27,7 @@
   * [MDS Support](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
 * **Useful information**
   * [FAQ](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ)
-  * Glossary
+  * [Glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md)
   * [MDS Asset Attributes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes)
   * [MDS Ontology](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology)
   * [Templates](https://github.com/Mobility-Data-Space/mobility-data-space/tree/main/templates)
