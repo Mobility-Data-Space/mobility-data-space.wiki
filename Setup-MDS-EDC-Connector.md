@@ -26,6 +26,7 @@ Use the data you saved after the connector registration to adjust the following 
       EDC_OAUTH_PROVIDER_JWKS_URL: https://daps-next.test.mobility-dataspace.eu/realms/DAPS/protocol/openid-connect/certs
       EDC_LOGGINGHOUSE_EXTENSION_URL: https://clearing-next.test.mobility-dataspace.eu
   ```
+Note: Please read [this hint](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ#can-i-change-the-mds-id-in-my-on-prem-connector-on-the-fly) if you are going to change the MY_EDC_PARTICIPANT_ID value later.
 
 **Adjust the Connector name, description, company details, Connector domain and API keys.** Use the (sub)domain name you defined by deployment planning as Connector domain.
  ```
