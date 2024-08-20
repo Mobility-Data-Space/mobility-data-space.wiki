@@ -30,7 +30,7 @@ No, you need two connectors in the same environment to test the provider-consume
 
 ### Can I change the MDS Id in my on-prem connector on-the-fly?
 
-No. Especially if you are provider and already have successfully negotiated contracts. On-the-fly change of the MDS Id will cause inconsistencies. If you want to re-start your connector with a new MDS ID you have to clean up the deployment before (all containers, images, volumes shall be deleted).
+No. Especially if you are provider and already have successfully negotiated contracts. On-the-fly change of the MDS Id (MY_EDC_PARTICIPANT_ID) will cause inconsistencies. If you want to re-start your connector with a new MDS ID you have to clean up the deployment before (all containers, images, volumes shall be deleted).
 
 <br/>
 
