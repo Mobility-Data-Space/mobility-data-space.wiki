@@ -24,7 +24,13 @@ No, it is not possible. Either both connectors should run locally or both connec
 
 ### Can I consume data from my own connector?
 
-No, you need two connectors in the same environment to test the provider-consumer chain. However you can use the permanently available MDS connector as provider in the test environment (just insert the address https://mds-test-next-001.prod-sovity.azure.sovity.io/api/dsp in the field Catalog Browser/Connector Endpoint of your connector).
+No, you need two connectors in the same environment to test the provider-consumer chain. 
+
+**As data consumer** you can use the permanently available MDS connector as data provider in the test environment (just insert the address https://mds-test-next-001.prod-sovity.azure.sovity.io/api/dsp in the field Catalog Browser/Connector Endpoint of your connector).
+
+**As data provider with on-prem connector** you can additionally request a CaaS in the same environment and use this CaaS as consumer connector.
+
+**As data provider with CaaS** you need support from another MDS participant who already has a connector in the same enivronment or support from the MDS. In the last case please [open the ticket](https://support.mobility-dataspace.eu/) with an exact description what should be tested.
 
 <br/>
 
