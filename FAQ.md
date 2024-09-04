@@ -40,6 +40,12 @@ No. Especially if you are provider and already have successfully negotiated cont
 
 <br/>
 
+### I have a new phone. How can I log in to my portal account?
+
+If you change the device used to perform the two factor authentification the configuration of the One Time Passcode (OTP) has to be reset. To reset your OTP-Configuration please get in touch with your contact person at the MDS. If you are unsure on whom to contact please use this [form](https://mobility-dataspace.eu/contact) to get in touch with us.
+
+<br/>
+
 ### Do you have any further questions?
 
 Please don't hesitate to contact us via the [MDS Support System](https://support.mobility-dataspace.eu/)
