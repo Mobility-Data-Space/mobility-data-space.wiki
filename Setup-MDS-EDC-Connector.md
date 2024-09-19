@@ -29,6 +29,7 @@ Use the data you saved after the connector registration to adjust the following 
 Note: Please read [this hint](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ#can-i-change-the-mds-id-in-my-on-prem-connector-on-the-fly) if you are going to change the MY_EDC_PARTICIPANT_ID value later.
 
 **Adjust the Connector name, description, company details, Connector domain and API keys.** Use the (sub)domain name you defined by deployment planning as Connector domain.
+Please use the same company name as MY_EDC_CURATOR_NAME as registered in the MDS Portal.
  ```
    # Connector Localized Name / Title
    MY_EDC_TITLE: "EDC Connector"
