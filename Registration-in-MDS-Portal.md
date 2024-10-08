@@ -36,7 +36,7 @@ As a participant in the MDS, you can have one of the following roles:
 ## User Registration & Profile
 
 If your organization is already registered in the MDS Portal, you can register as a user by receiving an invitation from an organization Admin.
-Therefore, please ask one of your Admins to send you an invitation.
+Therefore, please ask one of your Admins to send you an invitation. The invitation is valid for 12 hours. If the user does not activate their account within this period, they will be automatically removed from the organization's user list. If needed, a new invitation can be sent.
 
 A user can see their role in the profile by clicking on their name in the top right corner and then `My Profile`.
 
