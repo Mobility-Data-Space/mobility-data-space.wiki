@@ -75,3 +75,29 @@ Click the `Policies` tab. The following policies are currently implemented and a
 
 Example of creating a Time-Period-Restricted policy for 2024:
 ![300766560-6c3a5db9-3594-4cd7-9ed6-b28a0c1d5843](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/731e7e71-1a55-4b6d-908c-62b07bfdf91e)
+
+### Create a data offer.
+
+Create a data offer using the `Data Offer` tab. Choose a unique ID for your contract offer and select already defined policies and data asset(s). Hier you are able to choose different policies for visibility and availability of the offer.
+
+![300767246-50179f21-dc9a-4455-9ad4-6a5c39a61352](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/23f39ba4-a9c9-438e-97cc-a07275440ed0)
+
+The data offering is now visible in the dataspace, if chosen policies allow this.
+
+## Offer data via Frontend using parametrization 
+
+Define General and advanced information for your offer as described above.
+
+Additionally you can list in the field `Description` parameters which should be used on the consumer side. For the link to a documentaion please use the field `Endpoint Documentation`.
+
+<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/0e2cec5e-4029-4c3a-bb82-2bee67b122fb width=600>
+
+In the `Datasource Information` part enable the Method parameterization, Path parameterization and Query Param parameterization and set the base URL (e.g. https://api.hamburg.de)
+
+<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/fd079cfc-b102-42eb-8d2b-a96ab2b53a04 width=600>
+
+Press `Create` to create an offer. Then create a Contract offer as described above. In a short time you will see this offer in the Catalog.
+
+<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/99f1c593-94e8-496c-97df-e4e3c91c076b width=400>
+
+You can use both the data offer wizard and separated flow (as described above) to create a parametrized data offer. 
