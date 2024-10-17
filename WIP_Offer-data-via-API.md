@@ -20,7 +20,9 @@ Note: use the endpoint `POST [Connector base url]/api/management/v3/assets` for 
 
 Please use this [Postman collection](https://github.com/sovity/edc-extensions/blob/main/docs/api/postman_collection.json) as template to define customized policies and Contract Definitions. 
 
-For the creation of a contract definition with multiple assets you can use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/contract_definition_with_multiple_assets.json). Note: use the endpoint `POST [Connector base url]/api/management/v2/contractdefinitions` for contract definition creation.
+For the creation of a contract definition with multiple assets you can use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/contract_definition_with_multiple_assets.json). 
+
+**Note:** use the endpoint `POST [Connector base url]/api/management/v2/contractdefinitions` for contract definition creation.
 
 ## Offer data via API using parametrization 
 
