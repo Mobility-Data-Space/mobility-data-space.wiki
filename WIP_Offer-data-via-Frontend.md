@@ -9,3 +9,14 @@ To make it easier for new participants to get started within mds and to save unn
 The provider can easily transform a **data offer on request** in the standard data offer adiing the data source and descriptive metadata and vice versa.
 
 ![dor1](https://github.com/user-attachments/assets/6a0a5c68-d154-471c-8800-5510502e9b17)
+
+## Data offer creation 
+
+### General information
+
+Generally you have two alternatives for the data offer creation. You can separately create an asset, a policy and then a data offer which combines both ore you can use the data offer wizard to create all necessary components in a flow. The wizard provides you the choice of how the asset should be published in the data space. As soon as everything is filled in and the `Publish` button is pressed, a contract definition is created that publishes the asset in the data space under the specified policies. 
+
+**Note:** Data offer on request can be created with data offer wizard only.
+
+
+
