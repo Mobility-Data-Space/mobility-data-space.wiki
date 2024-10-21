@@ -74,7 +74,7 @@ Policies can also be linked. In other words, several policies can have to be ful
 
 ![Bild15](https://github.com/user-attachments/assets/c4aabaa1-0a24-482a-9f44-f45c202c38c0)
 
-Once defined policies can be later re-used or deleted if no needed.
+Once defined policies can be later re-used. Policies can be also deleted if not needed anymore and not used in existing data offers.
 
 ### Create a data offer
 
