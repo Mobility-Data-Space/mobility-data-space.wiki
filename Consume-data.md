@@ -1,5 +1,7 @@
 ## Consume data via Frontend
 
+### Contract negotiation
+
 When you have the Connector Endpoint of the providing Connector to crawl, click on the tab Catalog Browser and enter the endpoint URL into the "Connector Endpoint" search bar. Your Connector will automatically show you all available offerings of the other Connector, which this Connector is entitled to show by the offerings access policy.
 
 ![consume1](https://github.com/user-attachments/assets/a8f0b680-45c9-4c5b-aa9e-56e44d1ad513)
@@ -22,7 +24,11 @@ When clicking `Negotiate` You will see a prompt asking you to accept the standar
 
 If you haven’t done so already, take a moment to review the  "Standard License" and "Policy" sections in the contract offer. Click anywhere on the screen to go back to the contract offer. Once you’ve reviewed everything, click on the checkbox that says  "I agree to the Data Offer Terms & Conditions". After you’ve checked the box, click on the `Confirm `button.
 
-If the contract negotiation ends successfully with an agreement, the new contract will be visible in the Contracts tab. By clicking on the new contract and pressing the Transfer button, the actual data transfer can be started. Further information about the data sink where the transferred data should be stored needs to be entered. 
+As soon as the contract negotiation ends successfully with an agreement, the new contract will be visible in the Contracts tab.
+
+### Data transfer
+
+By clicking on the new contract and pressing the Transfer button, the actual data transfer can be started. Further information about the data sink where the transferred data should be stored needs to be entered. 
 
 For test purposes and only for public data you can use services like [Webhook](https://webhook.site/), which show all information from incoming HTTP requests.
 
