@@ -15,18 +15,18 @@ The provider can easily transform a **data offer on request** in the standard da
 ### General information
 
 Generally you have two alternatives for the data offer creation. You can separately create an asset, a policy and then a data offer which combines both ore you can use the data offer wizard to create all necessary components in a flow. The wizard provides you the choice of how the asset should be published in the data space. As soon as everything is filled in and the `Publish` button is pressed, a contract definition is created that publishes the asset in the data space under the specified policies. 
-
+ 
 **Note:** Data offer on request can be created with data offer wizard only.
 
 ### Data offer wizard
 
 To create a data offer on request please select `On Request (without data source)`. The following fields must be filled in: "Contact E-Mail", "Preferred Mail Subject", "Title", "Description" (in some UI versions falsely labeled as "Reference files description"), "Data category". 
 
-To create a standard data offer please select `Available (with data source)`. To use more metadata fields please select `Show advanced fields`. Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
+To create a standard data offer please select `Available (with data source)`.  The following fields must be filled in: "Method", "URL", "Title", "Description" (in some UI versions falsely labeled as "Reference files description"), "Data category".To use more metadata fields please select `Show advanced fields`. Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
 
 At the end of the data offer creation process you can select a publishing option. If you select `publish unrestricted` the offer will be published with "Free use" policy (visible and available for all MDS participants). Otherwise you can select `publish restricted` and then you can choose policy you want to have or combine different restrictive policies. More information about policies can be found [here]( https://github.com/Mobility-Data-Space/mobility-data-space/wiki/WIP_Offer-data-via-Frontend#create-a-policy). If you select `Create asset only` the asset will be created, but data offer not, therefore youe asset will be not visible in the MDS catalogue or from a consumer connector. 
 
-**Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please use the flow described below.
+**Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please use the flow described [below](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#create-a-policy).
 
 ###  Create an asset
 
@@ -59,15 +59,22 @@ By clicking on the asset you created, you can see the details of the asset and c
 
 ### Create a policy
 
-If an offer for the created asset is to be published in the dataspace later, restrictions can be placed via policies on who should be able to see the offer or whether it should only be negotiable at a certain point in time. When a contract is later offered to the dataspace, assets are then linked to the policies. If such restrictions are intended, a policy must now be created that reflects these specific intended restrictions.
+By default, the "always true" policy has already been created at the start of the connector. It can be used to offer data to any other connectors in the data space without restrictions.
 
-Click the `Policies` tab. The following policies are currently implemented and are either selectable when creating a new policy or already pre-defined:
-- Connector-Restricted-Usage: Your data offer can be consumed only through Connectors you whitelist in this policy.
-- Time-Period-Restricted: Your data offer can be consumed within the given time range only.
-- always-true: This policy does not need to be created and is already predefined. The data offer can be viewed by everyone and a contract can be negotiated at any time and the data can be transferred at any time.
+![Bild14](https://github.com/user-attachments/assets/f4f893da-af37-460e-be13-0653f37a506a)
 
-Example of creating a Time-Period-Restricted policy for 2024:
-![300766560-6c3a5db9-3594-4cd7-9ed6-b28a0c1d5843](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/731e7e71-1a55-4b6d-908c-62b07bfdf91e)
+If you want to restrict a visibilty or an availability if your asset, these restrictions can be defined via policies. 
+
+Three different types of policies are available:
+* **Evaluation Time**: If this policy type is selected, a date can be specified so that the data offers are only visible or valid until this date.
+* **Participant ID**: With this policy, the data offering can be offered only for specific connectors based on their Connector ID. This Connector ID must be known at this time.
+* **Timespan Restriction**: This policy can be used to specify a time period during which the data offering can be visible or accessed.
+
+Policies can also be linked. In other words, several policies can have to be fulfilled at the same time, as well as different parallels, independently of each other, depending on the selection. 
+
+![Bild15](https://github.com/user-attachments/assets/c4aabaa1-0a24-482a-9f44-f45c202c38c0)
+
+Once defined policies can be later re-used or deleted if no needed.
 
 ### Create a data offer
 
