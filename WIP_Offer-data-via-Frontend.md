@@ -30,9 +30,9 @@ At the end of the data offer creation process you can select a publishing option
 
 ###  Create an asset
 
-Open the `Assets` tab and click on `Create asset`.
+Open the `Assets` tab and click on `Create asset`. At least the mandatory fields marked with an asterisk should be filled out. 
 
-![300753003-60db7674-256e-4dbb-94fe-20272e1b8232](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0eec5cc7-609d-48ce-9025-c5dbae23f139)
+![Bild11](https://github.com/user-attachments/assets/19d1e4b5-eeed-47d1-82a3-afb7d013901e)
 
 Describe your meta-data. As general information you can set e.g.:
 - Name: The name of your data.
@@ -44,25 +44,18 @@ Describe your meta-data. As general information you can set e.g.:
 
 The complete list of the MDS asset attributes with explanations and examples please find [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
 
-![Screenshot 2024-01-30 104126](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/79134e04-fee4-4ec6-888a-d888dfc8caa0)
-
 The Mobility Data Space uses a specific [ontology](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology) for the description of additional mobility related metadata attributes. You need to select at least a suitable data category at 'Advanced Information'.
 
-![Screenshot 2024-01-30 104430](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/c99eba3b-07b1-42e6-8436-6291aa178909)
-
-Define the data source of the asset you want to offer. In addition to the required fields, you can also input parameterization for the URL or method, add query params, add additional required headers or add an API authentication mechanism. Clicking on the `Create` button will create the asset.
-
-![300757511-9add2a27-4a77-454c-91c5-bab456a03a5f](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/90836db1-e1f1-4fdd-aaa5-b2b8d37900ab)
+Then define the data source of the asset you want to offer. In addition to the required fields, you can also input parameterization for the URL or method, add query params, add additional required headers or add an API authentication mechanism. Clicking on the `Create` button will create the asset.
+![Bild13](https://github.com/user-attachments/assets/ac5c0551-ce5e-4c93-ba65-bfd1a554c118)
 
 Congratulations! You have just defined your first MDS asset!
 
-![300760045-6e403b5b-ab1c-4edf-9fe5-80d0e24129d2](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0da6fab0-0d61-4ed8-b3e9-1c8034980c67)
+By clicking on the asset you created, you can see the details of the asset and can also edit or delete it, if it has not been used in a contract.
 
-By clicking on the asset you created, you can see the details of the asset and can also delete it again, if it has not been used in a contract.
+![edit](https://github.com/user-attachments/assets/6469fd3f-16e2-4329-b1bf-54f25c511816)
 
-![Screenshot 2024-01-30 105613](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/d412d515-7cd4-48c2-b22a-36b304c5fef1)
-
-**Important note:** You are also able to edit asset metadata. However, this feature is not intended for complete rewriting of the data offer, but for small modifications, typo corrections and so on. If you want to change essential parts of the data offer description please create a new asset. 
+**Important note:** The editing feature is not intended for complete rewriting of the data offer, but for small modifications like typo corrections and insignificant additions. If you are going to change essential parts of the data offer description please create a new asset. 
 
 ### Create a policy
 
