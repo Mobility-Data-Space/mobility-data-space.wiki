@@ -78,9 +78,14 @@ Once defined policies can be later re-used. Policies can be also deleted if not 
 
 ### Create a data offer
 
-Create a data offer using the `Data Offer` tab. Choose a unique ID for your contract offer and select already defined policies and data asset(s). Hier you are able to choose different policies for visibility and availability of the offer.
+In order to make your data accessible to other data space participants, you have to create a data offer using the `Data Offer` tab. A data offer links policies to your assets and then offers it in your catalog, so that other participants can query these offers and, depending on the policy set, can see them in their catalog browser and initiate a contract negotiation.
 
-![300767246-50179f21-dc9a-4455-9ad4-6a5c39a61352](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/23f39ba4-a9c9-438e-97cc-a07275440ed0)
+* **ID**: Give your contract definition a unique name.
+* **Access Policy**: Determines the conditions under which the data offer is visible by other Connectors when crawling your offers.
+* **Contract Policy**: Determines the conditions under which the data offer is available by other Connectors.
+* **Assets**: Choose the assets you want to offer with this contract definition (more than one asset is allowed).
+
+![Bild16](https://github.com/user-attachments/assets/96afe6da-d702-4ed1-a895-ac49453734a3)
 
 The data offering is now visible in the dataspace, if chosen policies allow this.
 
