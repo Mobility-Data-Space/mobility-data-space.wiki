@@ -94,16 +94,6 @@ Use the data you saved after the connector registration to adjust the following 
   ```
 Then follow the steps for [obtaining a certificate for the MDS Productive Environment](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/1.-Step-(Connector-Certificate)#mds-productive-environment) and the steps above under `Use your certificate` and replace your test certificate with the productive one.
 
-# Worth mentioning when coming from MDS EDC v4.2.1
-
-The update from MDS Connector version 4.2.1, like used in the MDS Release 1.2, to this version also involves breaking changes in both the Management-API and the used connector-to-connector message-protocol. The old version of the MDS Connector 4.2.1 had the Core-EDC Milestone 8 under the hood. By switching to this version, the Core-EDC under the MDS Connector is upgraded to the newer Core-EDC version 0.2.1. This upgrade results in breaking changes. The IDS-Protocol is no longer supported and has been replaced by the [Dataspace Protocol](https://docs.internationaldataspaces.org/ids-knowledgebase/v/dataspace-protocol/overview/readme) (DSP) for connector-to-connector interaction via the Connector Protocol Endpoint. This change in the connector-to-connector protocol also means that this connector version (only DSP supported) is incompatible with an old deployed MDS Connector 4.2.1 (only IDS-Protocol supported). In addition, there are breaking changes in the Management-API for maintaining the connector's assets and further interactions directly via the Management-API. Below is an overview of the most important points:
-1. The Connector Protocol Endpoint changed to `https://[FQDN]/api/dsp` from ~~`https://[FQDN]/api/v1/ids/data`~~.
-2. The Management-API Endpoint changed to `https://[FQDN]/api/management` from ~~`https://[FQDN]/api/v1/management`~~.
-3. The `v1` Eclipse EDC Management-API has been replaced by the Eclipse EDC `JSON-LD` `v2` Management-API. 
-4. The Connector now uses the Data Space Protocol (DSP) instead of the IDS-Protocol. This requires different paths to be available from the internet (see 1.).
-5. With this version, the MDS Connector no longer sends a message to a central Broker when a DataOffer is created. Instead it is expected, that the Broker periodically crawls the Connector's catalog on its own if the Connector is known to the Broker. Therefore, the Broker-URL no longer needs to be specified in the MDS Connector's configuration when deploying the MDS Connector (`EDC_BROKER_BASE_URL` no longer necessary).
-6. The configured value of `MY_EDC_PARTICIPANT_ID` in the connector configuration will now be validated via the DAPS: The configured value of `MY_EDC_PARTICIPANT_ID` must coincide with the value of the DAT-claim `referringConnector` as configured for this Connector in the DAPS, for MDS this is the MDS-ID.
-
 # Tips for a deployment in the company infrastructure
 The requirements and concrete steps needed for the deployment of an EDC in a company infrastructure depend on the details of the company infrastructure itself, for example whether an Azure-Cluster or an AWS-Cluster is used or the server is set up manually on-premises. Therefore, we can only give general advice here on what needs to be taken into account and what must definitely be present in the infrastructure in some way.
 
@@ -135,11 +125,15 @@ The requirements and concrete steps needed for the deployment of an EDC in a com
     - The Protocol API must be reachable via the internet.
     - Exposing the UI or the Management Endpoint to the internet requires an intermediate auth proxy.
 
-You can use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/connector_with_traefik.yaml) to deploy the connector with [Traefik reverse proxy](https://de.wikipedia.org/wiki/Traefik).
-
 **Adjustment of parameters**
 
 If the EDC is deployed in a company infrastructure, regardless of what the infrastructure actually looks like, some of the parameters also present in the docker-compose must be adjusted, to no longer point to localhost.
 - (edc-ui) EDC_UI_MANAGEMENT_API_URL: Must point to the management API of the running EDC backend instead of localhost
 - (edc) MY_EDC_JDBC_URL: JDBC settings like MY_EDC_JDBC_URL must point to the PostgreSQL DB deployed
 - (edc) MY_EDC_PROTOCOL: should be changed to `https://` instead of `http://` for an infrastructure deployment
+
+# Ready-made templates for the deployment
+
+You can use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/connector_with_traefik.yaml) to deploy the connector with [Traefik reverse proxy](https://de.wikipedia.org/wiki/Traefik).
+
+You can also use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/connector_with_traefik_and_oauth2.yaml) to deploy the connector with [Traefik reverse proxy](https://de.wikipedia.org/wiki/Traefik) und [oauth2 proxy](https://github.com/oauth2-proxy/oauth2-proxy)
