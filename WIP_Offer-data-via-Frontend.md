@@ -70,7 +70,7 @@ Three different types of policies are available:
 * **Participant ID**: With this policy, the data offering can be offered only for specific connectors based on their Connector ID. This Connector ID must be known at this time.
 * **Timespan Restriction**: This policy can be used to specify a time period during which the data offering can be visible or accessed.
 
-Policies can also be linked. In other words, several policies can have to be fulfilled at the same time, as well as different parallels, independently of each other, depending on the selection. 
+Policies can also be linked. In other words, several policies can have to be fulfilled at the same time or independently of each other, depending on the selection. 
 
 ![Bild15](https://github.com/user-attachments/assets/c4aabaa1-0a24-482a-9f44-f45c202c38c0)
 
