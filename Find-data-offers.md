@@ -40,16 +40,16 @@ Same page as list view:
 
 By clicking on a data offer, you can see more information on the data offer and also see the Connector Endpoint, under which the connector offering the data is available to be contacted from your connector. This connector endpoint can later be used to search the other connector with your own connector and to do contract negotiations for data offers.
 
-![300770230-f5ca8879-b998-494e-a2c1-288a8aa8ae3f](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/f147c39c-769c-4bb4-88ba-5d4591fa7070)
+![broker3](https://github.com/user-attachments/assets/d67cafbf-68df-4cd4-b3bf-855b5d477c48)
 
 ### Permanent links of data offers
 
 Each data offer has a unique URL and can be shared. Just use the the "share" icon top right to copy the offer URL.
 
-![permalink](https://github.com/user-attachments/assets/65a1396c-dd7d-4142-9868-68c8b9087de0)
+![broker4](https://github.com/user-attachments/assets/a5aea5a7-b154-4ae8-8965-07e93b0e3ec1)
 
 ### Policies in the data offers
 
 The data provider's policies linked to the data offer can also be viewed in the detail view. 
 
-![policies](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/9942e7ec-2214-47aa-9e14-d90128834ac7)
+![broker5](https://github.com/user-attachments/assets/c316549e-7d4e-41aa-95b7-cd2870132968)
