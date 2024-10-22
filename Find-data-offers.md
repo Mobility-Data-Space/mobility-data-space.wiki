@@ -19,9 +19,12 @@ For sorting following options are available:
 - By Connector: Alphabetical sorting by Connector-Endpoint URL.
 - By Popularity: Sorting by most clicked offers. The most clicked offers are at the top.
 
+For filtering following options are available:
+- Data offer type: you can distinguish between standard offer (available) and data offer on request.
+
 The following attributes of a data offer are searched through a search via the search-bar: Asset-ID, Asset-Title, Data-Category, Data-Subcategory, Description, Curator-Organisation-Name, Keywords, Connector Endpoint and Participant-ID.
 
-![300769895-b6fb6253-1116-4995-ab4c-90a38daa5269](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/72508753-aa8b-4d9e-91f1-465b447c388a)
+![broker](https://github.com/user-attachments/assets/89a0a306-e6a6-4d02-89cb-1bc56c8d3c7d)
 
 ### Connector online status
 
