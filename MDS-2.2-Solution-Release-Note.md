@@ -6,11 +6,11 @@ Portal, Broker, Logging House and Connectors (on premise installation and CaaS).
 * Data Catalogue integration: The Broker is fully integrated in the Portal which improves
 the usability by displaying the data offers within the Portal instead of opening them in a
 separate tab.
-* Data Offers on Request: Data Offers on Request are Data Offers that do not have a
+* Data Offers on Request: Data Offers on Request are data offers that do not have a
 datasource attached. They are displayed in the Broker and can be differentiated from
-standard data offers by their status. MDS members interested in a data offer on request
+standard data offers by their status. MDS members interested in a Data Offer on Request
 can contact the corresponding provider via provided e-mail address.
-*Transforming a Data Offer on Request into a standard data offer: The provider has the
+* Transforming a Data Offer on Request into a standard data offer: The provider has the
 possibility to transform their Data Offer on Request into a standard data offer by adding
 the link to the data source.
 * Data Offer Creation Wizard: Besides the conventional steps to create a data offer (create
