@@ -1,6 +1,4 @@
-## Consume data via Frontend
-
-### Contract negotiation
+## Contract negotiation
 
 When you have the Connector Endpoint of the providing Connector to crawl, click on the tab Catalog Browser and enter the endpoint URL into the "Connector Endpoint" search bar. Your Connector will automatically show you all available offerings of the other Connector, which this Connector is entitled to show by the offerings access policy.
 
@@ -26,7 +24,7 @@ If you haven’t done so already, take a moment to review the  "Standard License
 
 As soon as the contract negotiation ends successfully with an agreement, the new contract will be visible in the Contracts tab.
 
-### Data transfer
+## Data transfer
 
 By clicking on the new contract and pressing the Transfer button, the actual data transfer can be started. Further information about the data sink where the transferred data should be stored needs to be entered. 
 
