@@ -1,6 +1,6 @@
 With the 22nd of October we are releasing the MDS 2.2.0. This release comprises updates in the
 Portal, Broker, Logging House and Connectors (on premise installation and CaaS). Check out the
-individual release notes for more detailed information.
+[individual release notes](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview) for more detailed information.
 
 ## Features introduced with the MDS 2.2.0:
 * Data Catalogue integration: The Broker is fully integrated in the Portal which improves
