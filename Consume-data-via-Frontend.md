@@ -47,16 +47,3 @@ Define the custom method (usually GET), subpath (as part of the URL between the 
 You will see the results on the webhook site. Only messages with "zustandsklasse=dicht" should be transferred.
 
 <img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/a50bdfdb-1fb0-4e03-a087-8bcea7316637 width=600>
-
-## Consume data via API 
-
-First of all you need an [access token](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#access-to-api)to call your CaaS-API (for on premise connector configure your access yourself depending on authorization mechanism you are using).
-
-Then you need to create a custom json request for the asset creation. You can use [this one](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/api__request_no_params.json) as template.
-
-Last but not least you need to send the json request to your API (in case of CaaS using the authorisation token from the auth script). You can just use [this python script](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/api_request.py) as example or write your own script.
-Note: use the endpoint POST `[Connector base url]/api/management/v2/transferprocesses` for the transfer process.
-
-## Consume data via API using parametrization
-
-Please use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/apirequest_param.json) as example. 
