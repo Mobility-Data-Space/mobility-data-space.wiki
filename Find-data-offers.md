@@ -34,7 +34,7 @@ The Broker crawling mechanism works like the catalogue request between two conne
 
 Same page as list view:
 
-![300771687-e83eef7a-e769-4875-9e92-f92f2665312c](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/07e40690-8bcf-4ecb-bbf3-2be5e61ee189)
+![broker2](https://github.com/user-attachments/assets/aa27c136-b2e1-4fb2-b3ad-86cf6acd2386)
 
 ### Data offers
 
