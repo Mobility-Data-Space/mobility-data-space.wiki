@@ -26,7 +26,7 @@ as every data offer is automatically assigned a permanent link.
 ## Fixes:
 * Contract Termination: Contracts that were negotiated between two connectors can now
 be terminated by a button click.
-* Clarification of `Negotiation`-Button: The meaning of the “Negotiation”-button was
+* Clarification of `Negotiation`-button: The meaning of the `Negotiation`-button was
 clarified so that it is more obvious that the user accepts the license, conditions for use
 and policy by clicking on this button.
 
