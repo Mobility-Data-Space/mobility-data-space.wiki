@@ -2,7 +2,7 @@ With the 22nd of October we are releasing the MDS 2.2.0. This release comprises 
 Portal, Broker, Logging House and Connectors (on premise installation and CaaS). Check out the
 individual release notes for more detailed information.
 
-## Features introduced with the MDS 2.2.0.:
+## Features introduced with the MDS 2.2.0:
 * Data Catalogue integration: The Broker is fully integrated in the Portal which improves
 the usability by displaying the data offers within the Portal instead of opening them in a
 separate tab.
