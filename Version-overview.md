@@ -1,5 +1,5 @@
 
-## Prod-next (based on MDS-solution MDS 2.2)
+## Prod (based on MDS-solution MDS 2.2.0)
 | Component       | Version      | Release Note                                                                                                                     |
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | MDS-Portal      | 4.1.2       | [https://github.com/sovity/authority-portal/releases](https://github.com/sovity/authority-portal/releases)                       |
@@ -9,7 +9,7 @@
 | EDC             | 10.4.2        | https://github.com/sovity/edc-extensions/releases                                                                                |                                                                             |
 <br/>
 
-## Test-next (based on MDS-solution MDS 2.2)
+## Test (based on MDS-solution MDS 2.2.0)
 | Component       | Version      | Release Note                                                                                                                     |
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | MDS-Portal      | 4.1.2       | [https://github.com/sovity/authority-portal/releases](https://github.com/sovity/authority-portal/releases)                       |
