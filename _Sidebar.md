@@ -17,6 +17,7 @@
     * [Offer data via API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API)
       * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#access-to-api)
       * [Data offer creation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#offer-data-via-api)
+      * [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#postman-collection) 
       * [Offer data via API using parametrization](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#offer-data-via-api-using-parametrization)
     * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
     * [Consume data via Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend)
