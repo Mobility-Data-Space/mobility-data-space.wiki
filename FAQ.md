@@ -10,12 +10,6 @@ Unfortunately the Eclipse Dataspace Components Connector is not compatible with 
 
 <br/>
 
-### Postman collection
-
-Use [Postman](https://www.postman.com/) and import the [collection](https://github.com/sovity/edc-extensions/blob/main/docs/api/postman_collection.json). Depending on your configuration changes, you need to adjust variables on collection `MDV > Variables > Current Value`. Please note, that `api_key` needs to be aligned with `EDC_API_AUTH_KEY` in the docker-compose.yaml
-
-<br/>
-
 ### Can I run a connector locally and consume data from an online connector?
 
 No, it is not possible. Either both connectors should run locally or both connectors should be online to exchange data.
