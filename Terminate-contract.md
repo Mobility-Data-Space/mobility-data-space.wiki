@@ -1,3 +1,5 @@
+### Terminate Contract via Frontend
+
 Now both the provider and the consumer have the option of terminating an existing contract. To initiate a termination, simply click on an existing contract in the Contracts area, regardless of whether it is Providing or Consuming, and the red button at the bottom left of the Contract detail view. Please be sure that you want to terminate the contract, because this process is irreversible and a new contract would have to be negotiated if a contract was terminated by mistake.
 
 ![Bild3](https://github.com/user-attachments/assets/a06e029c-3531-41dd-bafb-530a7e124d00)
@@ -16,3 +18,7 @@ By clicking on a terminated contract in the Contracts area, you can also see wha
 ![Bild6](https://github.com/user-attachments/assets/b4ffc797-184d-4dfe-a7c8-37466f9e8c40)
 
 **Note:** Only MDS connectors (from the MDS 2.2 version) support the functionality of terminating contracts on both sides. If the other connector does not know the functionality of terminating contracts and you nevertheless trigger a contract termination because you use a MDS Connector, the contract is terminated on your side and the other side will ignore the message to terminate the contract, which means that the status of the contract shows as still active in their Connector while being terminated on your side. 
+
+### Terminate Contract via API
+
+Please use the API-Wrapper/Contract Agreement/Terminate Contract request from the [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#postman-collection) 
