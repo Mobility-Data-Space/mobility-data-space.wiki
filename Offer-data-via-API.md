@@ -24,12 +24,19 @@ For the creation of a contract definition with multiple assets you can use [this
 
 **Note:** use the endpoint `POST [Connector base url]/api/management/v2/contractdefinitions` for contract definition creation.
 
-
 ## Postman collection
 
-Use [Postman](https://www.postman.com/) and import the [collection](https://github.com/sovity/edc-extensions/blob/main/docs/api/postman_collection.json). 
+Use [Postman](https://www.postman.com/) and import the [collection](https://github.com/sovity/edc-ce/blob/v10.4.2/docs/api/postman_collection.json). 
 
 Depending on your configuration changes, you need to adjust variables on collection `MDV > Variables > Current Value`. Please note, that `api_key` needs to be aligned with `EDC_API_AUTH_KEY` in the docker-compose.yaml
+
+* The imported collection will display prepared API requests under the folders for the API-Wrapper and the Management-API
+* The API requests require specifying the API base-path, which depends on your specific deployed connector, this base-path can easily be found in the CaaS UI or in the dashboard of your on prem connector
+* Authentication against the Management-API/API-Wrapper of your connector is necessary to execute API calls. You can configure it yourselves for the on-prem connectors or contact your CaaS provider to obtain auth details 
+* The APIs of the API-Wrapper or the Management-API available in the collection can then be used to control the connector via API
+
+Please use the Postman collection as template to define customized policies and data offers.
+
 
 ## Offer data via API using parametrization 
 
