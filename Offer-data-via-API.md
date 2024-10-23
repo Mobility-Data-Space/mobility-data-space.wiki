@@ -24,6 +24,13 @@ For the creation of a contract definition with multiple assets you can use [this
 
 **Note:** use the endpoint `POST [Connector base url]/api/management/v2/contractdefinitions` for contract definition creation.
 
+
+## Postman collection
+
+Use [Postman](https://www.postman.com/) and import the [collection](https://github.com/sovity/edc-extensions/blob/main/docs/api/postman_collection.json). 
+
+Depending on your configuration changes, you need to adjust variables on collection `MDV > Variables > Current Value`. Please note, that `api_key` needs to be aligned with `EDC_API_AUTH_KEY` in the docker-compose.yaml
+
 ## Offer data via API using parametrization 
 
 Please use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/asset_creation_param.json) as example. Don't forget to set your own base URL. 
