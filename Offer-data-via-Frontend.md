@@ -113,7 +113,7 @@ The editing feature is not intended for complete changes of the data offer. If y
 
 You can use the data offer on request as placeholder for the commercial data offer.
 
-Should you get a request for this offer (per contact option you mentioned in the data offer description) from another MDS member and you are agreed on commercial conditions, you'll need to create a new data offer (e.g. through data offer wizard) with the same data source and a connector-restricted policy with the MDS connector Id of this member. For a request from another member you should create a new connector-restricted policy and link it with the already existing asset.
+If you receive a request for this offer (per contact e-mail you mentioned in your data offer of request) from another MDS member and agree on the commercial terms, you can then create a standard data offer with a data source and a connector-restricted policy, using that member's MDS connector ID. For each additional request from other members, you should create a new connector-restricted policy and link it to the existing asset.
 
 ## Offer data via Frontend using parametrization 
 
