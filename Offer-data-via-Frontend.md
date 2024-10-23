@@ -43,12 +43,6 @@ Then define the data source of the asset you want to offer. In addition to the r
 
 Congratulations! You have just defined your first MDS asset!
 
-By clicking on the asset you created, you can see the details of the asset and can also edit or delete it, if it has not been used in a contract.
-
-![edit](https://github.com/user-attachments/assets/6469fd3f-16e2-4329-b1bf-54f25c511816)
-
-**Important note:** The editing feature is not intended for complete rewriting of the data offer, but for small modifications like typo corrections and insignificant additions. If you are going to change essential parts of the data offer description please create a new asset. 
-
 ### Create a policy
 
 By default, the "always true" policy has already been created at the start of the connector. It can be used to offer data to any other connectors in the data space without restrictions.
@@ -97,6 +91,18 @@ To create a standard data offer please select `Available (with data source)`.  T
 At the end of the data offer creation process you can select a publishing option. If you select `publish unrestricted` the offer will be published with "Free use" policy (visible and available for all MDS participants). Otherwise you can select `publish restricted` and then you can choose policy you want to have or combine different restrictive policies. More information about policies can be found [here]( https://github.com/Mobility-Data-Space/mobility-data-space/wiki/WIP_Offer-data-via-Frontend#create-a-policy). If you select `Create asset only` the asset will be created, but data offer not, therefore youe asset will be not visible in the MDS catalogue or from a consumer connector. 
 
 **Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please use the flow described [above](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#create-a-policy).
+
+### Editing of data offers and assets
+
+By clicking on the asset you created, you can see the details of the asset and can also edit or delete it, if it has not been used in a contract.
+
+![edit](https://github.com/user-attachments/assets/6469fd3f-16e2-4329-b1bf-54f25c511816)
+
+You also have a possibility to transform the data offer of request in the standard data offer and vice versa.
+
+![edit2](https://github.com/user-attachments/assets/474ca43b-9111-4f27-9804-eb7b1354e848)
+
+**Important note:** The editing feature is not intended for complete rewriting of the data offer or changing of the data source, but for small modifications like typo corrections and insignificant additions. If you are going to change essential parts of the data offer description or choose a new data source please create a new asset. 
 
 ## Offer data via Frontend using parametrization 
 
