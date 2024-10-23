@@ -42,6 +42,14 @@ If your data-sink is protected by, for example, required headers or authentifica
 
 For test purposes and only for public data you can use services like [Webhook](https://webhook.site/), which show all information from incoming HTTP requests.
 
+### Transfer history
+
+The Transfer History page provides a list of all incoming and outgoing data transfers that were started with this Connector.
+
+![transfer3](https://github.com/user-attachments/assets/7e706bff-10e8-42d4-bc98-94ca7ad8fc8a)
+
+You can for example identify the date, the involved asset, the state, the counterpart MDS Connector ID, the involved connectors or look up further details with a click on `Show details`.
+
 ## Consume data via Frontend using parametrization
 
 Find and negotiate the contract offer as described above. Then Go to `Contracts` and press the button `Transfer`.
