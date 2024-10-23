@@ -11,6 +11,10 @@ If you want to make a continuous or repetitive data requests, write a script tha
  
 If you want to make several different data requests at the same time, use several scripts in parallel.
 
+### Postman collection
+
+Use the same [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#postman-collection) as for data offering.
+
 ## Consume data via API using parametrization
 
 Please use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/apirequest_param.json) as example. 
