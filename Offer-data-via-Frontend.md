@@ -49,7 +49,7 @@ By default, the "always true" policy has already been created at the start of th
 
 ![Bild14](https://github.com/user-attachments/assets/f4f893da-af37-460e-be13-0653f37a506a)
 
-If you want to restrict a visibilty or an availability if your asset, these restrictions can be defined via policies. 
+If you want to restrict the visibilty or the availability of your asset, these restrictions can be defined via policies. 
 
 Three different types of policies are available:
 * **Evaluation Time**: If this policy type is selected, a date can be specified so that the data offers are only visible or valid until this date.
