@@ -64,7 +64,6 @@ Use `combine` option and the `+` sign with logical operators to create restricte
 
 ![policies](https://github.com/user-attachments/assets/5021c1e6-bec5-4317-abdc-ca13043dcb88)
 
-
 Once defined policies can be later re-used. Policies can be also deleted if not needed anymore and not used in existing data offers.
 
 ### Create a data offer
@@ -102,9 +101,15 @@ You also have a possibility to transform the data offer of request in the standa
 
 ![edit2](https://github.com/user-attachments/assets/474ca43b-9111-4f27-9804-eb7b1354e848)
 
-**Important note:** It is allowed to use the editing feature for small metadata modifications like typo corrections and insignificant additions. You can also change a data source if needed (please don't forget to upfate the endpoint documentation field if applicable).
+**Important note:** It is allowed to use the editing feature for small metadata modifications like typo corrections and insignificant additions. You can also change a data source if needed (please don't forget to update the endpoint documentation field if applicable).
 
 The editing feature is not intended for complete changes of the data offer. If you are going to change the data offer or essential parts of the data offer description please create a new asset. 
+
+### Commercial data offer
+
+You can use the data offer on request as placeholder for the commercial data offer.
+
+Should you get a request for this offer (per contact option you mentioned in the data offer description) from another MDS member and you are agreed on commercial conditions, you'll need to create a new data offer (e.g. through data offer wizard) with the same data source and a connector-restricted policy with the MDS connector Id of this member. For a request from another member you should create a new connector-restricted policy and link it with the already existing asset.
 
 ## Offer data via Frontend using parametrization 
 
