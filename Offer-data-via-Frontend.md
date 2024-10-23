@@ -8,25 +8,17 @@ To make it easier for new participants to get started within mds and to save unn
 **Data offer on request** also differs from the standard data offers in that it has a slightly different icon in the catalog browser and in the assets overview. It is therefore clear to both the provider and the consumer that the asset is offered on request. The consumer of a **data offer on request** should contact the provider using the contact mask in order to access the real data source.
 The provider can easily transform a **data offer on request** in the standard data offer adiing the data source and descriptive metadata and vice versa.
 
-![dor1](https://github.com/user-attachments/assets/6a0a5c68-d154-471c-8800-5510502e9b17)
-
 ## Data offer creation 
 
 ### General information
 
 Generally you have two alternatives for the data offer creation. You can separately create an asset, a policy and then a data offer which combines both ore you can use the data offer wizard to create all necessary components in a flow. The wizard provides you the choice of how the asset should be published in the data space. As soon as everything is filled in and the `Publish` button is pressed, a contract definition is created that publishes the asset in the data space under the specified policies. 
  
-**Note:** Data offer on request can be created with data offer wizard only.
+**Note:** Data offer on request can be created with [data offer wizard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#data-offer-wizard) only.
 
-### Data offer wizard
+Below we intentionally start with the separate creation of assets, policies and data offers so that you have a better understanding of single fields and functionalities.
 
-To create a data offer on request please select `On Request (without data source)`. The following fields must be filled in: "Contact E-Mail", "Preferred Mail Subject", "Title", "Description" (in some UI versions falsely labeled as "Reference files description"), "Data category". 
-
-To create a standard data offer please select `Available (with data source)`.  The following fields must be filled in: "Method", "URL", "Title", "Description" (in some UI versions falsely labeled as "Reference files description"), "Data category".To use more metadata fields please select `Show advanced fields`. Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
-
-At the end of the data offer creation process you can select a publishing option. If you select `publish unrestricted` the offer will be published with "Free use" policy (visible and available for all MDS participants). Otherwise you can select `publish restricted` and then you can choose policy you want to have or combine different restrictive policies. More information about policies can be found [here]( https://github.com/Mobility-Data-Space/mobility-data-space/wiki/WIP_Offer-data-via-Frontend#create-a-policy). If you select `Create asset only` the asset will be created, but data offer not, therefore youe asset will be not visible in the MDS catalogue or from a consumer connector. 
-
-**Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please use the flow described [below](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#create-a-policy).
+Feel free to skip this introduction and start right away with the data offer wizard. In the [data offer wizard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#data-offer-wizard) the same fields are used, but in a slightly different order, data source description comes at first.
 
 ###  Create an asset
 
@@ -93,6 +85,18 @@ In order to make your data accessible to other data space participants, you have
 ![Bild16](https://github.com/user-attachments/assets/96afe6da-d702-4ed1-a895-ac49453734a3)
 
 The data offering is now visible in the dataspace, if chosen policies allow this.
+
+### Data offer wizard
+
+To create a data offer on request please select `On Request (without data source)`. The following fields must be filled in: "Contact E-Mail", "Preferred Mail Subject", "Title", "Description" (in some UI versions falsely labeled as "Reference files description"), "Data category". 
+
+![dor1](https://github.com/user-attachments/assets/6a0a5c68-d154-471c-8800-5510502e9b17)
+
+To create a standard data offer please select `Available (with data source)`.  The following fields must be filled in: "Method", "URL", "Title", "Description" (in some UI versions falsely labeled as "Reference files description"), "Data category".To use more metadata fields please select `Show advanced fields`. Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
+
+At the end of the data offer creation process you can select a publishing option. If you select `publish unrestricted` the offer will be published with "Free use" policy (visible and available for all MDS participants). Otherwise you can select `publish restricted` and then you can choose policy you want to have or combine different restrictive policies. More information about policies can be found [here]( https://github.com/Mobility-Data-Space/mobility-data-space/wiki/WIP_Offer-data-via-Frontend#create-a-policy). If you select `Create asset only` the asset will be created, but data offer not, therefore youe asset will be not visible in the MDS catalogue or from a consumer connector. 
+
+**Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please use the flow described [above](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#create-a-policy).
 
 ## Offer data via Frontend using parametrization 
 
