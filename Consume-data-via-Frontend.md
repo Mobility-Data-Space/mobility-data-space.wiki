@@ -26,7 +26,19 @@ As soon as the contract negotiation ends successfully with an agreement, the new
 
 ## Data transfer
 
-By clicking on the new contract and pressing the Transfer button, the actual data transfer can be started. Further information about the data sink where the transferred data should be stored needs to be entered. 
+To transfer the data to your desired data sink go to the `Contracts` page. On this page, all your contract agreements are displayed, consuming as well as providing contract agreements. You can quickly distinguish consuming and providing contracts with the arrow left to the Contract Agreement (Up = providing, Down = Consuming). You can inspect details on the contract agreements by clicking on a single contract agreement.
+
+When clicking on a contract agreement a pop-up window will show up and display details on the contract agreement.
+
+![transfer](https://github.com/user-attachments/assets/1c0b9814-8848-4b1e-946a-1e1e12b4534f)
+
+By  pressing the Transfer button, the following pop-up window then appears.
+
+![transfer2](https://github.com/user-attachments/assets/ab2318f4-0f2d-43be-85eb-b106f0eb0632)
+
+To transfer data to a REST API endpoint, you need to select the HTTP-method and provide the URL of your the data-sink.
+
+If your data-sink is protected by, for example, required headers or authentification, these can also be added in here.
 
 For test purposes and only for public data you can use services like [Webhook](https://webhook.site/), which show all information from incoming HTTP requests.
 
