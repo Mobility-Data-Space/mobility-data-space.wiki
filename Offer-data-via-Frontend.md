@@ -71,8 +71,8 @@ Once defined policies can be later re-used. Policies can be also deleted if not 
 In order to make your data accessible to other data space participants, you have to create a data offer using the `Data Offer` tab. A data offer links policies to your assets and then offers it in your catalog, so that other participants can query these offers and, depending on the policy set, can see them in their catalog browser and initiate a contract negotiation.
 
 * **ID**: Give your contract definition a unique name.
-* **Access Policy**: Determines the conditions under which the data offer is visible by other Connectors when crawling your offers.
-* **Contract Policy**: Determines the conditions under which the data offer is available by other Connectors.
+* **Access Policy**: Determines the conditions under which the data offer is visible to other Connectors when crawling your offers.
+* **Contract Policy**: Determines the conditions under which the data offer is available to other Connectors.
 * **Assets**: Choose the assets you want to offer with this contract definition (more than one asset is allowed).
 
 ![Bild16](https://github.com/user-attachments/assets/96afe6da-d702-4ed1-a895-ac49453734a3)
