@@ -102,7 +102,9 @@ You also have a possibility to transform the data offer of request in the standa
 
 ![edit2](https://github.com/user-attachments/assets/474ca43b-9111-4f27-9804-eb7b1354e848)
 
-**Important note:** The editing feature is not intended for complete rewriting of the data offer or changing of the data source, but for small modifications like typo corrections and insignificant additions. If you are going to change essential parts of the data offer description or choose a new data source please create a new asset. 
+**Important note:** It is allowed to use the editing feature for small metadata modifications like typo corrections and insignificant additions. You can also change a data source if needed (please don't forget to upfate the endpoint documentation field if applicable).
+
+The editing feature is not intended for complete changes of the data offer. If you are going to change the data offer or essential parts of the data offer description please create a new asset. 
 
 ## Offer data via Frontend using parametrization 
 
