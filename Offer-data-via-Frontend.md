@@ -12,7 +12,7 @@ The provider can easily transform a **data offer on request** in the standard da
 
 ### General information
 
-Generally you have two alternatives for the data offer creation. You can separately create an asset, a policy and then a data offer which combines both ore you can use the data offer wizard to create all necessary components in a flow. The wizard provides you the choice of how the asset should be published in the data space. As soon as everything is filled in and the `Publish` button is pressed, a contract definition is created that publishes the asset in the data space under the specified policies. 
+Generally you have two alternatives for the data offer creation. You can separately create an asset, a policy and then a data offer which combines both ore you can use the data offer wizard to create all necessary components in a flow. The wizard provides you the choice of how the asset should be published in the data space. As soon as everything is filled in and the `Publish` button is pressed, a data offer is created automatically and the asset will be published in the data space under the specified policies. 
  
 **Note:** Data offer on request can be created with [data offer wizard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#data-offer-wizard) only.
 
