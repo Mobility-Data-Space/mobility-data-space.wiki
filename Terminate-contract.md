@@ -21,4 +21,4 @@ By clicking on a terminated contract in the Contracts area, you can also see wha
 
 ### Terminate Contract via API
 
-Please use the `API-Wrapper/Contract Agreement/Terminate Contract` request from the [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#postman-collection) 
+Please use the `{{EDC_MANAGEMENT_URL}}/wrapper/ui/pages/content-agreement-page/{{CONTRACT_AGREEMENT_ID}}/terminate` request to terminate the contract with the given Id.
