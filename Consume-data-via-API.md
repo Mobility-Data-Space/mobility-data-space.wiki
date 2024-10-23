@@ -14,3 +14,10 @@ If you want to make several different data requests at the same time, use severa
 ## Consume data via API using parametrization
 
 Please use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/apirequest_param.json) as example. 
+<br/>
+
+## Postman collection
+
+Use [Postman](https://www.postman.com/) and import the [collection](https://github.com/sovity/edc-extensions/blob/main/docs/api/postman_collection.json). 
+
+Depending on your configuration changes, you need to adjust variables on collection `MDV > Variables > Current Value`. Please note, that `api_key` needs to be aligned with `EDC_API_AUTH_KEY` in the docker-compose.yaml
