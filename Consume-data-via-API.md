@@ -1,6 +1,8 @@
 ## Data transfer
 
-First of all you need an [access token](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#access-to-api) to call your CaaS-API (for on premise connector configure your access yourself depending on authorization mechanism you are using).
+First of all you need a valid contract, which you can [negotiate via Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend#contract-negotiation).
+
+As next step you need an [access token](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#access-to-api) to call your CaaS-API (for on premise connector configure your access yourself depending on authorization mechanism you are using).
 
 Then you need to create a custom json request. You can use [this one](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/api__request_no_params.json) as template.
 
