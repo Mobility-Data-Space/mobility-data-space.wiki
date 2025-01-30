@@ -48,7 +48,7 @@ The provisioning process of your new connector may take some time. The current s
 
 ![connector-list-with-example-caas](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/aff1a48c-7dad-4dcc-8927-2a85bedc01f2)
 
-As soons as your CaaS status is online, you can access the CaaS UI by clicking on the symbol in the column "Frontend".
+As soon as your CaaS status is online, you can access the CaaS UI by clicking on the symbol in the column "Frontend".
 
 <br/>
 
