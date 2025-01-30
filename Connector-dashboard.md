@@ -29,7 +29,7 @@ The lower sections displays the Connector properties:
 * **Curator Organisation Name** The name of your organisation.
 * **Curator URL** Leads to the Curators homepage.
 * **Description** You can describe you Connector to give further information e.g., on what this connector is used for.
-* **Maintainer Organisation Name** The name of the maintaining organisation, e.g. sovity when using a CaaS.
+* **Maintainer Organisation Name** The name of the maintaining organisation, e.g. Think-it when using a CaaS.
 * **Maintainer URL** Leads to the maintainers homepage.
 * **DAPS Token URL** This primarily technical property describes at which DAPS for your Connector, the tokens are to be fetched.
 * **DAPS JWKS URL** This primarily technical property describes the configured DAPS JWKS for your Connector, if it is connected to a DAPS.
