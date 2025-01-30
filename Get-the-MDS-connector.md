@@ -48,18 +48,8 @@ The provisioning process of your new connector may take some time. The current s
 
 ![connector-list-with-example-caas](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/aff1a48c-7dad-4dcc-8927-2a85bedc01f2)
 
-The creating user is registered in sovity Keycloak and receives an invitation via email.
+As soons as your CaaS status is online, you can access the CaaS UI by clicking on the symbol in the column "Frontend".
 
-![image](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/9bcdde43-1aa4-41b6-ace6-aafd943bdc98)
-
-Once the account has been confirmed, a password and 2FA has been set up, users can log in with the chosen credentials
-- https://portal-main.prod-sovity.azure.sovity.io/
-
-![image](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/87250de8-c91d-45de-8137-e9cd854ed814)
-
-After logging into the portal and clicking on Connectors, you can see the list of your connectors and, for example, use this list to access the frontend of your CaaS.
-
-![image](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/2e090eb6-880a-4f49-8ede-4c1b4915f88c)
 <br/>
 
 ### On-premise installation
