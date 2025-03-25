@@ -53,3 +53,9 @@ Each data offer has a unique URL and can be shared. Just use the the "share" ico
 The data provider's policies linked to the data offer can also be viewed in the detail view. 
 
 ![broker5](https://github.com/user-attachments/assets/c316549e-7d4e-41aa-95b7-cd2870132968)
+
+For unrestricted data offers with an 'always true' policy, the description may vary depending on whether the offer was published via the UI or the backend. See the example below:
+
+![Always true](https://github.com/user-attachments/assets/1f856537-3446-45c3-b043-077e433c6bcc)
+
+![Unrestricted](https://github.com/user-attachments/assets/d0b9f1cb-0a9b-47bb-982c-2d1a5f77539d)
