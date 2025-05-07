@@ -4,7 +4,6 @@
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | MDS-Portal      | sha-d4be7f0      |                      |
 | DAPS            | 24.0.3-1       | [https://github.com/sovity/sovity-daps/releases](https://github.com/sovity/sovity-daps/releases)                                 |
-| Metadata Broker | sha-d4be7f0       |  |
 | Logging House   | 1.0.0-beta.3 | [https://github.com/ids-basecamp/clearinghouse/releases](https://github.com/ids-basecamp/clearinghouse/releases)                 |
 | EDC             | 10.4.2        | https://github.com/sovity/edc-extensions/releases                                                                                |                                                                             |
 
