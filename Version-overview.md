@@ -2,7 +2,7 @@
 ## Prod (based on MDS-solution MDS 2.2.1)
 | Component       | Version      | Release Note                                                                                                                     |
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| MDS-Portal      | sha-d4be7f0      |                      |
+| MDS-Portal      | 3.2.1      |                      |
 | DAPS            | 24.0.3-1       | [https://github.com/sovity/sovity-daps/releases](https://github.com/sovity/sovity-daps/releases)                                 |
 | Logging House   | 1.0.0-beta.3 | [https://github.com/ids-basecamp/clearinghouse/releases](https://github.com/ids-basecamp/clearinghouse/releases)                 |
 | EDC             | 10.4.2        | https://github.com/sovity/edc-extensions/releases                                                                                |                                                                             |
