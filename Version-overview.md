@@ -1,5 +1,5 @@
 
-## Prod (based on MDS-solution MDS 2.2.0)
+## Prod (based on MDS-solution MDS 2.2.1)
 | Component       | Version      | Release Note                                                                                                                     |
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | MDS-Portal      | sha-d4be7f0      |                      |
@@ -10,7 +10,7 @@
 
 The solution release note can be found [here.](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-2.2-Solution-Release-Note)
 
-## Test (based on MDS-solution MDS 2.2.0)
+## Test (based on MDS-solution MDS 2.2.1)
 | Component       | Version      | Release Note                                                                                                                     |
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | MDS-Portal      | sha-d4be7f0       |                        |
