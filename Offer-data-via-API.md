@@ -1,13 +1,6 @@
 ## Access to API
 
-**For the CaaS** you need an access token to call your CaaS-API. Please contact your CaaS-Provider to get your client id, client secret and access token url of your CaaS. Then create the following auth script or you can download this template from [here](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/api_authent_curl.sh).
-<pre>
-curl \
--d 'grant_type=client_credentials' \
--d 'client_id=[Please set your client id]' \
--d 'client_secret=[Please set your client secret]' \
-'[Please set the access token url]'
-</pre>
+**For the CaaS** you need an access token to call your CaaS-API. Please follow the mail sent by your CaaS-Provider to proceed.
 
 **For the On-premise Connector** you are able to configure your access yourself depending on authorization mechanism you are using.
  
