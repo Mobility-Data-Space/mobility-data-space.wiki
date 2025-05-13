@@ -6,7 +6,7 @@ As next step you need an [access token](https://github.com/Mobility-Data-Space/m
 
 Then you need to create a custom json request. You can use [this one](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/api__request_no_params.json) as template.
 
-Last but not least you need to send the json request to your API (in case of CaaS using the authorisation token from the auth script). You can just use [this python script](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/api_request.py) as example or write your own script.
+Last but not least you need to send the json request to your API (using the authorisation token). 
 Note: use the endpoint POST `[Connector base url]/api/management/v2/transferprocesses` for the transfer process.
 
 If you want to make a continuous or repetitive data requests, write a script that executes the above request in a predefined cycle.  
