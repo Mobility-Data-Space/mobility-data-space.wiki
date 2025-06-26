@@ -23,3 +23,5 @@
 
 # Terminating a Data Contract
 - Explain consequences of terminating data contract + screenshot
+
+# Manual Approval
