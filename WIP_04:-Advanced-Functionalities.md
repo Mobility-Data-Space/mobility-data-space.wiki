@@ -10,4 +10,4 @@
 - difference availabe and on request
 - consume data via API + template
 - contract Termination + template
-- explicit confirmation + template
+- manual approval + template
