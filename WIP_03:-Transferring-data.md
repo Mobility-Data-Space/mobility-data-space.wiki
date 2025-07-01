@@ -1,12 +1,18 @@
+
 - Explain that for the transfer of data a connector is needed
-- link to chapter of on prem
+
+## Setting up a Connector
 
 # Requesting Connector-as-a-service 
 - Explain CaaS
 - Explain how to request Caas + screenshot
 - Email and access to CaaS details 
 
-# Navigation the Connector UI
+# Setting Up a Connector On-Premise 
+- docker image and explainantion of needed adaptions
+- certificate generation + screenshot
+
+# Introduction to the Connector UI
 - Connector Dashboard
 - Rough description of items
 
@@ -15,13 +21,17 @@
 - difference between available and on request
 - explaination of policies
 - data offer creation without wizzard
-- link to creating a data offer using the connector API
+- Create Data Offer via API + template
 
-# Consuming a Data Offer via UI
+# Consuming a Data Offer
 - Explain how a data offer can be consumed + screenshots (copying endpoint from broker, select data offer from connector, contract negotiation, transfer)
-- link to consuming data offer using the connector API
+- consume data via API + template
+
+# Manual Approval
+- Explian manual approval
+- template for manual approval processes performed via API
 
 # Terminating a Data Contract
 - Explain consequences of terminating data contract + screenshot
+- template for terminating a contract via API
 
-# Manual Approval
