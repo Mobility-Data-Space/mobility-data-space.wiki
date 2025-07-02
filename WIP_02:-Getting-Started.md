@@ -29,7 +29,7 @@ A participant of the MDS has one of the following roles:
 
 When you register an organization you are automatically assigned the role _Admin_. This role allows you to invite your colleagues to the MDS Portal. To send an invitation navigate to _Users & Roles_ and click on `Invite user`. </br>
 ** ADD SCREENSHOT **
-Once you have filled out the mask and send the invitation the user will receive an E-Mail with a registration link. This link is valid for 12 hours. If the user does not activate their account within this period, they will be automatically removed from the organization's user list. If needed, a new invitation can be sent. <\br>
+Once you have filled out the mask and send the invitation the user will receive an E-Mail with a registration link. This link is valid for 12 hours. If the user does not activate their account within this period, they will be automatically removed from the organization's user list. If needed, a new invitation can be sent. </br>
 
 You can see your assigned role in your profile. Therefor click on the icon in the top right corner and navigate to _My Profile_. </br>
 ** ADD SCREENSHOT **
@@ -39,9 +39,12 @@ You are able to edit your information by maneuvering to your profile and clickin
 # Navigating the MDS Portal 
 
 ## Data Catalogue
-- Explain Catalogue + screenshot
+The Data Catalogue shows data offers from members of the MDS. You can search and filter for data offers by using the search bar or the filter options on the right. Depending on your preference you can view the data offers either in a list or grid view. </br>
+For more detailed information about a data offer simple click the corresponding offer.
+** ADD SCREENSHOT **
 
 ## Environments
+As you may have noticed there are two environments available: the _test_ and _prod_ (which is short for productive) environment. The purpose of the test environment is to give you a playground
 - Explain different environments and their purpose + screenshot of toggle bar to switch environments
 
 ## Monitoring
