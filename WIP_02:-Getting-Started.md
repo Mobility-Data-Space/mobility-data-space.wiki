@@ -1,9 +1,9 @@
 **THIS PAGE IS CURRENTLY UNDER CONSTRUCTION**
 
-In order to participate in the MDS Community you have to have a contract with the MDS in place. If you do not have a signed contract with the MDS yet please get in touch with us through our [contact form](https://mobility-dataspace.eu/contact?formselect-member-link=1).
-</n>
-After the contract is in place you are ready to start your data space journey!
-</n>
+In order to participate in the MDS Community you have to have a contract with the MDS in place. If you do not have a signed contract with the MDS yet please get in touch with us through our [contact form](https://mobility-dataspace.eu/contact?formselect-member-link=1). </br>
+
+After the contract is in place you are ready to start your data space journey!</br>
+
 Your entry point to the data space is the MDS Portal. In the following chapters you will be guided through the registration process and learn about all of the data spaces functionalities like creating and consuming data offers or getting in contact with members of the MDS Community.
 
 # Registering on the MDS Portal 
