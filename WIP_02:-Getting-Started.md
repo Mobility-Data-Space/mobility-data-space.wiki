@@ -22,11 +22,30 @@ Once received, click on the verification link in the email and wait for your org
 The MDS can invite you via E-Mail to the MDS Portal. The invitation is send to the organization representative and includes a link to the registration process.
 
 ## User Management
+A participant of the MDS has one of the following roles:
+- _User_: The basic role that allows a person to open multiple participant related sections in the MDS Portal, but basically cannot change anything.
+- _Key User_: The role allows creating and editing connectors for the user's organization.
+- _Admin_: Can additionally manage users, invite new users and deactivate existing users. </br>
 
-- Usermanagement: adding new users and role management + screenshot for sending invite to user
+When you register an organization you are automatically assigned the role _Admin_. This role allows you to invite your colleagues to the MDS Portal. To send an invitation navigate to _Users & Roles_ and click on `Invite user`. </br>
+** ADD SCREENSHOT **
+Once you have filled out the mask and send the invitation the user will receive an E-Mail with a registration link. This link is valid for 12 hours. If the user does not activate their account within this period, they will be automatically removed from the organization's user list. If needed, a new invitation can be sent. <\br>
 
-# Navigation the MDS Portal 
+You can see your assigned role in your profile. Therefor click on the icon in the top right corner and navigate to _My Profile_.</br>
+** ADD SCREENSHOT **
+
+You are able to edit your information by maneuvering to your profile and clicking on `Edit`. First name, last name, job title, email and phone number can be updated. Changes persisted by clicking Update.
+
+# Navigating the MDS Portal 
+
+## Data Catalogue
 - Explain Catalogue + screenshot
+
+## Environments
 - Explain different environments and their purpose + screenshot of toggle bar to switch environments
+
+## Monitoring
 - Explain Dashboard and Reports
+
+## Community
 - Explain Community
