@@ -12,11 +12,13 @@
 - docker image and explainantion of needed adaptions
 - certificate generation + screenshot
 
+# Using the Connector
+
 ## Introduction to the Connector UI
 - Connector Dashboard
 - Rough description of items
 
-## Create Data Offer via UI
+## Creating a Data Offer
 - Explain how a data offer can be created (wizzard) + screenshot
 - difference between available and on request
 - explaination of policies
