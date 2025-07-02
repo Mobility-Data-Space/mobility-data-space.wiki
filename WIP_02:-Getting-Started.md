@@ -31,7 +31,7 @@ When you register an organization you are automatically assigned the role _Admin
 ** ADD SCREENSHOT **
 Once you have filled out the mask and send the invitation the user will receive an E-Mail with a registration link. This link is valid for 12 hours. If the user does not activate their account within this period, they will be automatically removed from the organization's user list. If needed, a new invitation can be sent. <\br>
 
-You can see your assigned role in your profile. Therefor click on the icon in the top right corner and navigate to _My Profile_.</br>
+You can see your assigned role in your profile. Therefor click on the icon in the top right corner and navigate to _My Profile_. </br>
 ** ADD SCREENSHOT **
 
 You are able to edit your information by maneuvering to your profile and clicking on `Edit`. First name, last name, job title, email and phone number can be updated. Changes persisted by clicking Update.
