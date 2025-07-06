@@ -15,5 +15,29 @@ If you have any questions or are interested in becoming a member, feel free to c
 - Relation to IDSA and Gaia-X
 
 # Architecture Overview #
-- Architecture of MDS 
-- Explaination of each component
+*Add new architecture image*
+
+## Connector 
+A Connector is a software component used for data exchange in data spaces. As a dedicated point of data exchange and the enforcement of usage policies, the Connector is the central component of the data space concept. It enables a participant to access the data space. 
+<br/>
+
+## CaaS (Connector-as-a-Service)
+The Connector-as-a-Service (CaaS) is a data space Connector hosted and operated by a trusted partner of MDS, available exclusively to MDS members. CaaS is designed to simplify access to the data space by removing the need for members to install and maintain a Connector in their own IT environment.
+
+The CaaS is based on the latest operational version of the MDS Connector and includes its full range of functionalities. Currently, each member can use up to 2 CaaS instances free of charge in each environment (Test and Prod). Ordering a CaaS instance is quick and straightforward through the MDS Portal.
+<br/>
+
+## Catalogue
+The Catalogue is a service that enables users to search and view metadata for data offers available within the MDS. It includes a crawling mechanism that periodically retrieves data offers from all known Connectors and displays them in the Catalogue UI. If a Connector is temporarily unreachable, its associated data offers are marked as offline in the Catalogue. Should the connection remain unavailable for an extended period, those data offers will eventually be removed from the Catalogue. This approach ensures that only currently accessible data offers are shown, while any temporary unavailability remains transparent to users.
+<br/>
+
+## Logging House
+The Logging House (LH) acts as an intermediary in the data space ecosystem. Connectors can communicate with the logging house via an existing EDC extension. There is a legal obligation for Connectors used in the MDS to use this Logging House extension. The LH logs contract agreements and transactions. This means that the transaction partner, time and description of the asset (metadata) can be traced at the time the contract is signed. Both transaction partners and the MDS as Data Space Authority have access to the log files.
+<br/>
+
+## DAPS (Dynamic Attribute Provisioning Service)
+The DAPS is the attribute server that issues OAuth2 access tokens that you need to access the services and data of other Connectors. The protocol enables Connectors to authenticate themselves at the DAPS with their X509 certificate and in return receive an access token with which they can access other Connectors. The requested Connector itself always makes the decision about permitted access, not the DAPS. The DAPS only manages the attributes of the registered Connectors.
+<br/>
+
+## MDS Portal
+The MDS portal serves as the primary entry point for members, providing functionalities such as organization registration, rights and roles management, registration of proprietary Connectors in the DAPS, ordering Connectors-as-a-Service, and various additional features to support members.
