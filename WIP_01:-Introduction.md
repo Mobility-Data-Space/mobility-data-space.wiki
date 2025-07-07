@@ -10,9 +10,6 @@ In addition to providing the technical infrastructure, MDS actively supports its
 For more information, please visit our website at https://mobility-dataspace.eu/
 If you have any questions or are interested in becoming a member, feel free to contact us via [our contact form](https://mobility-dataspace.eu/contact?formselect-member-link=1).
 
-# Main Purpose and Benefits #
-- Main Benefits of the MDS
-- Relation to IDSA and Gaia-X
 
 # Architecture Overview #
 *Add new architecture image*
