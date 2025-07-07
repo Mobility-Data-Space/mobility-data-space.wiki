@@ -18,7 +18,9 @@ If you have any questions or are interested in becoming a member, feel free to c
 *Add new architecture image*
 
 ## Connector 
-A Connector is a software component used for data exchange in data spaces. As a dedicated point of data exchange and the enforcement of usage policies, the Connector is the central component of the data space concept. It enables a participant to access the data space. 
+A Connector is a software component used for secure and sovereign data exchange within data spaces. As the dedicated point for data exchange and the enforcement of usage policies, the Connector is the central element of the data space concept. It enables each participant to connect to and interact within the data space according to agreed rules and standards.
+
+The MDS Connector is built on the EDC (Eclipse Dataspace Components) Connector, which implements the Dataspace Protocol Specification.
 <br/>
 
 ## CaaS (Connector-as-a-Service)
