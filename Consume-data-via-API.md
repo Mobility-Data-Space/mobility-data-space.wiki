@@ -9,7 +9,7 @@ Then you need to create a custom json request. You can use [this one](https://gi
 Last but not least you need to send the json request to your API (using the authorisation token). 
 Note: use the endpoint POST `[Connector base url]/api/management/v2/transferprocesses` for the transfer process.
 
-If you want to make a continuous or repetitive data requests, write a script that executes the above request in a predefined cycle.  
+If you want to make a continuous or repetitive data requests, write a script that executes the above request in a predefined cycle. You can use [this script](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/mangement_api_request.py) as starting point.
  
 If you want to make several different data requests at the same time, use several scripts in parallel.
 
@@ -19,5 +19,5 @@ Use the same [Postman collection](https://github.com/Mobility-Data-Space/mobilit
 
 ## Consume data via API using parametrization
 
-Please use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/apirequest_param.json) as example. 
+TBD
 
