@@ -90,7 +90,7 @@ Click on `Register Connector` to finalize the connector registration process.
 
 ![register-connector-finish](https://github.com/Mobility-Data-Space/mobility-data-space/assets/150146110/0cefb130-a1a6-4209-afef-d57c91fe8923)
 
-We recommend saving this data temporarily, you will need it later during the Connector setup. On the following page you will find further instructions on how to set up your on-premise Connector and a link to the open-source repository edc-extensions providing all you need to set up your Connector.
+We recommend saving this data temporarily, you will need it later during the Connector setup.
 
 Find your newly registered Connector in the "Connectors" list.
 
@@ -98,7 +98,5 @@ Find your newly registered Connector in the "Connectors" list.
 <br/>
 
 #### 3. Setup and configure the connector
-
-We recommend using the MDS version of the Eclipse Dataspace Connector, which is used as reference for configuration. Nevertheless, you can use any other connector which is compatible with the EDC, MDS Catalogue and MDS Logging House.
 
 A deployment guide for self-hosting a functional MDS EDC can be found [here](https://github.com/Mobility-Data-Space/mds-edc).
