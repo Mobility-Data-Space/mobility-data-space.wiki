@@ -31,7 +31,7 @@ For detailed information, refer to the following documentation:
 
 ## Support and Community
 * GitHub Issues: [Report bugs and feature requests](https://github.com/Mobility-Data-Space/mds-edc/issues)
-* Eclipse EDC:[Official documentation](https://eclipse-edc.github.io/documentation/) 
+* Eclipse EDC: [Official documentation](https://eclipse-edc.github.io/documentation/) 
 * IDSA: [Dataspace Protocol specification ](https://eclipse-edc.github.io/documentation/) 
 * MDS Community: [Join the discussion](https://github.com/Mobility-Data-Space/mds-edc/discussions) 
 
