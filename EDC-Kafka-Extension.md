@@ -32,7 +32,7 @@ For detailed information, refer to the following documentation:
 ## Support and Community
 * GitHub Issues: [Report bugs and feature requests](https://github.com/Mobility-Data-Space/mds-edc/issues)
 * Eclipse EDC: [Official documentation](https://eclipse-edc.github.io/documentation/) 
-* IDSA: [Dataspace Protocol specification ](https://eclipse-edc.github.io/documentation/) 
+* IDSA: [Dataspace Protocol specification ](https://docs.internationaldataspaces.org/ids-knowledgebase/dataspace-protocol/) 
 * MDS Community: [Join the discussion](https://github.com/Mobility-Data-Space/mds-edc/discussions) 
 
 This cookbook provides a foundation for building Kafka-based streaming solutions in the Mobility Data Space. For specific use cases or advanced configurations, refer to the individual component documentation and community resources.
