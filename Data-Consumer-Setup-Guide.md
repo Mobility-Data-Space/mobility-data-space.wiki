@@ -1,12 +1,12 @@
 This guide covers how to set up and configure a data consumer in the MDS ecosystem to consume Kafka streams through the Eclipse Dataspace Connector (EDC) and the MDS Kafka Client Backend.
 
-### Prerequisites
+## Prerequisites
 * MDS Connector or MDS CaaS
 * Java 21+
 * Docker and Docker Compose
 * MDS Kafka Client Backend deployed and running
 
-### Overview
+## Overview
 The consumer workflow involves:
 1.Catalog Browsing: Discover available datasets
 2.Contract Negotiation: Agree on usage terms
@@ -14,7 +14,7 @@ The consumer workflow involves:
 4.EDR Processing: Automatically handle access credentials
 5.Data Consumption: Consume Kafka streams via the backend
 
-### Catalog Browsing
+## Catalog Browsing
 Discover available datasets from a data provider:
 ```
  curl -X POST <http://localhost:7182/management/v2/catalog/request> \\ 
@@ -28,7 +28,7 @@ Discover available datasets from a data provider:
      "protocol": "dataspace-protocol-http" 
     }'
   ```
-### Contract Negotiation
+## Contract Negotiation
 Initiate contract negotiation for the desired dataset:
 ```
   curl -X POST <http://localhost:7182/management/v2/contractnegotiations> \\ 
@@ -56,7 +56,7 @@ Initiate contract negotiation for the desired dataset:
      } 
    }'
 ```
-### Transfer Process
+## Transfer Process
 Once the contract is finalized, initiate data transfer:
   ```
   curl -X POST <http://localhost:7182/management/v2/transferprocesses> \\ 
@@ -80,5 +80,5 @@ Once the contract is finalized, initiate data transfer:
      }] 
    }'
   ```
-### Kafka Consumer
+## Kafka Consumer
 The consumer backend can (automatically) handle EDR callbacks and create Kafka consumers.
