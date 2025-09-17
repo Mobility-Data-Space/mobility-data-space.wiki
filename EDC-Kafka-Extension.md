@@ -8,7 +8,7 @@ For detailed information, refer to the following documentation:
 
 * **[MDS Kafka Streaming: Design and Concepts](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Kafka-Streaming:-Design-and-Concepts)**
 * Data Provider Setup Guide
-* Data Consumer Setup Guide
+* **[Data Consumer Setup Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-Consumer-Setup-Guide)**
 
 ## Quick Start
 ### For Data Providers
