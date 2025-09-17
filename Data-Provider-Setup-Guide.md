@@ -101,7 +101,8 @@ Create a producer to publish data to your topic:
       ProducerRecord<String, String> record = new ProducerRecord<>("mobility-events", eventId, eventData);
       producer.send(record, (metadata, exception) -> { 
         if (exception == null) { 
-          System.out.printf("Event sent to topic %s, partition %d, offset %d%n", metadata.topic(), metadata.partition(), metadata.offset()); 
+          System.out.printf("Event sent to topic %s, partition %d, offset %d%n", metadata.topic(), 
+            metadata.partition(), metadata.offset()); 
         } 
         else { 
           exception.printStackTrace(); 
