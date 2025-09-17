@@ -68,3 +68,29 @@ Defines the DataAddress format for Kafka assets:
     "oidc.client.registration.endpoint": "<https://auth.example.com/clients>"
   }
   ```
+
+### Security Model
+The extension implements multi-layered security:
+1. **EDC-level**: Contract-based access control2.
+2. **Kafka-level**: SASL authentication with dynamic credentials3.
+3. **Network-level**: TLS encryption for all communications4.
+4. **Application-level**: OIDC tokens for client authentication
+
+### Monitoring and Observability
+Key metrics to monitor:
+* **Kafka Consumer Metrics**: Lag, throughput, error rates
+* **Database Metrics**: Connection pool, query performance
+* **Application Metrics**: Event processing rates, error counts
+* **Infrastructure Metrics**: CPU, memory, network usage
+
+### Scaling Considerations
+* **Consumer Pool**: Configure thread pool sizes based on expected load
+* **Database**: Use connection pooling and consider read replicas
+* **Kafka**: Partition topics appropriately for parallel processing
+* **Load Balancing**: Use multiple backend instances behind a load balancer
+
+### Performance Tuning
+* **Kafka Consumer**: Adjust `max.poll.records` and `fetch.min.bytes`
+* **Database**: Tune connection pool size and query timeouts
+* **JVM**: Configure heap size and garbage collection settings
+* **Monitoring**: Set up alerts for key metrics
