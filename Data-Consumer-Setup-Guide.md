@@ -10,7 +10,7 @@ This guide covers how to set up and configure a data consumer in the MDS ecosyst
 The consumer workflow involves: 
 
 1. Catalog Browsing: Discover available datasets
-2. ontract Negotiation: Agree on usage terms
+2. Contract Negotiation: Agree on usage terms
 3. Transfer Process: Initiate data access
 4. EDR Processing: Automatically handle access credentials
 5. Data Consumption: Consume Kafka streams via the backend
