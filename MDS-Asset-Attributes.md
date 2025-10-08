@@ -1,7 +1,7 @@
 
 |Attribute| Cardinality | Type | Explanation | Example |
 |-----------|---------|------|------------|--------------|
-| Name |  1  |  String  | Dataset Name | Traffic situation in Hamburg|
+| Title |  1  |  String  | Dataset Title | Traffic situation in Hamburg|
 | Version |  0..1  |  String  | Dataset Version | 1.0.0 |
 | Asset ID |  1  |  String  | Dataset Id (in the MDS Frontend will be generated automatically) | traffic-situation-in-hamburg-1.0 |
 | Description |  0..1  |  String with Markdown | Dataset Description | The dataset contains the traffic situation in real time on the Hamburg road network. The traffic situation is divided into 4 condition classes: **flowing traffic** (green), **heavy traffic** (orange), **slow-moving traffic** (red), **queued traffic** (dark red).|
