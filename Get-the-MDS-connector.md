@@ -63,7 +63,7 @@ The installation of an on-premise connector consists of three steps:
 
 #### 1. Plan your deployment
 In order to start the deployment, you need to define a (sub)domain for your connector. Through this domain your connector will be exposed to the internet and it will be the base-url of the connector's management-API.
-In order to secure the access to your connector, please follow our [guidelines](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC-Connector#tips-for-a-deployment-in-the-company-infrastructure).
+
 
 
 #### 2. Register your connector
