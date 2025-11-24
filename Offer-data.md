@@ -1,16 +1,29 @@
 ## Data offer types
 
-### Standard data offer (with data source)
-Generally if you want to offer data via the MDS you should directly define a data source for this offer (e.g. your backend-API).
-
 ### Data offer on request (without data source)
-To make it easier for new participants to get started within the MDS and to save unnecessary costs for unused data pipelines the MDS invented another data  offer type called **data offer on request** which allowed to add data source to an asset at a later date.
+To make it easier for new participants to get started within the MDS and to save unnecessary costs for unused data pipelines the MDS invented a data  offer type called **data offer on request** which allowed to add data source to an asset at a later date.
 **Data offer on request** also differs from the standard data offers in that it has a slightly different icon in the catalog browser and in the assets overview. 
 
-![dor2](https://github.com/user-attachments/assets/77ccfb37-016f-4170-a07c-34bfff324aa9)
+<img width="308" height="169" alt="grafik" src="https://github.com/user-attachments/assets/4a721886-62bc-4876-b567-f5e68ad6dc41" />
 
-It is therefore clear to both the provider and the consumer that the asset is offered on request. The consumer of a **data offer on request** should contact the provider using the contact mask in order to access the real data source.
+The filter functionality is also implemented in the catalog. It is therefore clear to both the provider and the consumer that the asset is offered on request. The consumer of a **data offer on request** should contact the provider using the contact mask in order to access the real data source.
 The provider can easily transform a **data offer on request** in the standard data offer adiing the data source and descriptive metadata and vice versa.
+
+### REST-API Endpoint
+
+You provide data to the connector using your backend.
+
+### Amazon S3
+
+You provide data to the connector using your Amazon S3 Bucket.
+
+### Azure Blob Storage
+
+You provide data to the connector using your Azure Blob Storage.
+
+### Kafka
+
+Your connector allows your Kafka cluster to stream data to a consumer Kafka client.
 
 ## Data offer creation 
 
@@ -18,8 +31,7 @@ The provider can easily transform a **data offer on request** in the standard da
 
 Generally you have two alternatives for the data offer creation. You can separately create an asset, a policy and then a data offer which combines both or you can use the data offer wizard to create all necessary components in a flow. The wizard provides you the choice of how the asset should be published in the data space. As soon as everything is filled in and the `Publish` button is pressed, a data offer is created automatically and the asset will be published in the data space under the specified policies. 
  
-**Note:** Data offer on request can be created with [data offer wizard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#data-offer-wizard) only.
-
+**Note:** Data offer on request can be created with 
 Below we intentionally start with the separate creation of assets, policies and data offers so that you have a better understanding of single fields and functionalities.
 
 Feel free to skip this introduction and start right away with the data offer wizard. In the [data offer wizard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#data-offer-wizard) the same fields are used, but in a slightly different order, data source description comes at first.
