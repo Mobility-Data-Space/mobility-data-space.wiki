@@ -10,9 +10,9 @@
       * [Setup MDS EDC Connector](https://github.com/Mobility-Data-Space/mds-edc)
     * [Connector Dashboard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Connector-dashboard)
   * Data exchange within the community
-    * [Offer data via Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend)
-      * [Data offer types](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#data-offer-types) 
-      * [Data offer creation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#data-offer-creation) 
+    * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
+      * [Data offer types](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-types) 
+      * [Data offer creation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-creation) 
     * [Offer data via API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API)
       * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#access-to-api)
       * [Data offer creation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#offer-data-via-api)
