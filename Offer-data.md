@@ -54,26 +54,3 @@ You also have a possibility to transform the data offer of request into the stan
 
 The editing feature is not intended for complete changes of the data offer. If you are going to change the data offer or essential parts of the data offer description please create a new asset. 
 
-### Commercial data offer
-
-You can use the data offer on request as placeholder for the commercial data offer.
-
-If you receive a request for this offer (per contact e-mail you mentioned in your data offer of request) from another MDS member and agree on the commercial terms, you can then create a standard data offer with a data source and a connector-restricted policy, using that member's MDS connector ID. For each additional request from other members, you should create a new connector-restricted policy and link it to the existing asset.
-
-## Offer data via Frontend using parametrization 
-
-Define General and advanced information for your offer as described above.
-
-Additionally you can list in the field `Description` parameters which should be used on the consumer side. For the link to a documentaion please use the field `Endpoint Documentation`.
-
-<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/0e2cec5e-4029-4c3a-bb82-2bee67b122fb width=600>
-
-In the `Datasource Information` part enable the Method parameterization, Path parameterization and Query Param parameterization and set the base URL (e.g. https://api.hamburg.de)
-
-<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/fd079cfc-b102-42eb-8d2b-a96ab2b53a04 width=600>
-
-Press `Create` to create an offer. Then create a Contract offer as described above. In a short time you will see this offer in the Catalog.
-
-<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/99f1c593-94e8-496c-97df-e4e3c91c076b width=400>
-
-You can use both the data offer wizard and separated flow (as described above) to create a parametrized data offer. 
