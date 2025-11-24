@@ -4,7 +4,8 @@
 To make it easier for new participants to get started within the MDS and to save unnecessary costs for unused data pipelines the MDS invented a data  offer type called **data offer on request** which allowed to add data source to an asset at a later date.
 **Data offer on request** also differs from the standard data offers in that it has a slightly different icon in the catalog browser and in the assets overview. 
 
-<img width="308" height="169" alt="grafik" src="https://github.com/user-attachments/assets/4a721886-62bc-4876-b567-f5e68ad6dc41" />
+<img width="952" height="389" alt="{FDFE1FC0-5235-43E6-9D00-D0991D3D9BEA}" src="https://github.com/user-attachments/assets/4e491522-d1c7-46f8-829b-e95ad0581bca" />
+
 
 The filter functionality is also implemented in the catalog. It is therefore clear to both the provider and the consumer that the asset is offered on request. The consumer of a **data offer on request** should contact the provider using the contact mask in order to access the real data source.
 The provider can easily transform a **data offer on request** in the standard data offer adiing the data source and descriptive metadata and vice versa.
