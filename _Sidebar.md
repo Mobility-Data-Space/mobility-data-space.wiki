@@ -10,15 +10,15 @@
   * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
     * [Data offer types](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-types) 
     * [Data offer creation wizard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-creation) 
-      * General information
       * Rest-API
       * Kafka
       * Amazon S3
       * Azure Blob Storage
+      * Data Offer on Request
+      * General information
       * Policies
       * Manual approval
-      * Data Offer on Request
-      * Editing and deleting of assets
+      * Editing and deleting 
    * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
    * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend)
       * [Contract negotiation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend#contract-negotiation)
