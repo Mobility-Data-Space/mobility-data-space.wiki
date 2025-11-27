@@ -29,8 +29,8 @@
         * Amazon S3
         * Azure Blob Storage
    * [Terminate Contract](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Terminate-contract)
- * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#access-to-api)
-   * [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#postman-collection) 
+ * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API)
+   * [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API#postman-collection) 
  * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration)
     * [User management](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management)
     * [Dashboard and Reporting](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#dashboard--reporting)
