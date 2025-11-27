@@ -8,34 +8,46 @@
 * Apache Kafka. Your connector allows your Kafka cluster to stream data to a consumer Kafka client.
 * Data offer on request (without data source). 
 
+# Data offer creation 
+
+## Data offer wizard
+
+Please select `Create data offer` to start the data offer wizard.
+
+### Rest-API
+TBD
+### Kafka
+TBD
+### Amazon S3
+TBD
+### Azure Blob Storage
+TBD
+
+### Data offer on request
+
 To make it easier for new participants to get started within the MDS and to save unnecessary costs for unused data pipelines the MDS invented a data  offer type called **data offer on request** which allowed to add data source to an asset at a later date.
 **Data offer on request** also differs from the standard data offers in that it has a slightly different icon in the catalog browser and in the assets overview. 
 
 The filter functionality is also implemented in the catalog. It is therefore clear to both the provider and the consumer that the asset is offered on request. The consumer of a **data offer on request** should contact the provider using the contact mask in order to access the real data source.
 The provider can easily transform a **data offer on request** in the standard data offer adiing the data source and vice versa.
 
-# Data offer creation 
-
-## Data offer wizard
-
-
+To create a data offer on request please select `On Request`. The following fields must be filled in: "Contact E-Mail", "Preferred Mail Subject", "Title", "Description", Data category". 
 
 ### General information.
 
-Masks for data offer creating 
+Forms for creating data offers vary in the upper part but are the same in the lower part (from general information onwards).
 
+The following fields must be filled in: "Title", "Description", "Data category". To use more metadata fields please select `Show advanced fields`. Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
 
-
-
-To create a standard data offer please select `Available (with data source)`.  The following fields must be filled in: "Method", "URL", "Title", "Description" (in some UI versions falsely labeled as "Reference files description"), "Data category".To use more metadata fields please select `Show advanced fields`. Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
+### Policies
 
 At the end of the data offer creation process you can select a publishing option. If you select `publish unrestricted` the offer will be published with "Free use" policy (visible and available for all MDS participants). Otherwise you can select `publish restricted` and then you can choose policy you want to have or combine different restrictive policies. More information about policies can be found [here]( https://github.com/Mobility-Data-Space/mobility-data-space/wiki/WIP_Offer-data-via-Frontend#create-a-policy). If you select `Create asset only` the asset will be created, but data offer will not. As a result, your asset will not be visible in the MDS catalogue or for a consumer connector. 
 
 **Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please use the flow described [above](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#create-a-policy).
 
-### Data offer on request
+### Manuel approval
 
-To create a data offer on request please select `On Request`. The following fields must be filled in: "Contact E-Mail", "Preferred Mail Subject", "Title", "Description", Data category". 
+TBD
 
 ### Editing and deleting of data offers and assets
 
