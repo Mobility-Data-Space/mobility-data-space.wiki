@@ -1,34 +1,26 @@
-## Data offer types
+# Data offer types
 
-### Data offer on request (without data source)
+* REST-API Endpoint.  The data will be provided from your backend to the consumer using [PULL or PUSH flow](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md#push-vs-pull-flows).
+* Amazon S3
+* Azure Blob Storage
+* Apache Kafka. Your connector allows your Kafka cluster to stream data to a consumer Kafka client.
+* Data offer on request (without data source). 
+
 To make it easier for new participants to get started within the MDS and to save unnecessary costs for unused data pipelines the MDS invented a data  offer type called **data offer on request** which allowed to add data source to an asset at a later date.
 **Data offer on request** also differs from the standard data offers in that it has a slightly different icon in the catalog browser and in the assets overview. 
 
-<img width="952" height="389" alt="{FDFE1FC0-5235-43E6-9D00-D0991D3D9BEA}" src="https://github.com/user-attachments/assets/4e491522-d1c7-46f8-829b-e95ad0581bca" />
-
-
 The filter functionality is also implemented in the catalog. It is therefore clear to both the provider and the consumer that the asset is offered on request. The consumer of a **data offer on request** should contact the provider using the contact mask in order to access the real data source.
-The provider can easily transform a **data offer on request** in the standard data offer adiing the data source and descriptive metadata and vice versa.
+The provider can easily transform a **data offer on request** in the standard data offer adiing the data source and vice versa.
 
-### REST-API Endpoint
+# Data offer creation 
 
-You provide data to the connector using your backend.
+## Data offer wizard
 
-### Amazon S3
 
-You provide data to the connector using your Amazon S3 Bucket.
 
-### Azure Blob Storage
+### General advices.
 
-You provide data to the connector using your Azure Blob Storage.
-
-### Kafka
-
-Your connector allows your Kafka cluster to stream data to a consumer Kafka client.
-
-## Data offer creation 
-
-### Data offer wizard
+Masks for data offer creating 
 
 To create a data offer on request please select `On Request (without data source)`. The following fields must be filled in: "Contact E-Mail", "Preferred Mail Subject", "Title", "Description", Data category". 
 
