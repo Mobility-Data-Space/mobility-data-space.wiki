@@ -10,6 +10,7 @@
   * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
     * [Data offer types](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-types) 
     * [Data offer creation wizard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-creation) 
+      * General advices
       * Rest-API
       * Kafka
       * Amazon S3
@@ -17,6 +18,7 @@
       * Policies
       * Manual approval
       * Data Offer on Request
+      * Editing and deleting of assets
    * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#access-to-api)
       * [Data offer creation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#offer-data-via-api)
       * [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#postman-collection) 
