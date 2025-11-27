@@ -28,7 +28,7 @@ Once received, click on the verification link in the email and wait for your org
 As a participant in the MDS, you can have one of the following roles:
 
 - _User_: The basic role that allows a person to open multiple participant related sections in the MDS Portal, but basically cannot change anything.
-- _Key User_: The role allows creating and editing connectors for the user's organization. The key user has additionally an access to CaaS using SSO. 
+- _Key User_: The role allows creating and editing connectors for the user's organization. The key user has additionally an access to all CaaS of the user's organization using SSO.
 - _Admin_: Can additionally manage users, invite new users and deactivate existing users.
 
 <br/>
