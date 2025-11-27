@@ -49,21 +49,3 @@ The Transfer History page provides a list of all incoming and outgoing data tran
 ![transfer3](https://github.com/user-attachments/assets/7e706bff-10e8-42d4-bc98-94ca7ad8fc8a)
 
 You can for example identify the date, the involved asset, the state, the counterpart MDS Connector ID, the involved connectors or look up further details with a click on `Show details`.
-
-## Consume data via Frontend using parametrization
-
-Find and negotiate the contract offer as described above. Then Go to `Contracts` and press the button `Transfer`.
-
-Enter a destination endpoint of your backend. In this example we will simulate the backend using a webhook endpoint.
-
-<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/66c9f7e4-c4f1-4e07-8f88-16d8166f738c width=600>
-
-Press `Show Http Datasourse Parameterization Fields`
-
-Define the custom method (usually GET), subpath (as part of the URL between the first slash and the question mark) and query parameters. Then press `Transfer`.
-
-<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/273dc6ba-f672-42e2-a66e-1a6ba37153cd width=600>
-
-You will see the results on the webhook site. Only messages with "zustandsklasse=dicht" should be transferred.
-
-<img src=https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/a50bdfdb-1fb0-4e03-a087-8bcea7316637 width=600>
