@@ -6,7 +6,6 @@ Environments can be switched via the selector in the top bar of the MDS Portal.
 ![environment-selector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/1351d31d-5dd2-4f23-86b4-05283e8a56ec)
 
 The selection is global and affects all areas of the portal that deal with connectors.
-Also, the amount of free CaaS is limited per environment.
 
 <br/>
 
@@ -27,48 +26,23 @@ Together with our partner Think-it we provide a platform that acts as a mediator
 
 The CaaS is the simplest way to receive a registered and compliant connector.
 
-If you seek to add a CaaS to your organization in the MDS, click `Add Connector`.
+If you want to order a CaaS for your organization please [contact us](mailto:technik@mobility-dataspace.eu). 
 
-![add-connector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/8ace87ce-d293-4b0c-98fb-64511acba9c6)
+Later you will have a possibility to order CaaS through the portal automaically, but for now please use our contact address.
 
-Select `I need a connector`.
-
-![choose-connector-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/4cc0d12a-d38a-4c82-a01d-93bc0bda9410)
-
-In case the amount of free connectors for the selected environment is not exceeded, you will be able to proceed with the registration.
-
-<img width="609" alt="request-caas" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6e1114b0-0486-4f74-9cc4-5aea4f475c20">
-
-Fill out the CaaS details and click `Request CaaS`.
-
-<img width="969" alt="request-caas-form" src="https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/91eedc35-7d81-4a19-92af-7de0387e2692">
-
-After the registration, you will find your newly registered CaaS in the Connectors list.
-The provisioning process of your new connector may take some time. The current status can be tracked in the connector details.
+After the deployment of your CaaS, you will get a mail from our provider and find your newly registered CaaS in the Connectors list.
 
 ![connector-list-with-example-caas](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/aff1a48c-7dad-4dcc-8927-2a85bedc01f2)
 
-As soon as your CaaS status is online, you can access the CaaS UI by clicking on the symbol in the column "Frontend".
+Then you can access the CaaS UI by clicking on the symbol in the column "Frontend".
 
 <br/>
 
 ### On-premise installation
 
-The installation of an on-premise connector consists of three steps:
+In order to start the deployment, you need to define a (sub)domain for your connector. Through this domain your connector will be exposed to the internet and it will be the base-url (so called dsp endpoint) of the connector.
 
-1. Plan your deployment
-2. Register your connector. 
-3. Set up and configure the connector.
-
-
-#### 1. Plan your deployment
-In order to start the deployment, you need to define a (sub)domain for your connector. Through this domain your connector will be exposed to the internet and it will be the base-url of the connector's management-API.
-
-
-
-#### 2. Register your connector
-
-If you seek to add a Connector to your organization in the MDS, click `Add Connector`.
+Then you need to register your Connector in the portal. For this purpose click `Add Connector`.
 
 ![add-connector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0c7c6837-6916-4119-937b-68582a2d3278)
 
@@ -99,4 +73,6 @@ Find your newly registered Connector in the "Connectors" list.
 
 #### 3. Setup and configure the connector
 
-A deployment guide for self-hosting a functional MDS EDC can be found [here](https://github.com/Mobility-Data-Space/mds-edc).
+A deployment guide for self-hosting a functional MDS EDC can be found [here](https://github.com/Mobility-Data-Space/mds-edc/tree/main?tab=readme-ov-file#deployment).
+
+Ig you want additionally deploy the MDS EDC UI, it is available [here](https://github.com/Mobility-Data-Space/mds-edc-ui).
