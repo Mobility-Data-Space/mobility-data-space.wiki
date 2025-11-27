@@ -4,20 +4,8 @@
 
 **For the On-premise Connector** you are able to configure your access yourself depending on authorization mechanism you are using.
  
-## Offer data via API
-
-Then you need to create a custom json request for the asset creation. Please use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/asset_creation_all_attributes.json) as template with all available attributes and just remove attributes you not needed.
-
-Last but not least you need to send the json request to your API.
-Note: use the endpoint `POST [Connector base url]/api/management/v3/assets` for asset creation.
-
-Please use this [Postman collection](https://github.com/sovity/edc-extensions/blob/main/docs/api/postman_collection.json) as template to define customized policies and Contract Definitions. 
-
-For the creation of a contract definition with multiple assets you can use [this template](https://github.com/Mobility-Data-Space/mobility-data-space/blob/main/templates/contract_definition_with_multiple_assets.json). 
-
-**Note:** use the endpoint `POST [Connector base url]/api/management/v2/contractdefinitions` for contract definition creation.
 
 ## Postman collection
 
-Use [Postman](https://www.postman.com/) and import the [collection](https://github.com/sovity/edc-ce/blob/v10.4.2/docs/api/postman_collection.json). 
+Use [Postman](https://www.postman.com/) or [Bruno](https://www.usebruno.com/) and import the [collection](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/management_api/MDS%20EDC%20Management%20API%20Collection.postman_collection.json). 
 
