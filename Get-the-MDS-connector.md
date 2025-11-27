@@ -49,8 +49,6 @@ Then you need to register your Connector in the portal. For this purpose click `
 
 Select `I have a connector`.
 
-![choose-connector-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/5ce7abed-034d-4477-9dc0-edbc91b61502)
-
 Fill out the "Add Connector Details" form and click `Next` to proceed.
 
 ![register-connector-form](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/912b06ec-e61e-4506-828a-2598bf8017ec)
