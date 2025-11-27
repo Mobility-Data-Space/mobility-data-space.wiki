@@ -10,7 +10,7 @@
   * [Offer data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data)
     * [Data offer types](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-types) 
     * [Data offer creation wizard](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-creation) 
-      * General advices
+      * General information
       * Rest-API
       * Kafka
       * Amazon S3
