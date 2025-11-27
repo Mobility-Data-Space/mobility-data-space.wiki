@@ -12,10 +12,12 @@
 
 ## Data offer wizard
 
-Please select `Create data offer` to start the data offer wizard.
+The data offer contains one or more assets (with metadata descriptions) and policies which should be used for these assets. To make the asset creation process easier MDS has invented a Data Offer Wizard, which allows to create a data offer with one asset in a flow, without steps in-between. Please select `Create data offer` to start the data offer wizard.
 
 ### Rest-API
-TBD
+
+Please select the `REST-API Endpoint`, define the method and the backend endpoint. If you are planning to use OAuth2 protected data sources please follow [this documentation](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_features/oauth2-protected-data-source.md#option-1-create-asset-via-edc-ui).
+
 ### Kafka
 TBD
 ### Amazon S3
@@ -43,9 +45,9 @@ The following fields must be filled in: "Title", "Description", "Data category".
 
 At the end of the data offer creation process you can select a publishing option. If you select `publish unrestricted` the offer will be published with "Free use" policy (visible and available for all MDS participants). Otherwise you can select `publish restricted` and then you can choose policy you want to have or combine different restrictive policies. More information about policies can be found [here]( https://github.com/Mobility-Data-Space/mobility-data-space/wiki/WIP_Offer-data-via-Frontend#create-a-policy). If you select `Create asset only` the asset will be created, but data offer will not. As a result, your asset will not be visible in the MDS catalogue or for a consumer connector. 
 
-**Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please use the flow described [above](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-Frontend#create-a-policy).
+**Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please create an asset, a policy and a data offer separately. The same is valid if you want to create a data offer with more than one asset.
 
-### Manuel approval
+### Manual approval
 
 TBD
 
