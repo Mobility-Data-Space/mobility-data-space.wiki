@@ -1,7 +1,7 @@
 ### Overview
 
-The MDS Broker is the data catalogue of the MDS, which displays the data offers provided by the members of the MDS via the Connector.
-The MDS Broker crawls the connectors known to it at regular intervals and displays its data offerings so that an overview of the data offerings can be obtained.
+The MDS has a data catalogue, which displays the data offers provided by the members of the MDS via the Connector.
+The MDS data catalogue crawls the connectors known to it at regular intervals and displays its data offerings so that an overview of the data offerings can be obtained.
 
 **Important:** The catalogue is only accessible for users, which are logged in the MDS Portal. 
 
@@ -25,10 +25,6 @@ For filtering following options are available:
 The following attributes of a data offer are searched through a search via the search-bar: Asset-ID, Asset-Title, Data-Category, Data-Subcategory, Description, Curator-Organisation-Name, Keywords, Connector Endpoint and Participant-ID.
 
 ![broker](https://github.com/user-attachments/assets/89a0a306-e6a6-4d02-89cb-1bc56c8d3c7d)
-
-### Connector online status
-
-In addition to the data offers, the Broker also displays a status of the connector where the data offer was found. If a connector is displayed as offline it means that these data offers cannot be negotiated at the moment, because the connector behind the data offer is e.g. in maintenance or offline on purpose. After a grace period these data offers will not be displayed anymore. However, if the connector is back online these assets will be displayed again. When determining the status, the Broker refers to its crawling mechanism. If the Broker cannot crawl the connector it knows about for technical reasons e.g. due to the connector being offline, it passes this on as a status to the Broker-UI. 
 
 The Broker crawling mechanism works like the catalogue request between two connectors. The Broker, which itself builds upon a connector, queries the catalogs of the him known connectors and displays the data offers found.
 
