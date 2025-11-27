@@ -32,7 +32,8 @@ Later you will have a possibility to order CaaS through the portal automaically,
 
 After the deployment of your CaaS, you will get a mail from our provider and find your newly registered CaaS in the Connectors list.
 
-![connector-list-with-example-caas](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/aff1a48c-7dad-4dcc-8927-2a85bedc01f2)
+<img width="1117" height="417" alt="grafik" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d" />
+
 
 Then you can access the CaaS UI by clicking on the symbol in the column "Frontend".
 
