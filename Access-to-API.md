@@ -1,9 +1,8 @@
-## Access to API
+# Access to API
 
 **For the CaaS** you need an access token to call your CaaS-API. Please follow the mail sent by your CaaS-Provider to proceed.
 
 **For the On-premise Connector** you are able to configure your access yourself depending on authorization mechanism you are using.
- 
 
 ## Postman collection
 
