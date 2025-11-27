@@ -19,25 +19,22 @@
       * Manual approval
       * Data Offer on Request
       * Editing and deleting of assets
-   * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#access-to-api)
-      * [Data offer creation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#offer-data-via-api)
-      * [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#postman-collection) 
- * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
- * [Consume data via Frontend](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend)
-   * [Contract negotiation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend#contract-negotiation)
-   * [Data transfer](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend#data-transfer)
-     * Push
-     * Pull
-     * Kafka
-     * Amazon S3
-     * Azure Blob Storage
-   * [Consume data via API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-API)
-   * [Data transfer](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-API#data-transfer)
+   * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
+   * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend)
+      * [Contract negotiation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend#contract-negotiation)
+      * [Data transfer](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend#data-transfer)
+        * Push
+        * Pull
+        * Kafka
+        * Amazon S3
+        * Azure Blob Storage
    * [Terminate Contract](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Terminate-contract)
-  * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration)
+ * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#access-to-api)
+   * [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data-via-API#postman-collection) 
+ * [Administration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration)
     * [User management](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management)
     * [Dashboard and Reporting](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#dashboard--reporting)
-  * [MDS Support](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
+ * [MDS Support](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
 * **Useful information**
   * [FAQ](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/FAQ)
   * [Glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md)
