@@ -21,6 +21,8 @@ Please select the `REST-API Endpoint`, define the **method** * and the **backend
 **Note:** All fields marked with an asterisk here and below are mandatory.  
 
 ### Kafka
+If you need more detailed information about the MDS Kafka implementation please read [this guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Kafka-Streaming:-Design-and-Concepts) 
+
 Please select the `Kafka Streaming` option and fill in the required fields to configure your Kafka data source.
 
 - **Type**  
