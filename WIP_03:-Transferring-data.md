@@ -41,7 +41,8 @@ Fill out the form and click **Next** to continue.
 
 Fill out the fields in the **Generate Certificate** tab, then click **Generate & Download Certificate**.
 
-<img width="573" height="385" alt="image" src="https://github.com/user-attachments/assets/2883198f-32c5-4944-a05e-f9fb2d348083" />
+<img width="573" height="385" alt="image" src="https://github.com/user-attachments/assets/33b721ae-b107-4e87-be68-2cfcba4ca2ba" />
+
 
 # Using the Connector
 
