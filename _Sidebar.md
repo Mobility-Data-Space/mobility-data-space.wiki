@@ -20,14 +20,15 @@
       * [Manual approval](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#manual-approval)
       * [Editing and deleting](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#editing-and-deleting-of-data-offers-and-assets) 
    * [Find data offers](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Find-data-offers)
-   * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend)
-      * [Contract negotiation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend#contract-negotiation)
-      * [Data transfer](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data-via-Frontend#data-transfer)
-        * Push
-        * Pull
-        * Kafka
-        * Amazon S3
-        * Azure Blob Storage
+   * [Consume data](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data)
+      * [Contract negotiation](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#contract-negotiation)
+      * [Data transfer](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#data-transfer)
+        * [Push](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#push)
+        * [Pull](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#pull)
+        * [Kafka](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka)
+        * [Amazon S3](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#amazon-s3)
+        * [Azure Blob Storage](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#azure-blob-storage)
+      * [Transfer history](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#transfer-history)
    * [Terminate Contract](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Terminate-contract)
  * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API)
    * [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API#postman-collection) 
