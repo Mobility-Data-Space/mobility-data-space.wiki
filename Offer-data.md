@@ -1,5 +1,3 @@
-**# UNDER CONSTRUCTION**
-
 # Data offer types
 
 * REST-API Endpoint.  The data will be provided from your backend to the consumer using [PULL or PUSH flow](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md#push-vs-pull-flows).
@@ -141,9 +139,11 @@ With manual approval enabled:
 4. Provider must manually approve or reject
 5. Only after approval does the contract proceed to "AGREED" state
 
-Select `Manual approvals` to find all requetsts from consumers, which need be approved or rejected.
+Select `Manual Approvals` to find all requests from consumers, which need be manually approved or rejected.
 
 <img alt="manual approval 2" src="https://github.com/user-attachments/assets/441a843e-6296-4d03-a6b2-52b6c31a873e" />
+
+If you approve the request the consumer will be able to consume your data offer.
 
 ### Editing and deleting of data offers and assets
 
