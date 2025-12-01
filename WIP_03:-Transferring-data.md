@@ -16,7 +16,8 @@ After the deployment of your CaaS, you will receive an email from our provider w
 Your newly registered CaaS will then be visible in the **Connectors** list in the MDS portal.
 You can access the CaaS user interface via the portal using Single Sign-On (SSO) by clicking the **Frontend** button next to your CaaS entry in the list.
 
-<img width="928" height="356" alt="image" src="https://github.com/user-attachments/assets/aefc331d-5aa8-4c21-b42a-cce15ff41d30" />
+<img width="911" height="341" alt="image" src="https://github.com/user-attachments/assets/3d0cdd34-d1df-451c-9b94-ce2ea2442e2c" />
+
 
 
 ## Setting Up a Connector On-Premise 
