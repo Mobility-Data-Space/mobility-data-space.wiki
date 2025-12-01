@@ -16,29 +16,25 @@ The data offer contains one or more assets (with metadata descriptions) and poli
 
 ### Rest-API
 
-Please select the `REST-API Endpoint`, define the method and the backend endpoint. If you are planning to use OAuth2 protected data sources please follow [this documentation](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_features/oauth2-protected-data-source.md#option-1-create-asset-via-edc-ui).
+Please select the `REST-API Endpoint`, define the **method** * and the **backend endpoint** *. If you are planning to use OAuth2 protected data sources please follow [this documentation](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_features/oauth2-protected-data-source.md#option-1-create-asset-via-edc-ui).
+
+**Note:** All fields marked with an asterisk here and below are mandatory.  
 
 ### Kafka
 Please select the `Kafka Streaming` option and fill in the required fields to configure your Kafka data source.
 
 - **Type**  
   Pre-filled as Kafka Streaming and indicates the streaming source type.
-
 - **Kafka Topic \***  
   The topic from which data will be streamed to the consumer.
-
 - **Endpoint URL \***  
   The Kafka bootstrap server address (e.g., `broker1:9092`). Used to connect to your cluster.
-
 - **SASL Kafka Mechanism \***  
   The authentication method required by your Kafka setup (e.g., PLAIN or SCRAM).
-
 - **Security Protocol \***  
   Defines whether the connection uses plaintext, SASL, SSL, or a combination.
-
 - **OIDC Register Token \***  
   Token used when your Kafka cluster requires OIDC-based authentication.
-
 - **Admin Properties Key \***  
   Points to the additional Kafka client properties (e.g., security configs) stored in your environment.
 <img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 15 40" src="https://github.com/user-attachments/assets/1c267de8-2218-4cda-8bdb-b08c83297c4f" />
@@ -50,21 +46,16 @@ Please select the **`Amazon S3`** option and fill in the required fields to conf
 - **Multiple S3 Objects**  
   Enable this option if you want to expose multiple objects from the same bucket.  
   When enabled, you must provide an **Object Prefix** instead of a single object name.
-
 - **Region \***  
   The AWS region where the S3 bucket is located (e.g., `eu-central-1`).
-
 - **Bucket Name \***  
   The name of the S3 bucket that contains your data.
-
 - **Object Name \***  
   Required when *Multiple S3 Objects* is **not** selected.  
   Defines the exact S3 object (file) that will be shared with the consumer.
-
 - **Object Prefix**  
   Required when *Multiple S3 Objects* **is** selected.  
   Defines the folder/prefix inside the bucket from which all matching objects will be exposed.
-
 - **Keyname**  
   Optional reference to additional S3-related client properties stored in your environment.
 
@@ -77,21 +68,16 @@ Please select the **`Azure Blob Storage`** option and fill in the required field
 - **Multiple Azure Blobs**  
   Enable this option if you want to expose multiple blobs from the same container.  
   When enabled, you must provide a **Blob Prefix** instead of a single blob name.
-
 - **Container \***  
   The Azure Blob container that holds your data.
-
 - **Account \***  
   The name of the Azure Storage account where the container is located.
-
 - **Blob Name**  
   Required when *Multiple Azure Blobs* is **not** selected.  
   Specifies the exact blob (file) to be shared.
-
 - **Blob Prefix**  
   Required when *Multiple Azure Blobs* **is** selected.  
   Defines the folder/prefix inside the container from which all matching blobs will be exposed.
-
 - **Keyname \***  
   A required reference to additional Azure Blob client properties stored in your environment.
 
@@ -106,13 +92,22 @@ To make it easier for new participants to get started within the MDS and to save
 The filter functionality is also implemented in the catalog. It is therefore clear to both the provider and the consumer that the asset is offered on request. The consumer of a **data offer on request** should contact the provider using the contact mask in order to access the real data source.
 The provider can easily transform a **data offer on request** in the standard data offer adiing the data source and vice versa.
 
-To create a data offer on request please select `On Request`. The following fields must be filled in: "Contact E-Mail", "Preferred Mail Subject", "Title", "Description", Data category". 
+To create a data offer on request please select `On Request` and fill in the required fields.
+- **Contact E-Mail  \***  
+- **Preferred Mail Subject \***
 
 ### General information.
 
 Forms for creating data offers vary in the upper part but are the same in the lower part (from general information onwards).
 
-The following fields must be filled in: "Title", "Description", "Data category". To use more metadata fields please select `Show advanced fields`. Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
+The following fields must be filled in: 
+- **Title  \***  
+- **Description \***
+- **Data category \***
+
+To use more metadata fields please select `Show advanced fields`. We recommend to use as much optional attibutes for the offer description as possible. The more information you provide about the data offer, the easier it will be for data consumers to find a suitable offer.
+
+Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
 
 ### Policies
 
