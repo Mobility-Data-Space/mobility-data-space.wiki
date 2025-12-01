@@ -32,15 +32,8 @@ When clicking on a contract agreement a pop-up window will show up and display d
 
 ![transfer](https://github.com/user-attachments/assets/1c0b9814-8848-4b1e-946a-1e1e12b4534f)
 
-By  pressing the Transfer button, the following pop-up window then appears.
+After pressing the Transfer button, you have following options.
 
-![transfer2](https://github.com/user-attachments/assets/ab2318f4-0f2d-43be-85eb-b106f0eb0632)
-
-To transfer data to a REST API endpoint, you need to select the HTTP-method and provide the URL of your the data-sink.
-
-If your data-sink is protected by, for example, required headers or authentification, these can also be added in here.
-
-For test purposes and only for public data you can use services like [Webhook](https://webhook.site/), which show all information from incoming HTTP requests.
 ### Push
 
 In a **Push** transfer, the provider sends the data directly to the consumer’s endpoint.  
@@ -48,21 +41,18 @@ To initiate a Push transfer, fill in the following fields:
 
 - **Type**  
   The transfer type : REST-API Endpoint.
-
-- **Data address PULL**  
-  Leave this unchecked for Push transfers.
-
 - **Method**  
   The HTTP method used to send the data (e.g., `POST`).
-
 - **Base URL \***  
   The consumer’s endpoint that will receive the pushed data.  
   This field is mandatory.
-
 - **Path**  
   Optional URL path appended to the Base URL.
 
-You can also add **Query Params**, **Authentication**, or **Additional Headers** if required by the consumer endpoint.
+If your data-sink is protected by, for example, required headers or authentification, these can also be added in here.
+
+For test purposes and only for public data you can use services like [Webhook](https://webhook.site/), which show all information from incoming HTTP requests.
+
 <img width="751" height="783" alt="Bildschirmfoto 2025-12-01 um 11 37 12" src="https://github.com/user-attachments/assets/73781674-6e7c-4724-912e-142ac93d012a" />
 
 ### Pull
@@ -99,21 +89,16 @@ Fill in the fields shown in the transfer dialog:
 
 - **Multiple S3 Objects**  
   Enable this option if the transfer should include more than one object from the bucket.
-
 - **Region \***  
   The AWS region where the S3 bucket is located.
-
 - **Bucket Name \***  
   The name of the bucket that contains the S3 object(s).
-
 - **Object Name**  
   The exact file to be retrieved during the transfer.  
   Required when *Multiple S3 Objects* is not selected.
-
 - **Folder Name**  
   Used when *Multiple S3 Objects* is enabled.  
   Defines the folder/prefix inside the bucket from which objects will be retrieved.
-
 - **Keyname**  
   Optional. Reference to S3-related client properties stored in your environment.
 
@@ -127,21 +112,16 @@ For Azure Blob–based assets, the transfer retrieves one or multiple blobs from
 
 - **Multiple Azure Blobs**  
   Enable this option if the transfer should include multiple blobs from the same container.
-
 - **Container \***  
   The Azure Blob container that holds the blob(s) to be retrieved.
-
 - **Account \***  
   The name of the Azure Storage account that contains the container.
-
 - **Folder Name**  
   Used when *Multiple Azure Blobs* is enabled.  
   Defines the prefix/folder inside the container from which blobs will be retrieved.
-
 - **Blob Name**  
   Required when *Multiple Azure Blobs* is not selected.  
   Specifies the exact blob to be transferred.
-
 - **Keyname \***  
   A required reference to Azure Blob client properties stored in your environment.
 
