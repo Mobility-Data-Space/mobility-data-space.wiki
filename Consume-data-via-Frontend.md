@@ -63,7 +63,7 @@ To initiate a Push transfer, fill in the following fields:
   Optional URL path appended to the Base URL.
 
 You can also add **Query Params**, **Authentication**, or **Additional Headers** if required by the consumer endpoint.
-<img width="800" height="500" alt="Bildschirmfoto 2025-12-01 um 11 37 12" src="https://github.com/user-attachments/assets/73781674-6e7c-4724-912e-142ac93d012a" />
+<img width="751" height="783" alt="Bildschirmfoto 2025-12-01 um 11 37 12" src="https://github.com/user-attachments/assets/73781674-6e7c-4724-912e-142ac93d012a" />
 
 ### Pull
 
@@ -77,7 +77,7 @@ When Pull is enabled, the consumer will call the provider’s endpoint to fetch 
 No additional fields are shown in the UI for Pull transfers.
 
 Pull is typically used when the consumer initiates the data request and the provider exposes an endpoint where the data can be retrieved.
-<img width="800" height="500" alt="Bildschirmfoto 2025-12-01 um 11 43 39" src="https://github.com/user-attachments/assets/07aaad79-4387-4efc-b751-412e85e93fa2" />
+<img width="751" height="783" alt="Bildschirmfoto 2025-12-01 um 11 43 39" src="https://github.com/user-attachments/assets/07aaad79-4387-4efc-b751-412e85e93fa2" />
 
 ### Transfer history
 
