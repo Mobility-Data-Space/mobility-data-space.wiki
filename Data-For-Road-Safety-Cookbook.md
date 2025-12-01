@@ -55,3 +55,5 @@ As soon as the DFRS group within MDS is established the connector restricted pol
 4. Select the tab `Manual approvals` to check whether you already have requests from the consumer.
 
 Same steps can be performed [without frontend](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md) if desired.
+
+It is allowed to use [other data offer types](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-types), such as REST-API, Amazon S3 or Azure Blob Storage if applicable,** but [TBD]**
