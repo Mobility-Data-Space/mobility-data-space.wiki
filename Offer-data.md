@@ -131,6 +131,8 @@ This feature is essential for use cases requiring:
 * Compliance review processes
 * Selective data access control
 
+<img alt="manual approval 1" src="https://github.com/user-attachments/assets/abaeeabf-f4ed-44ac-9368-cdb09e07b198" />
+
 With manual approval enabled:
 
 1. Consumer requests a contract based on an offer
@@ -138,6 +140,10 @@ With manual approval enabled:
 3. Contract negotiation stops at "REQUESTED" state
 4. Provider must manually approve or reject
 5. Only after approval does the contract proceed to "AGREED" state
+
+Select `Manual approvals` to find all requetsts from consumers, which need be approved or rejected.
+
+<img alt="manual approval 2" src="https://github.com/user-attachments/assets/441a843e-6296-4d03-a6b2-52b6c31a873e" />
 
 ### Editing and deleting of data offers and assets
 
