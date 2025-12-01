@@ -74,4 +74,4 @@ Find your newly registered Connector in the "Connectors" list.
 
 A deployment guide for self-hosting a functional MDS EDC can be found [here](https://github.com/Mobility-Data-Space/mds-edc/tree/main?tab=readme-ov-file#deployment).
 
-Ig you want additionally deploy the MDS EDC UI, it is available [here](https://github.com/Mobility-Data-Space/mds-edc-ui).
+If you want additionally deploy the MDS EDC UI, it is available [here](https://github.com/Mobility-Data-Space/mds-edc-ui).
