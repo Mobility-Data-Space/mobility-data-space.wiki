@@ -32,8 +32,7 @@ Later you will have a possibility to order CaaS through the portal automaically,
 
 After the deployment of your CaaS, you will get a mail from our provider and find your newly registered CaaS in the Connectors list.
 
-<img width="1117" height="417" alt="grafik" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d" />
-
+<img alt="CaaS List" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d" />
 
 Then you can access the CaaS UI by clicking on the symbol in the column "Frontend".
 
