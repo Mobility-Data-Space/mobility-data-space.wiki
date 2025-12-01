@@ -63,7 +63,7 @@ To initiate a Push transfer, fill in the following fields:
   Optional URL path appended to the Base URL.
 
 You can also add **Query Params**, **Authentication**, or **Additional Headers** if required by the consumer endpoint.
-<img width="1000" height="600" alt="Bildschirmfoto 2025-12-01 um 11 37 12" src="https://github.com/user-attachments/assets/73781674-6e7c-4724-912e-142ac93d012a" />
+<img width="900" height="600" alt="Bildschirmfoto 2025-12-01 um 11 37 12" src="https://github.com/user-attachments/assets/73781674-6e7c-4724-912e-142ac93d012a" />
 
 ### Transfer history
 
