@@ -111,13 +111,31 @@ Explanations about meaning of metadata fields can be found [here](https://github
 
 ### Policies
 
-At the end of the data offer creation process you can select a publishing option. If you select `publish unrestricted` the offer will be published with "Free use" policy (visible and available for all MDS participants). Otherwise you can select `publish restricted` and then you can choose policy you want to have or combine different restrictive policies. More information about policies can be found [here]( https://github.com/Mobility-Data-Space/mobility-data-space/wiki/WIP_Offer-data-via-Frontend#create-a-policy). If you select `Create asset only` the asset will be created, but data offer will not. As a result, your asset will not be visible in the MDS catalogue or for a consumer connector. 
+At the end of the data offer creation process you can select a publishing option. If you select `publish unrestricted` the offer will be published with "Free use" policy (visible and available for all MDS participants). Otherwise you can select `publish restricted` and then you can choose policy you want to have or combine different restrictive policies. The following policies are currently implemented:
+* **Connector-Restricted-Usage**: Your data offer can be consumed only through Connectors you whitelist in this policy.
+* **Time-Period-Restricted**: Your data offer can be consumed within the given time range only.
+
+If you select `Create asset only` the asset will be created, but data offer will not. As a result, your asset will not be visible in the MDS catalogue or for a consumer connector. 
 
 **Note:** The data offer creation wizard always creates a same policy for the visibility and the availability of the offer. If you want to use different policies for the visibility and availability of the offer please create an asset, a policy and a data offer separately. The same is valid if you want to create a data offer with more than one asset.
 
 ### Manual approval
 
-TBD
+The Manual Contract Negotiation Approval feature enables providers to implement human-in-the-loop approval workflows for contract negotiations. Instead of automatically accepting all valid contract requests, providers can review and manually approve or reject each negotiation request.
+
+This feature is essential for use cases requiring:
+* Human oversight of data sharing decisions
+* Business approval workflows
+* Compliance review processes
+* Selective data access control
+
+With manual approval enabled:
+
+1. Consumer requests a contract based on an offer
+2. Provider validates the request against policies
+3. Contract negotiation stops at "REQUESTED" state
+4. Provider must manually approve or reject
+5. Only after approval does the contract proceed to "AGREED" state
 
 ### Editing and deleting of data offers and assets
 
