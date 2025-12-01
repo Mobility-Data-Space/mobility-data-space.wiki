@@ -72,7 +72,31 @@ This option is suitable for providing either a single S3 object (file) or multip
 <img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 54 09" src="https://github.com/user-attachments/assets/cbaff92c-7bb6-479c-8b6c-09555e79c065" />
 
 ### Azure Blob Storage
-TBD
+Please select the **`Azure Blob Storage`** option and fill in the required fields to configure your Azure data source.
+
+- **Multiple Azure Blobs**  
+  Enable this option if you want to expose multiple blobs from the same container.  
+  When enabled, you must provide a **Blob Prefix** instead of a single blob name.
+
+- **Container \***  
+  The Azure Blob container that holds your data.
+
+- **Account \***  
+  The name of the Azure Storage account where the container is located.
+
+- **Blob Name**  
+  Required when *Multiple Azure Blobs* is **not** selected.  
+  Specifies the exact blob (file) to be shared.
+
+- **Blob Prefix**  
+  Required when *Multiple Azure Blobs* **is** selected.  
+  Defines the folder/prefix inside the container from which all matching blobs will be exposed.
+
+- **Keyname \***  
+  A required reference to additional Azure Blob client properties stored in your environment.
+
+This option is suitable for providing either a single blob or multiple blobs under the same prefix within a container.
+<img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 59 19" src="https://github.com/user-attachments/assets/49da8a57-e4c4-44c3-a0b0-aaf628582475" />
 
 ### Data offer on request
 
