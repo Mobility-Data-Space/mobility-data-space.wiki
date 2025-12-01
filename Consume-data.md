@@ -59,7 +59,7 @@ For test purposes and only for public data you can use services like [Webhook](h
 
 In a **Pull** transfer, the consumer retrieves the data from the provider. Pull is typically used when the consumer initiates the data request and the provider exposes an endpoint where the data can be retrieved.
 
-Be aware that only first part of two-steps pull process is supported through the frontend. 
+Be aware that only the first part of two-steps pull process is supported through the frontend. 
 
 To enable Pull, select the transfer type REST-API Endpoint and activate the checkbox:
 
@@ -68,25 +68,23 @@ To enable Pull, select the transfer type REST-API Endpoint and activate the chec
 
 <img alt="Pull transfer" src="https://github.com/user-attachments/assets/07aaad79-4387-4efc-b751-412e85e93fa2" />
 
-As answer you will receive from the provider a so called EDR (Endpoint Data Reference) which contain a provider's endpoint and an authorization token if the authorization is needed, which are available under `EDRs` tab.
+As answer you will receive from the provider a so called EDR (Endpoint Data Reference) which contains a provider's endpoint and an authorization token (if the authorization is needed), which are available under `EDRs` tab of the frontend.
 
-Next step can be done [using the Management API](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/http-data.md#3-data-retrieval) 
+The final step can be done [using the Management API](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/http-data.md#3-data-retrieval) 
 
 ### Kafka
 
-For Kafka-based assets, the transfer establishes a streaming connection between the provider’s Kafka cluster and the consumer.
+For Kafka-based assets, the transfer establishes a streaming connection between the provider’s Kafka cluster and the consumer. Please select `Kafka Streaming` option.
 
-- **Provide Callback Address**  
-  Optional. When enabled, the consumer can provide a callback endpoint if required by the workflow.
+If you don't provide a callback address you will get an EDR from the provider (visible under the tab `EDRs`) with all informations you needed to initiate the transfer process [manually](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#transfer-process)
 
-No additional configuration fields are needed.  
-Once the transfer is initiated, the consumer receives messages from the configured Kafka topic according to the contract.
+If you provide a callback endpoint the connection with your Kafka client will be established manually.
 
 <img width="751" height="784" alt="Bildschirmfoto 2025-12-01 um 11 52 05" src="https://github.com/user-attachments/assets/268baefb-d7e1-4e5b-a903-0d865f07b346" />
 
 ### Amazon S3
 
-For S3-based assets, a transfer allows the consumer to retrieve one or multiple objects from the configured S3 bucket.  
+For S3-based assets, a transfer allows the consumer to retrieve one or multiple objects from the configured S3 bucket. Please select `Amazon S3` option. 
 Fill in the fields shown in the transfer dialog:
 
 - **Multiple S3 Objects**  
@@ -110,7 +108,7 @@ During an S3 transfer, the connector fetches the selected object or all objects 
 
 ### Azure Blob Storage
 
-For Azure Blob–based assets, the transfer retrieves one or multiple blobs from the configured Azure Storage account.
+For Azure Blob–based assets, the transfer retrieves one or multiple blobs from the configured Azure Storage account. Please select `Azure Blob Storage` option. 
 
 - **Multiple Azure Blobs**  
   Enable this option if the transfer should include multiple blobs from the same container.
