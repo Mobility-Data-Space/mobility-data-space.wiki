@@ -19,7 +19,30 @@ The data offer contains one or more assets (with metadata descriptions) and poli
 Please select the `REST-API Endpoint`, define the method and the backend endpoint. If you are planning to use OAuth2 protected data sources please follow [this documentation](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_features/oauth2-protected-data-source.md#option-1-create-asset-via-edc-ui).
 
 ### Kafka
-TBD
+Please select the `Kafka Streaming` option and fill in the required fields to configure your Kafka data source.
+
+- **Type**  
+  Pre-filled as Kafka Streaming and indicates the streaming source type.
+
+- **Kafka Topic \***  
+  The topic from which data will be streamed to the consumer.
+
+- **Endpoint URL \***  
+  The Kafka bootstrap server address (e.g., `broker1:9092`). Used to connect to your cluster.
+
+- **SASL Kafka Mechanism \***  
+  The authentication method required by your Kafka setup (e.g., PLAIN or SCRAM).
+
+- **Security Protocol \***  
+  Defines whether the connection uses plaintext, SASL, SSL, or a combination.
+
+- **OIDC Register Token \***  
+  Token used when your Kafka cluster requires OIDC-based authentication.
+
+- **Admin Properties Key \***  
+  Points to the additional Kafka client properties (e.g., security configs) stored in your environment.
+<img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 15 40" src="https://github.com/user-attachments/assets/1c267de8-2218-4cda-8bdb-b08c83297c4f" />
+
 ### Amazon S3
 TBD
 ### Azure Blob Storage
