@@ -44,7 +44,33 @@ Please select the `Kafka Streaming` option and fill in the required fields to co
 <img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 15 40" src="https://github.com/user-attachments/assets/1c267de8-2218-4cda-8bdb-b08c83297c4f" />
 
 ### Amazon S3
-TBD
+
+Please select the **`Amazon S3`** option and fill in the required fields to configure your S3 data source.
+
+- **Multiple S3 Objects**  
+  Enable this option if you want to expose multiple objects from the same bucket.  
+  When enabled, you must provide an **Object Prefix** instead of a single object name.
+
+- **Region \***  
+  The AWS region where the S3 bucket is located (e.g., `eu-central-1`).
+
+- **Bucket Name \***  
+  The name of the S3 bucket that contains your data.
+
+- **Object Name \***  
+  Required when *Multiple S3 Objects* is **not** selected.  
+  Defines the exact S3 object (file) that will be shared with the consumer.
+
+- **Object Prefix**  
+  Required when *Multiple S3 Objects* **is** selected.  
+  Defines the folder/prefix inside the bucket from which all matching objects will be exposed.
+
+- **Keyname**  
+  Optional reference to additional S3-related client properties stored in your environment.
+
+This option is suitable for providing either a single S3 object (file) or multiple objects under the same prefix.
+<img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 54 09" src="https://github.com/user-attachments/assets/cbaff92c-7bb6-479c-8b6c-09555e79c065" />
+
 ### Azure Blob Storage
 TBD
 
