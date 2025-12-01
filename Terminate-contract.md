@@ -17,8 +17,4 @@ By clicking on a terminated contract in the Contracts area, you can also see wha
 
 ![Bild6](https://github.com/user-attachments/assets/b4ffc797-184d-4dfe-a7c8-37466f9e8c40)
 
-**Note:** Only MDS connectors (from the MDS 2.2 version) support the functionality of terminating contracts on both sides. If the other connector does not know the functionality of terminating contracts and you nevertheless trigger a contract termination because you use a MDS Connector, the contract is terminated on your side and the other side will ignore the message to terminate the contract, which means that the status of the contract shows as still active in their Connector while being terminated on your side. 
-
-### Terminate Contract via API
-
-Please use the `{{EDC_MANAGEMENT_URL}}/wrapper/ui/pages/content-agreement-page/{{CONTRACT_AGREEMENT_ID}}/terminate` request to terminate the contract with the given Id.
+You can also terminate contracts [using the Connector-API](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/management_api/contract_retirement.md) directly.
