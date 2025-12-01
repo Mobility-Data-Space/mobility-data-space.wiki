@@ -4,6 +4,8 @@
 
 **For the On-premise Connector** you are able to configure your access yourself depending on authorization mechanism you are using.
 
+Please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc/tree/main?tab=readme-ov-file#management-api) to work with the Connector Management API.
+
 ## Postman collection
 
 Use [Postman](https://www.postman.com/) or [Bruno](https://www.usebruno.com/) and import the [collection](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/management_api/MDS%20EDC%20Management%20API%20Collection.postman_collection.json). 
