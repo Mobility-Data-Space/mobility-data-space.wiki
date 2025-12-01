@@ -41,6 +41,29 @@ To transfer data to a REST API endpoint, you need to select the HTTP-method and 
 If your data-sink is protected by, for example, required headers or authentification, these can also be added in here.
 
 For test purposes and only for public data you can use services like [Webhook](https://webhook.site/), which show all information from incoming HTTP requests.
+### Push
+
+In a **Push** transfer, the provider sends the data directly to the consumer’s endpoint.  
+To initiate a Push transfer, fill in the following fields:
+
+- **Type**  
+  The transfer type (e.g., REST-API Endpoint).
+
+- **Data address PULL**  
+  Leave this unchecked for Push transfers.
+
+- **Method**  
+  The HTTP method used to send the data (e.g., `POST`).
+
+- **Base URL \***  
+  The consumer’s endpoint that will receive the pushed data.  
+  This field is mandatory.
+
+- **Path**  
+  Optional URL path appended to the Base URL.
+
+You can also add **Query Params**, **Authentication**, or **Additional Headers** if required by the consumer endpoint.
+<img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 11 37 12" src="https://github.com/user-attachments/assets/73781674-6e7c-4724-912e-142ac93d012a" />
 
 ### Transfer history
 
