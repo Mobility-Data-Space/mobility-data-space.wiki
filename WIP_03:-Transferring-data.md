@@ -1,5 +1,8 @@
 
-- Explain that for the transfer of data a connector is needed
+The Eclipse Dataspace Components (EDC) Connector is the key component for connecting to the MDS and providing and consuming data. There are two options to access the MDS with:
+
+- Connector-as-a-Service (CaaS)
+- On-premise installation
 
 # Setting up a Connector
 
@@ -21,8 +24,24 @@ You can access the CaaS user interface via the portal using Single Sign-On (SSO)
 
 
 ## Setting Up a Connector On-Premise 
-- docker image and explainantion of needed adaptions
-- certificate generation + screenshot
+In order to start the deployment, you need to define a (sub)domain for your connector. Through this domain your connector will be exposed to the internet and it will be the base-url (so called dsp endpoint) of the connector.
+### Setup and configure the connector
+- A deployment guide for self-hosting a functional MDS EDC can be found [here](https://github.com/Mobility-Data-Space/mds-edc/tree/main?tab=readme-ov-file#deployment).
+
+- If you want additionally deploy the MDS EDC UI, it is available [here](https://github.com/Mobility-Data-Space/mds-edc-ui).
+
+### Register your Connector in the MDS portal
+In the MDS portal, go to **Connectors** and click the **Add On-Prem Connector** button.
+
+<img width="928" height="380" alt="image" src="https://github.com/user-attachments/assets/48e88393-5a64-4c48-9bf6-80d3b146c010" />
+
+Fill out the form and click **Next** to continue.
+
+<img width="575" height="376" alt="image" src="https://github.com/user-attachments/assets/6e914c55-2871-42fc-a301-6cda3d36cbe9" />
+
+Fill out the fields in the **Generate Certificate** tab, then click **Generate & Download Certificate**.
+
+<img width="573" height="385" alt="image" src="https://github.com/user-attachments/assets/2883198f-32c5-4944-a05e-f9fb2d348083" />
 
 # Using the Connector
 
