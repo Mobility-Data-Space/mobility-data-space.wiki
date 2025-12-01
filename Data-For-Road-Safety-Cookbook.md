@@ -43,3 +43,15 @@ To use more metadata fields please select `Show advanced fields`. We recommend t
 <img alt="general information" src="https://github.com/user-attachments/assets/6715a7bb-7caf-4444-8575-4b4aaa1fb631" />
 
 Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes). 
+
+3. For first movers we are strongly recommending to use an unrestricted policy and **the [manual approval feature](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#manual-approval)**.
+
+<img alt="Manual approval" src="https://github.com/user-attachments/assets/e6911371-e0db-44dd-ae28-55e093f2a3ef" />
+
+In this case providers always obtain a full control over own data offers, but need to take an additional manual step to approve requests from DFRS consumers.
+
+As soon as the DFRS group within MDS is established the connector restricted policy can be defined and used instead of.  
+
+4. Select the tab `Manual approvals` to check whether you already have requests from the consumer.
+
+Same steps can be performed [without frontend](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md) if desired.
