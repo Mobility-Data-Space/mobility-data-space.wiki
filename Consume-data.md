@@ -57,18 +57,20 @@ For test purposes and only for public data you can use services like [Webhook](h
 
 ### Pull
 
-In a **Pull** transfer, the consumer retrieves the data from the provider.  
+In a **Pull** transfer, the consumer retrieves the data from the provider. Pull is typically used when the consumer initiates the data request and the provider exposes an endpoint where the data can be retrieved.
+
+Be aware that only first part of two-steps pull process is supported through the frontend. 
+
 To enable Pull, select the transfer type REST-API Endpoint and activate the checkbox:
 
 - **Data address PULL**  
-  Check this box to switch the transfer mode to Pull.
+  Check this box to switch the transfer mode to Pull and start the transfer.
 
-When Pull is enabled, the consumer will call the provider’s endpoint to fetch the data.  
-No additional fields are shown in the UI for Pull transfers.
+<img alt="Pull transfer" src="https://github.com/user-attachments/assets/07aaad79-4387-4efc-b751-412e85e93fa2" />
 
-Pull is typically used when the consumer initiates the data request and the provider exposes an endpoint where the data can be retrieved.
+As answer you will receive from the provider a so called EDR (Endpoint Data Reference) which contain a provider's endpoint and an authorization token if the authorization is needed, which are available under `EDRs` tab.
 
-<img width="751" height="783" alt="Bildschirmfoto 2025-12-01 um 11 43 39" src="https://github.com/user-attachments/assets/07aaad79-4387-4efc-b751-412e85e93fa2" />
+Next step can be done [using the Management API](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/http-data.md#3-data-retrieval) 
 
 ### Kafka
 
