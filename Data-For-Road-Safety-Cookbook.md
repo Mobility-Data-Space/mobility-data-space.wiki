@@ -2,7 +2,7 @@
 
 The cookbook is intended as a guide for a standard implementation in accordance with **the requirements of DFRS Tech Group**. We are recommending to use a **Connector-as-a-Service** (CaaS) with **frontend** functionalities, **Kafka streaming** as data transfer mode and (for first movers) **manual approval** as restriction mechanism.
 
-There are also other data sharing options availavble. The connector can be installed on-premise. You can use the CaaS API (so-called management API) directly without the CaaS frontend. You can choose other data transfer modes and other policies. For all these variations see the section [Useful Links](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#useful-links). Additionally the MDS team will be happy to provide an individual support if needed.
+There are also other data sharing options available. The connector can be installed on-premise. You can use the CaaS API (so-called management API) directly without the CaaS frontend. You can choose other data transfer modes and other policies. For all these variations see the section [Useful Links](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#useful-links). Additionally the MDS team will be happy to provide an individual support if needed.
 
 For a clearer overview, we only show image previews below. Please click on the image to see the full image. 
 
