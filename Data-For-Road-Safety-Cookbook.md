@@ -31,7 +31,7 @@ If you want to order a CaaS for your organization please contact our [Technik Te
 
 After the deployment of your CaaS, you will get a mail from our provider Think-It and find your newly registered CaaS in the Connectors list.
 
-<a href="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d"><img width=200 alt="CaaS List" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d"/></a>
+<a href="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d"><img width=250 alt="CaaS List" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d"/></a>
 
 Then you can access the CaaS frontend by clicking on the symbol in the column "Frontend".
 
@@ -43,7 +43,7 @@ As provider you can publish your data offer using the connector frontend.
 
 1. Please select `Create Data Offer` and fill in all relevant fields. The description of Kafka fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#kafka).
 
-<a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
+<a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img width= 250 alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
 
 
 2. Please fill in the general information (metadata) about your asset. 
