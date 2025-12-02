@@ -93,8 +93,7 @@ Later you will be able to find all relevant offers in the catalog. As first move
 
 8. Provide a callback address to connect with your client automatically or use the information in the [endpoint data reference](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka) to configure the transfer manually.
 
-<img alt="kafka" src="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb" />
-
+<a href="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb"><img width=250 alt="kafka" src="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb" /></a>
 
 9. The provided Kafka topic should be available in your client. 
 
