@@ -1,9 +1,13 @@
 # DFRS Cookbook for First Movers
 
+The cookbook is intended as a guide for a standard implementation in accordance with **the requirements of DFRS Tech Group**. We are recommending to use a **Connector-as-a-Service** (CaaS) with **frontend** functionalities, **Kafka streaming** as data transfer mode and (for first movers) **manual approval** as restriction mechanism.
+
+There are also other data sharing options availavble. The connector can be installed on-premise. You can use the CaaS API (so-called management API) directly without the CaaS frontend. You can choose other data transfer modes and other policies. For all these variations see the section Useful Links. 
+
 * **Step 1. [Portal registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers).
 * **Step 2. [CaaS ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
-* **Step 3. [Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3-provider-kafka-guide)**
-* **Step 4. [Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-4-consumer-kafka-guide)**
+* **Step 3. [CaaS Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3-provider-kafka-guide)**
+* **Step 4. [CaaS Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-4-consumer-kafka-guide)**
 
 **Prerequisites:** 
 1. Your organisation has signed the MDS participant agreement.
@@ -86,5 +90,7 @@ Later you will be able to find all relevant offers in the catalog. As first move
 8. Provide a callback address to connect with your client automatically or use the information in the [endpoint data refrence](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka) to configure the transfer manually.
 
 9. The provided Kafka topic should be available in your client. 
+
+## Useful Links
 
 
