@@ -1,16 +1,14 @@
 ## Contract negotiation
 
-When you have the Connector Endpoint of the providing Connector to crawl, click on the tab Catalog Browser and enter the endpoint URL into the "Connector Endpoint" search bar. Your Connector will automatically show you all available offerings of the other Connector, which this Connector is entitled to show by the offerings access policy.
+Click on the tab `Catalog Browser` and enter the endpoint URL of the provider's connector into the `Connector Endpoints` foeld. Your Connector will automatically show you all available offerings of the provider's Connector, which this Connector is entitled to show by the offerings access policy.
 
 ![consume1](https://github.com/user-attachments/assets/a8f0b680-45c9-4c5b-aa9e-56e44d1ad513)
 
-You can also connect to multiple providing Connectors at once by entering multiple Connector endpoints and seperating them in the search bar via a comma.
+You can also connect to multiple providing Connectors at once by entering multiple Connector endpoints and seperating them in via a comma.
 
 The information symbol in the "Connector Endpoint"-search bar provides basic information on the status of the connection process to the entered providing Connectors as well as potential error messages.
 
-It is also important to understand that the consumer sees the assets offered by the provider directly in their catalog browser and not the contract offers. The details of the contract offers for an asset and their policies attached become visible when clicking on an asset. This logic is exactly the opposite of the providing area, as the individual contract definitions are displayed in the Contract Definitions area at the provider directly.
-
-Clicking on a data offer opens the detail window with more details about the offer. If there are several different Contract-Offers for the offered Asset which may have different policies attached, several Contract-Offers will be displayed in the detail-view. The appropriate data offering can then be selected based on the set policies.
+The details of the contract offers for an asset and their policies attached become visible when clicking on an asset. If there are several different contract offers for the offered asset which may have different policies attached, several contract offers will be displayed. The appropriate data offering can then be selected based on the set policies.
 
 Click `Negotiate` to start a contract negotiation for the desired data offer. 
 
