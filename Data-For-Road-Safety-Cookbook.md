@@ -53,7 +53,7 @@ To use more metadata fields please select `Show advanced fields`. We recommend t
 
 Explanations about meaning of metadata fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes). 
 
-**Note:** If you found typos in your metadata or would like to add some informations after the publishing, don't worry: assets are editable. However the editing feature is not intended for complete changes of the data offer. If you are going to change the data offer or essential parts of the data offer description please create a new asset.
+**Note:** If you found typos in your metadata or would like to add some informations after the publishing, don't worry: assets are [editable](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#editing-and-deleting-of-data-offers-and-assets). However the editing feature is not intended for complete changes of the data offer. If you are going to change the data offer or essential parts of the data offer description please create a new asset.
 
 3. For first movers we are strongly recommending to use an unrestricted policy and **the [manual approval feature](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#manual-approval)**.
 
