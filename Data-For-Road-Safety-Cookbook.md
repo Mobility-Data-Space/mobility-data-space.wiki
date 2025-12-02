@@ -2,7 +2,7 @@
 
 The cookbook is intended as a guide for a standard implementation in accordance with **the requirements of DFRS Tech Group**. We are recommending to use a **Connector-as-a-Service** (CaaS) with **frontend** functionalities, **Kafka streaming** as data transfer mode and (for first movers) **manual approval** as restriction mechanism.
 
-There are also other data sharing options availavble. The connector can be installed on-premise. You can use the CaaS API (so-called management API) directly without the CaaS frontend. You can choose other data transfer modes and other policies. For all these variations see the section Useful Links. 
+There are also other data sharing options availavble. The connector can be installed on-premise. You can use the CaaS API (so-called management API) directly without the CaaS frontend. You can choose other data transfer modes and other policies. For all these variations see the section [Useful Links](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#useful-links). 
 
 * **Step 1. [Portal registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers).
 * **Step 2. [CaaS ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
@@ -92,5 +92,12 @@ Later you will be able to find all relevant offers in the catalog. As first move
 9. The provided Kafka topic should be available in your client. 
 
 ## Useful Links
+
+* [How to deploy the connector on-premise?](https://github.com/Mobility-Data-Space/mds-edc/tree/main#deployment)
+* [How to use CaaS API without frontend?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API)
+* [Which offer data types except of Kafka streaming are available?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-wizard)
+* [How to consume data in another transfer modes?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#data-transfer)
+* [Which restriction policies except of manual approval are available?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#policies)
+* [Description of the MDS Kafka approach](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/EDC-Kafka-Extension)
 
 
