@@ -103,6 +103,7 @@ Later you will be able to find all relevant offers in the catalog. As first move
 * [How to use CaaS API without frontend?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API)
 * [Which data offer types other than Kafka streaming are available?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-wizard)
 * [How to consume data using other transfer modes than Kafka?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#data-transfer)
+* [Process flows for different data transfer modes](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md)
 * [Which policies are available besides manual approval?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#policies)
 * [Description of the MDS Kafka approach](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/EDC-Kafka-Extension)
 
