@@ -2,7 +2,7 @@
 
 Click on the tab `Catalog Browser` and enter the endpoint URL of the provider's connector into the `Connector Endpoints` foeld. Your Connector will automatically show you all available offerings of the provider's Connector, which this Connector is entitled to show by the offerings access policy.
 
-![consume1](https://github.com/user-attachments/assets/a8f0b680-45c9-4c5b-aa9e-56e44d1ad513)
+<img alt="negotiate" src="https://github.com/user-attachments/assets/b797eaa0-c246-4401-8fd0-6513868eb8fa" />
 
 You can also connect to multiple providing Connectors at once by entering multiple Connector endpoints and seperating them in via a comma.
 
