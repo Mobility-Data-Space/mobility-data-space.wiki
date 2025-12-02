@@ -6,7 +6,7 @@ There are also other data sharing options available. The connector can be instal
 
 For a compact view, we integrated image previews into the text. Please click on the preview to see the full image.
 
-* **Step 1. [Portal registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers).
+* **Step 1. [Portal registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers)
 * **Step 2. [CaaS ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
 * **Step 3a. [CaaS Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3-provider-kafka-guide)**
 * **Step 3b. [CaaS Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-4-consumer-kafka-guide)**
