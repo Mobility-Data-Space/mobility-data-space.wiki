@@ -79,9 +79,13 @@ Later you will be able to find all relevant offers in the catalog. As first move
 
 4. Go to the `Contract Agreements` Tab. You should be able to see the negotiated contract.
 
+<img alt="contract agreements" src="https://github.com/user-attachments/assets/39444df6-8fcd-459e-b83e-bf798c287d50" />
+
 5. Select the negotiated contract 
 
 6. Click the `Transfer` Button 
+
+<img alt="transfer" src="https://github.com/user-attachments/assets/6737e48d-2bf9-4396-bc92-c5614f1f18b4" />
 
 7. From the `Type` dropdown list select `Kafka Streaming` 
 
