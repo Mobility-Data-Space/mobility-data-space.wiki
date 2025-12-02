@@ -43,7 +43,8 @@ As provider you can publish your data offer using the connector frontend.
 
 1. Please select `Create Data Offer` and fill in all relevant fields. The description of Kafka fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#kafka).
 
-<img alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" />
+<a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
+
 
 2. Please fill in the general information (metadata) about your asset. 
 
