@@ -4,6 +4,8 @@ The cookbook is intended as a guide for a standard implementation in accordance 
 
 There are also other data sharing options availavble. The connector can be installed on-premise. You can use the CaaS API (so-called management API) directly without the CaaS frontend. You can choose other data transfer modes and other policies. For all these variations see the section [Useful Links](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#useful-links). 
 
+For a clearer overview, we only show image previews below. Click on the image to see the full image in a new tab. 
+
 * **Step 1. [Portal registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers).
 * **Step 2. [CaaS ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
 * **Step 3. [CaaS Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3-provider-kafka-guide)**
@@ -29,7 +31,7 @@ If you want to order a CaaS for your organization please contact our [Technik Te
 
 After the deployment of your CaaS, you will get a mail from our provider Think-It and find your newly registered CaaS in the Connectors list.
 
-<img alt="CaaS List" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d" />
+<a href="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d"><img width=200 alt="CaaS List" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d" target="_blank"/></a>
 
 Then you can access the CaaS frontend by clicking on the symbol in the column "Frontend".
 
