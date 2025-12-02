@@ -63,31 +63,27 @@ As soon as the DFRS group within MDS is established the connector restricted pol
 
 4. Select the tab `Manual approvals` to check whether you already have requests from the consumer. You will be informed about new requests per mail by the MDS or consumer directly.
 
-Same steps can be performed [without frontend](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md) if desired.
-
-It is allowed to use [other data offer types](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-types), such as REST-API, Amazon S3 or Azure Blob Storage if applicable,** but [TBD]**
-
 ## Step 4. Consumer Kafka Guide.
 
-Later you will be able to find all relevant offers in the catalog. As first mover you need to know the provider connector address. The MDS will send the address to you per mail as soon as the provider deploys the connector.
+Later you will be able to find all relevant offers in the catalog. As first mover you need to know the provider connector address. The MDS will provide this address to you as soon as the provider deploys the connector.
 
 1. At first you need to negotiate contract. Select the `Catalog Browser` tab and paste the provider connector address. 
 
 <img alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" />
 
-2. Select a relevant asset and click on negotiate. After you confirm that you are agreed with providers terms and conditions, please inform the MDS or the provider that you have sent a request (this step will be not needed later), because the provider should approve your request manually.
+2. Select a relevant asset and click on `Negotiate`. After you confirm that you are agreed with providers terms and conditions. Provider should approve your request manually, so it would take time.
 
-3. After the approval the contract should be negotiated successfully. 
+3. After the approval the contract will be successfully negotiated. 
 
-4. Go to the `Contract Agreements` Tab.  
+4. Go to the `Contract Agreements` Tab. You should be able to see the negotiated contract.
 
-5. Select the Contract with the desired Asset 
+5. Select the negotiated contract 
 
-6. Click the Transfer Button 
+6. Click the `Transfer` Button 
 
-7. From the Type Drop Down List select Kafka Streaming 
+7. From the `Type` dropdown list select `Kafka Streaming` 
 
-8. Provide a callback address to connect with your client automatically or use the information in the [endpoint data refrence](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka) to configure the transfer manually.
+8. Provide a callback address to connect with your client automatically or use the information in the [endpoint data reference](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka) to configure the transfer manually.
 
 9. The provided Kafka topic should be available in your client. 
 
