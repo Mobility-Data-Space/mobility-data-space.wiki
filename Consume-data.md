@@ -14,7 +14,7 @@ Click `Negotiate` to start a contract negotiation for the desired data offer. Yo
 
 <img alt="terms and conditions" src="https://github.com/user-attachments/assets/89eef723-c5f2-48a0-b446-2b93b86567f5" />
 
-If you haven’t done so already, take a moment to review the  "Standard License" and "Policy" sections in the contract offer. Click anywhere on the screen to go back to the contract offer. Once you’ve reviewed everything, click on the checkbox that says  "I agree to the Data Offer Terms & Conditions". After you’ve checked the box, click on the `Confirm `button.
+If you haven’t done so already, take a moment to review the  "Standard License" and "Policy" sections in the contract offer. Click anywhere on the screen to go back to the contract offer. Once you’ve reviewed everything, click on the checkbox and on the `Confirm `button.
 
 As soon as the contract negotiation ends successfully with an agreement, the new contract will be visible in the `Contract Agreements` tab.
 
