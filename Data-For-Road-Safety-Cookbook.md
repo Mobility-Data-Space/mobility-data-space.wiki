@@ -65,7 +65,7 @@ In this case providers always obtain a full control over own data offers, but ne
 
 As soon as the DFRS group within MDS is established the connector restricted policy can be defined and used instead of.  
 
-4. Select the tab `Manual approvals` to check whether you already have requests from the consumer. You will be informed about new requests per mail by the MDS or consumer directly.
+4. Select the tab `Manual approvals` to check whether you already have requests from the consumer. 
 
 ## Step 3b. Consumer Kafka Guide.
 
@@ -73,7 +73,7 @@ Later you will be able to find all relevant offers in the catalog. As first move
 
 1. At first you need to negotiate contract. Select the `Catalog Browser` tab and paste the provider connector address. 
 
-<img alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" />
+<a href="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967"><img width=250 alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" /></a>
 
 2. Select a relevant asset and click on `Negotiate`. After you confirm that you are agreed with providers terms and conditions. Provider should approve your request manually, so it would take time.
 
@@ -81,13 +81,13 @@ Later you will be able to find all relevant offers in the catalog. As first move
 
 4. Go to the `Contract Agreements` Tab. You should be able to see the negotiated contract.
 
-<img alt="contract agreements" src="https://github.com/user-attachments/assets/39444df6-8fcd-459e-b83e-bf798c287d50" />
+<a href="https://github.com/user-attachments/assets/39444df6-8fcd-459e-b83e-bf798c287d50"><img width=250 alt="contract agreements" src="https://github.com/user-attachments/assets/39444df6-8fcd-459e-b83e-bf798c287d50" /></a>
 
 5. Select the negotiated contract 
 
 6. Click the `Transfer` Button 
 
-<img alt="transfer" src="https://github.com/user-attachments/assets/6737e48d-2bf9-4396-bc92-c5614f1f18b4" />
+<a href="https://github.com/user-attachments/assets/6737e48d-2bf9-4396-bc92-c5614f1f18b4"><img width=250 alt="transfer" src="https://github.com/user-attachments/assets/6737e48d-2bf9-4396-bc92-c5614f1f18b4" /></a>
 
 7. From the `Type` dropdown list select `Kafka Streaming` 
 
