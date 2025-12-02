@@ -8,8 +8,8 @@ For a clearer overview, we only show image previews below. Please click on the i
 
 * **Step 1. [Portal registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers).
 * **Step 2. [CaaS ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
-* **Step 3. [CaaS Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3-provider-kafka-guide)**
-* **Step 4. [CaaS Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-4-consumer-kafka-guide)**
+* **Step 3a. [CaaS Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3-provider-kafka-guide)**
+* **Step 3b. [CaaS Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-4-consumer-kafka-guide)**
 
 **Prerequisites:** 
 1. Your organisation has signed the MDS participant agreement.
@@ -37,7 +37,7 @@ Then you can access the CaaS frontend by clicking on the symbol in the column "F
 
 Alternatively, you can deploy the connector yourself (on-premise). In this case please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc#deployment).
 
-## Step 3. Provider Kafka Guide.
+## Step 3a. Provider Kafka Guide.
 
 As provider you can publish your data offer using the connector frontend. 
 
@@ -66,7 +66,7 @@ As soon as the DFRS group within MDS is established the connector restricted pol
 
 4. Select the tab `Manual approvals` to check whether you already have requests from the consumer. You will be informed about new requests per mail by the MDS or consumer directly.
 
-## Step 4. Consumer Kafka Guide.
+## Step 3b. Consumer Kafka Guide.
 
 Later you will be able to find all relevant offers in the catalog. As first mover you need to know the provider connector address. The MDS will provide this address to you as soon as the provider deploys the connector.
 
