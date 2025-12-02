@@ -1,6 +1,6 @@
 ## Contract negotiation
 
-Click on the tab `Catalog Browser` and enter the endpoint URL of the provider's connector into the `Connector Endpoints` foeld. Your Connector will automatically show you all available offerings of the provider's Connector, which this Connector is entitled to show by the offerings access policy.
+Click on the tab `Catalog Browser` and enter the endpoint URL of the provider's connector into the `Connector Endpoints` field. Your connector will automatically show you all available offerings of the provider's Connector, which this Connector is entitled to show by the offerings access policy.
 
 <img alt="negotiate" src="https://github.com/user-attachments/assets/b797eaa0-c246-4401-8fd0-6513868eb8fa" />
 
@@ -10,17 +10,13 @@ The information symbol in the "Connector Endpoint"-search bar provides basic inf
 
 The details of the contract offers for an asset and their policies attached become visible when clicking on an asset. If there are several different contract offers for the offered asset which may have different policies attached, several contract offers will be displayed. The appropriate data offering can then be selected based on the set policies.
 
-Click `Negotiate` to start a contract negotiation for the desired data offer. 
+Click `Negotiate` to start a contract negotiation for the desired data offer. You will see a prompt asking you to accept the standard license and policies that come with the contract offer.
 
-![consume2](https://github.com/user-attachments/assets/f0340587-fdcd-41d1-8582-9fcb3cfbed21)
-
-When clicking `Negotiate` You will see a prompt asking you to accept the standard license and policies that come with the contract offer.
-
-![consume3](https://github.com/user-attachments/assets/4d332c06-08a6-4224-8662-db8c5e8f8669)
+<img alt="terms and conditions" src="https://github.com/user-attachments/assets/89eef723-c5f2-48a0-b446-2b93b86567f5" />
 
 If you haven’t done so already, take a moment to review the  "Standard License" and "Policy" sections in the contract offer. Click anywhere on the screen to go back to the contract offer. Once you’ve reviewed everything, click on the checkbox that says  "I agree to the Data Offer Terms & Conditions". After you’ve checked the box, click on the `Confirm `button.
 
-As soon as the contract negotiation ends successfully with an agreement, the new contract will be visible in the Contracts tab.
+As soon as the contract negotiation ends successfully with an agreement, the new contract will be visible in the `Contract Agreements` tab.
 
 ## Data transfer
 
