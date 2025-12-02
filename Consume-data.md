@@ -125,7 +125,7 @@ During the transfer, the connector fetches the blob or blobs from the container 
 
 ### Transfer history
 
-The Transfer History page provides a list of all incoming and outgoing data transfers that were started with this Connector.
+The `Transfer History` tab provides a list of all incoming and outgoing data transfers that were started with this Connector.
 
 ![transfer3](https://github.com/user-attachments/assets/7e706bff-10e8-42d4-bc98-94ca7ad8fc8a)
 
