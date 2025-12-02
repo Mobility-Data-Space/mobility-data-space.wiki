@@ -4,7 +4,7 @@ The cookbook is intended as a guide for a standard implementation in accordance 
 
 There are also other data sharing options available. The connector can be installed on-premise. You can use the CaaS API (so-called management API) directly without the CaaS frontend. You can choose other data transfer modes and other policies. For all these variations, see the section [Useful Links](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#useful-links). The MDS team will be happy to provide an individual support if needed.
 
-For a clearer overview, we only show image previews below. Please click on the image to see the full image. 
+For a compact view, we integrated image previews into the text. Please click on the preview to see the full image.
 
 * **Step 1. [Portal registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers).
 * **Step 2. [CaaS ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
