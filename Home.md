@@ -10,7 +10,7 @@ The wiki is organized into four main chapters, aiming to provide our members wit
 
 * Version overview: In this chapter, you'll find version summaries of components in both test and productive environments. It includes release notes highlighting new features and the provisional release schedule.
 
-* User guide: Here, you'll find a step-by-step manual for registering in the MDS, establishing connections to the data space, and participating in data exchange. It is worth mentioning that we have prepared [templates](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Setup-MDS-EDC-Connector#ready-made-templates-for-the-deployment) that allow you to install not only the connector itself but also reverse and auth proxies in one package.
+* User guide: Here, you'll find a step-by-step manual for registering in the MDS, establishing connections to the data space, and participating in data exchange. 
 
 * Useful information: This section addresses common queries, offering comprehensive answers for users, the MDS Glossary and Ontology, as well as useful tools.
 
