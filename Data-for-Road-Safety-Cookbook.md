@@ -8,7 +8,7 @@ For a compact view, we integrated image previews into the text. Please click on 
 
 * **Step 1: [Portal Registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers)
 * **Step 2: [CaaS Ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
-* **Step 3a: [Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3-provider-kafka-guide)**
+* **Step 3a: [Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3a-provider-kafka-guide)**
 * **Step 3b: [Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-4-consumer-kafka-guide)**
 
 **Prerequisites:** 
