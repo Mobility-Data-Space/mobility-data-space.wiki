@@ -20,7 +20,7 @@ As soon as the contract negotiation ends successfully with an agreement, the new
 
 ## Data transfer
 
-To transfer the data to your desired data sink go to the `Contracts` page. On this page, all your contract agreements are displayed, consuming as well as providing contract agreements. You can quickly distinguish consuming and providing contracts with the arrow left to the Contract Agreement (Up = providing, Down = Consuming). You can inspect details on the contract agreements by clicking on a single contract agreement.
+To transfer the data to your desired data sink go to the `Contract Agreements` page. On this page, all your contract agreements are displayed, consuming as well as providing contract agreements. You can quickly distinguish consuming and providing contracts with the arrow left to the Contract Agreement (Up = providing, Down = Consuming). You can inspect details on the contract agreements by clicking on a single contract agreement.
 
 When clicking on a contract agreement a pop-up window will show up and display details on the contract agreement.
 
