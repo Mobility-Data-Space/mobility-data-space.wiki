@@ -157,30 +157,30 @@ Data Subcategory is optional and represented as enumeration.
 Transport Mode is optional and represented as enumeration.
 
 ```
-Air 
-Bicycle 
-Bike Hire 
-Bike Sharing 
-Bus 
-Car 
-Car Hire 
-Car Pooling 
-Car Sharing 
-E-Scooter 
-Long-Distance Coach 
-Long-Distance Rail 
-Maritime 
-Metro, Subway Train 
-Motorcycle
-Pedestrian
-Regional and Local Rail
-Ride Pooling
-Shuttle Bus
-Shuttle Ferry
-Taxi
-Tram, Light Rail
-Truck
-Other 
+    Air 
+    Bicycle 
+    Bike Hire 
+    Bike Sharing 
+    Bus 
+    Car 
+    Car Hire 
+    Car Pooling 
+    Car Sharing 
+    E-Scooter 
+    Long-Distance Coach 
+    Long-Distance Rail 
+    Maritime 
+    Metro, Subway Train 
+    Motorcycle
+    Pedestrian
+    Regional and Local Rail
+    Ride Pooling
+    Shuttle Bus
+    Shuttle Ferry
+    Taxi
+    Tram, Light Rail
+    Truck
+    Other 
 ```
 
 ## Data Model
