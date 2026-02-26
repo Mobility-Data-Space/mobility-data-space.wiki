@@ -28,4 +28,8 @@ The DAPS is the attribute server that issues OAuth2 access tokens that you need 
 <br/>
 
 ## MDS Portal
-The MDS portal includes a wide range of functionalities, which are relevant for participants: rights and roles management, a status overview of the system components (dashboard), news, generating reports, ordering a CaaS, generating a Connector certificate and automatic registration of the Connector in DAPS/Broker.
+The MDS Portal provides essential functionalities for participants to manage their ecosystem activities:
+* * Organization & User Management: Organisation registration, user management, role and right management.
+* * Connector Management: Register connectors, order Connector-as-a-Service (CaaS), or remove existing connectors.
+* * Data Catalogue: Browse data offers within MDS.
+* * Networking: Access the MDS member directory and contact other members.
