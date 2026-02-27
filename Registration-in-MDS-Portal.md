@@ -1,26 +1,8 @@
 ## Organization Registration
 
-You can access the MDS Portal at https://portal.mobility-dataspace.eu/ <br/>
-If your organization is not yet registered in the MDS Portal, there are two possibilities to get started.
-<br/>
+Access the MDS Portal at: [portal.mobility-dataspace.eu](https://portal.mobility-dataspace.eu/)
 
-### Invitation
-
-The first option is to receive an invitation from the Data Space Authority (MDS).
-This would be an email invitation to the organization representative, which will contain a link to the registration process.
-<br/>
-
-### Self-registration
-
-The other option is to register your organization yourself.
-To do so, click on `Register Organization` in the MDS Portal and follow the registration process.
-During this process, you will be asked to provide information about your organization and the user who will be the organization representative.
-
-![self-registration](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/6256ca0b-a142-490d-89dc-9d2cad6d5256)
-
-After you finish entering the user and organization details, you will receive a verification email including the finalization of your account by setting up a two-factor authentication.
-
-Once received, click on the verification link in the email and wait for your organization to be approved or rejected by the Data Space Authority.
+If your organization has a participant contract, the designated representative will receive an email invitation link. This person acts as the initial Organization Admin. Use the link to set up your account, personal profile, and organization profile. Once registered, you can invite additional users.
 <br/>
 
 ## Roles & Rights
