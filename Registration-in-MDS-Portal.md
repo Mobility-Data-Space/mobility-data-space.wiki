@@ -16,7 +16,7 @@ If your organization has a participant contract with MDS, the designated represe
 
 <img width="953" height="213" alt="image" src="https://github.com/user-attachments/assets/6e67d3af-e0c4-485c-81a2-20248b5e0481" />
 
-
+<br/>
 
 <img width="571" height="380" alt="image" src="https://github.com/user-attachments/assets/5e8f8233-726c-4784-97d5-481b7b10ce0f" />
 
