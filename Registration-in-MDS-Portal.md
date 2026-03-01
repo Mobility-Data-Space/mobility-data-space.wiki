@@ -2,35 +2,36 @@
 
 Access the MDS Portal at: [portal.mobility-dataspace.eu](https://portal.mobility-dataspace.eu/)
 
-If your organization has a participant contract, the designated representative will receive an email invitation link. This person acts as the initial Organization Admin. Use the link to set up your account, personal profile, and organization profile. Once registered, you can invite additional users.
+If your organization has a participant contract with MDS, the designated representative will receive an **email invitation link**. This person acts as the initial Organization Admin. Use the link to set up your account, personal profile, and organization profile. Once registered, you can invite additional users.
 <br/>
+
+## Inviting Users
+
+1. Navigate to the "Users and Roles" page.
+
+<img width="362" height="368" alt="image" src="https://github.com/user-attachments/assets/924d1010-2921-40f9-97bf-a9ad5a084804" />
+
+
+2. Click the "Invite User" button.
+
+<img width="953" height="213" alt="image" src="https://github.com/user-attachments/assets/6e67d3af-e0c4-485c-81a2-20248b5e0481" />
+
+
+
+<img width="571" height="380" alt="image" src="https://github.com/user-attachments/assets/5e8f8233-726c-4784-97d5-481b7b10ce0f" />
+
+
+**Note**: Invitation links expire after **12 hours**.
 
 ## Roles & Rights
+When inviting a user, you must assign one of the following roles:
 
-As a participant in the MDS, you can have one of the following roles:
+| Role | Permissions |
+| :--- | :--- |
+| **User** | **View-only access:** Browse the portal and view organization-related sections. |
+| **Key User** | **Connector Management:** Browse the portal and manage connectors (register, order CaaS, or remove). |
+| **Admin** | **Full Management:** Edit organization profile, manage users (invite/delete/deactivate), and manage connectors. |
 
-- _User_: The basic role that allows a person to open multiple participant related sections in the MDS Portal, but basically cannot change anything.
-- _Key User_: The role allows creating and editing connectors for the user's organization. The key user has additionally an access to all CaaS of the user's organization using SSO.
-- _Admin_: Can additionally manage users, invite new users and deactivate existing users.
 
-<br/>
 
-## User Registration & Profile
 
-If your organization is already registered in the MDS Portal, you can register as a user by receiving an invitation from an organization Admin.
-Therefore, please ask one of your Admins to send you an invitation. The invitation is valid for 12 hours. If the user does not activate their account within this period, they will be automatically removed from the organization's user list. If needed, a new invitation can be sent.
-
-A user can see their role in the profile by clicking on their name in the top right corner and then `My Profile`.
-
-Any user is able to edit their own information by maneuvering to his own profile and clicking `Edit`.
-First name, last name, job title, email and phone number can be updated. Changes persisted by clicking `Update`.
-
-Also, a user can see the roles assigned to them here.
-
-<br/>
-
-## The Portal
-
-After finishing the registration process, you will be able to log in to the MDS Portal.
-Depending on your role, you will have access to different sections and functionalities.
-In general this includes the management of your connectors, organization and users.
