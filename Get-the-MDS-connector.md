@@ -22,7 +22,7 @@ Later you will have a possibility to order CaaS through the portal automaically,
 
 After the deployment of your CaaS, you will get a mail from our provider and find your newly registered CaaS in the Connectors list.
 
-<img alt="CaaS List" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d" />
+<img width="949" height="368" alt="image" src="https://github.com/user-attachments/assets/e8b7c84a-dca5-44d3-9dea-a5a3eff5609b" />
 
 Then you can access the CaaS UI by clicking on the symbol in the column "Frontend".
 
@@ -32,31 +32,34 @@ Then you can access the CaaS UI by clicking on the symbol in the column "Fronten
 
 In order to start the deployment, you need to define a (sub)domain for your connector. Through this domain your connector will be exposed to the internet and it will be the base-url (so called dsp endpoint) of the connector.
 
-Then you need to register your Connector in the portal. For this purpose click `Add Connector`.
+Then you need to register your Connector in the portal. For this purpose click `Add On-Prem Connector`.
 
-![add-connector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/0c7c6837-6916-4119-937b-68582a2d3278)
+<img width="956" height="368" alt="image" src="https://github.com/user-attachments/assets/1da91505-44b2-4c64-91ed-8ce8fbfa2cdc" />
 
-Select `I have a connector`.
 
-Fill out the "Add Connector Details" form and click `Next` to proceed.
 
-![register-connector-form](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/912b06ec-e61e-4506-828a-2598bf8017ec)
+Fill out the "Add  Details" form and click `Next` to proceed.
+
+<img width="571" height="422" alt="image" src="https://github.com/user-attachments/assets/72bfa6f9-f6ad-4465-a91e-aadb7d48281c" />
 
 After entering your Connector details, you now need to give the stated information in the "Generate Certificate" form and click `Generate & Download Certificate`.
 
-![register-connector-generate-certificate](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/95c21bdb-aa42-495a-b0c4-231616f7b26f)
+<img width="574" height="435" alt="image" src="https://github.com/user-attachments/assets/61fec542-a523-4402-bff8-a1553ac8c10a" />
 
 The certificate will automatically be filled into the respective field in the registration form and the download will be triggered. You will need the cerificate later during the Connector setup.
 
 Click on `Register Connector` to finalize the connector registration process.
 
-![register-connector-finish](https://github.com/Mobility-Data-Space/mobility-data-space/assets/150146110/0cefb130-a1a6-4209-afef-d57c91fe8923)
+<img width="572" height="437" alt="image" src="https://github.com/user-attachments/assets/70010a0d-2326-4564-93e4-9e61280dcb85" />
+
+
+<img width="572" height="434" alt="image" src="https://github.com/user-attachments/assets/a45be94f-27f3-4040-b875-82e51173254e" />
 
 We recommend saving this data temporarily, you will need it later during the Connector setup.
 
 Find your newly registered Connector in the "Connectors" list.
 
-![connector-list-with-example-edc](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/d96cd622-c9ba-46f6-a5f2-06da304b0de2)
+<img width="909" height="348" alt="image" src="https://github.com/user-attachments/assets/5eda2ce0-a6a2-472a-a32c-12dada41a305" />
 <br/>
 
 #### 3. Setup and configure the connector
