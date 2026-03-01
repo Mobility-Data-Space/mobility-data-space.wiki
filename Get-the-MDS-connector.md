@@ -1,13 +1,3 @@
-## Environments
-
-The MDS Portal provides different deployment environments for you to use.
-Environments can be switched via the selector in the top bar of the MDS Portal.
-
-![environment-selector](https://github.com/Mobility-Data-Space/mobility-data-space/assets/75306992/1351d31d-5dd2-4f23-86b4-05283e8a56ec)
-
-The selection is global and affects all areas of the portal that deal with connectors.
-
-<br/>
 
 ## Connectors
 
