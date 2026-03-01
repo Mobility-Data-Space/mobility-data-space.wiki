@@ -16,8 +16,7 @@ The wiki is organized into four main chapters, aiming to provide our members wit
 
 <br/>
 
-## Environments
-There are two separate environments of the Mobility Data Space: test environment and productive environment. As the name implies, the test environment is used to test new connectors and resources. If you want to deploy a new connector, you should first test it in the test environment. **Important: The productive environment shall only be used for productive use and not for test purposes.**
+
 
 The full overview of current versions and release notes can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Version-overview).
 
