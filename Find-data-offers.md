@@ -1,17 +1,16 @@
 ### Overview
 
-The MDS has a data catalogue, which displays the data offers provided by the members of the MDS via the Connector.
-The MDS data catalogue crawls the connectors known to it at regular intervals and displays its data offerings so that an overview of the data offerings can be obtained.
+The MDS Data Catalog aggregates and displays data offers provided by members via their Connectors. The catalog performs regular crawls of known connectors to ensure the offer overview remains up-to-date.
 
 **Important:** The catalogue is only accessible for users, which are logged in the MDS Portal. 
 
-As MDS Portal user you can access two catalogues in the different MDS-environments: the MDS Productive Catalogue the MDS Test Catalogue and browse all crawled resources. 
 
-![catalogue](https://github.com/user-attachments/assets/2a4ee308-8fac-42ad-85ca-e7439a4d2402)
 
-### Search and filter options
+<img width="951" height="413" alt="image" src="https://github.com/user-attachments/assets/56f8f37e-43de-41b4-be04-e9f3042b450b" />
 
-In the frontend you can also search for specific keywords, filter for various categories, change the sorting or switch between the standard tile view and a list view.
+### Search and Filtering
+
+The interface allows you to search by keyword, apply several filters, and toggle between Grid View and List View.
 
 For sorting following options are available:
 - Most Recent: Default setting. Sorts by date the offers were added to the Broker.
@@ -19,39 +18,34 @@ For sorting following options are available:
 - By Connector: Alphabetical sorting by Connector-Endpoint URL.
 - By Popularity: Sorting by most clicked offers. The most clicked offers are at the top.
 
-For filtering following options are available:
-- Data offer type: you can distinguish between standard offer (available) and data offer on request.
 
 The following attributes of a data offer are searched through a search via the search-bar: Asset-ID, Asset-Title, Data-Category, Data-Subcategory, Description, Curator-Organisation-Name, Keywords, Connector Endpoint and Participant-ID.
 
-![broker](https://github.com/user-attachments/assets/89a0a306-e6a6-4d02-89cb-1bc56c8d3c7d)
+Grid View
 
-The Broker crawling mechanism works like the catalogue request between two connectors. The Broker, which itself builds upon a connector, queries the catalogs of the him known connectors and displays the data offers found.
+<img width="951" height="414" alt="image" src="https://github.com/user-attachments/assets/9ea634f5-20ae-495c-96f4-06a503e6ad6b" />
 
-Same page as list view:
+List View
 
-![broker2](https://github.com/user-attachments/assets/aa27c136-b2e1-4fb2-b3ad-86cf6acd2386)
+<img width="954" height="410" alt="image" src="https://github.com/user-attachments/assets/923e21f3-72a9-40e4-9d11-57a0742c3691" />
 
-### Data offers
 
-By clicking on a data offer, you can see more information on the data offer and also see the Connector Endpoint, under which the connector offering the data is available to be contacted from your connector. This connector endpoint can later be used to search the other connector with your own connector and to do contract negotiations for data offers.
 
-![broker3](https://github.com/user-attachments/assets/d67cafbf-68df-4cd4-b3bf-855b5d477c48)
+### Viewing Data offers
 
-### Permanent links of data offers
+Clicking a data offer opens a detailed view:
 
-Each data offer has a unique URL and can be shared. Just use the the "share" icon top right to copy the offer URL.
+<img width="929" height="458" alt="image" src="https://github.com/user-attachments/assets/f5c738d0-9c5d-4641-91b1-b0f5963de22c" />
 
-![broker4](https://github.com/user-attachments/assets/a5aea5a7-b154-4ae8-8965-07e93b0e3ec1)
+If you are interested in a specific data offer, you must obtain the Connector Endpoint of the provider's connector. This information is located under the "Provider and Conditions" tab within the data offer's detail view.
 
-### Policies in the data offers
 
-The data provider's policies linked to the data offer can also be viewed in the detail view. 
 
-![broker5](https://github.com/user-attachments/assets/c316549e-7d4e-41aa-95b7-cd2870132968)
+### URL of data offers
 
-For unrestricted data offers with an 'always true' policy, the description may vary depending on whether the offer was published via the UI or the backend. See the example below:
+Use the Share icon in the top right to copy the URL for the offer.
 
-![Always true](https://github.com/user-attachments/assets/1f856537-3446-45c3-b043-077e433c6bcc)
+<img width="808" height="439" alt="image" src="https://github.com/user-attachments/assets/8169c0a2-6134-4692-9a3b-0863c1c83021" />
 
-![Unrestricted](https://github.com/user-attachments/assets/d0b9f1cb-0a9b-47bb-982c-2d1a5f77539d)
+
+
