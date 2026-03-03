@@ -32,6 +32,7 @@
    * [Terminate Contract](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Terminate-contract)
    * [Access to API](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API)
       * [Postman collection](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API#postman-collection) 
+   * [Community - Networking](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Community-%E2%80%90-Networking)
    * [MDS Support](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Support)
 * **Useful information**
   * [Glossary](https://github.com/International-Data-Spaces-Association/IDS-G/blob/main/Glossary/README.md)
