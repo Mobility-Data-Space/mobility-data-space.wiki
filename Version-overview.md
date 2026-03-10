@@ -2,17 +2,9 @@
 ## Prod 
 | Component       | Version      | Release Note                                                                                                                     |
 | --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| MDS-Portal      | 1.3.2      |     [https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-2.2.1-Solution-Release-Note](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-2.2.1-Solution-Release-Note)                 |
-| DAPS            | 24.0.3-1       | [https://github.com/sovity/sovity-daps/releases](https://github.com/sovity/sovity-daps/releases)                                 |
-| Logging House   | 1.0.0-beta.3 | [https://github.com/ids-basecamp/clearinghouse/releases](https://github.com/ids-basecamp/clearinghouse/releases)                 |
-| EDC             | 1.0.0-rc9        | https://github.com/Mobility-Data-Space/mds-edc/releases/tag/v1.0.0-rc.9                                                                            |                                                                             |
-
-The solution release note can be found [here.](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-2.2.1-Solution-Release-Note)
-
-## Test 
-| Component       | Version      | Release Note                                                                                                                     |
-| --------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| MDS-Portal      | 1.3.2      | [https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-2.2.1-Solution-Release-Note](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-2.2.1-Solution-Release-Note)                       |
-| DAPS            | 24.0.3-1       | [https://github.com/sovity/sovity-daps/releases](https://github.com/sovity/sovity-daps/releases)                                 |
-| Logging House   | 1.0.0-beta.3 | [https://github.com/ids-basecamp/clearinghouse/releases](https://github.com/ids-basecamp/clearinghouse/releases)                 |
-| EDC             | 1.0.0-rc9       | https://github.com/Mobility-Data-Space/mds-edc/releases/tag/v1.0.0-rc.9                                                                                |
+| MDS-Portal      | 2.1.0         |     
+| DAPS            | 26.0.7-rc.2   | 
+| Logging House   | 1.1.5         |
+| Federated Catalog | 2.0.0       |
+| EDC             | 2.0.0         | https://github.com/Mobility-Data-Space/mds-edc/releases/tag/v2.0.0                                                                                                                                         
+| EDC Frontend    | 3.0.1         | https://github.com/Mobility-Data-Space/mds-edc-ui/releases/tag/v3.0.1                                                                       
