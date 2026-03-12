@@ -27,7 +27,7 @@ Feel free to contact our [Technik Team](mailto:technik@mobility-dataspace.eu) if
 
 The CaaS is the simplest way to receive a registered and compliant connector and is free of charge for MDS participants.
 
-If you want to order a CaaS for your organisation, please contact our [Technik Team](mailto:technik@mobility-dataspace.eu).
+If you want to order a CaaS for your organisation, please use the button "Add CaaS" below the connector list. In order to streamline our setup, please ensure that the requested CaaS aligns with your immediate project needs.
 
 After the deployment of your CaaS, you will get an email from our provider Think-It and find your newly registered CaaS in the connectors list.
 
@@ -45,13 +45,13 @@ As a provider, you can publish your data offer using the connector frontend.
 
 <a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img width= 250 alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
 
+If you are using CaaS you need additionally contact our provider to allow [external OAuthBearer token/JWKS endpoint URLs ](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#oauthbearer-allowed-urls)
 
 2. Please fill in the general information (metadata) about your asset. 
 
 To use more metadata fields, please select `Show advanced fields`. We recommend to use as much optional attibutes for the offer description as possible to make it easier for data consumers to find your offer.
 
 <a href="https://github.com/user-attachments/assets/6715a7bb-7caf-4444-8575-4b4aaa1fb631"><img width=250 alt="general information" src="https://github.com/user-attachments/assets/6715a7bb-7caf-4444-8575-4b4aaa1fb631" /></a>
-
 
 Explanations about the meaning of each metadata field can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes). 
 
