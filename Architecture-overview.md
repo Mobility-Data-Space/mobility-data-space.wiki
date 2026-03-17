@@ -1,4 +1,4 @@
-<img width="1300" height="700" alt="image" src="https://github.com/user-attachments/assets/c436c8b1-e156-4599-9f14-a6b752ffddb3" />
+<img width="949" height="511" alt="image" src="https://github.com/user-attachments/assets/c436c8b1-e156-4599-9f14-a6b752ffddb3" />
 
 ## Connector 
 A Connector is a software component used for data exchange in data spaces. As a dedicated point of data exchange and the enforcement of usage policies, the Connector is the central component of the data space concept. It enables a participant to access the data space. 
