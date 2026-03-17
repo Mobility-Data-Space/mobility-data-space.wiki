@@ -1,4 +1,4 @@
-![Architecture Overview](https://github.com/Mobility-Data-Space/mobility-data-space/assets/91048868/5056682e-b419-49cf-b084-826cead75085)
+<img width="1300" height="700" alt="image" src="https://github.com/user-attachments/assets/c436c8b1-e156-4599-9f14-a6b752ffddb3" />
 
 ## Connector 
 A Connector is a software component used for data exchange in data spaces. As a dedicated point of data exchange and the enforcement of usage policies, the Connector is the central component of the data space concept. It enables a participant to access the data space. 
@@ -12,8 +12,9 @@ The CaaS is based on the current operating version of the MDS Connector and has 
 
 <br/>
 
-## Metadata Broker (Catalogue)
-The metadata Broker is a service for displaying and searching metadata of data offers that are available in the data space. The Broker features a crawling mechanism that periodically retrieves data offers from all known Connectors and lists them in the Broker's UI. If a Connector is unreachable, the associated data offers in the Broker are displayed as offline. If the connection cannot be restored for an extended period, the data offers from the Connector will no longer be displayed in the Broker until the Connector is online again. This approach ensures that only actually available data offers are displayed and that temporary unavailability is clearly identifiable.
+## Federated Catalog
+The Federated Catalog is a crawling mechanism. It crawls all connectors registered in the MDS to retrieve the metadata of data offers hosted on them. This information is then displayed in the Data Catalogue within the Portal. The Federated Catalog is based on EDC components for its core functionality, while adding specific features using the EDC extensibility mechanism.
+The Federated Catalog can only retrieve metadata for data offers that have been published for everyone ("unrestricted publication"). Data offers published only to specific connectors ("restricted publication to a consumer's participant ID") cannot be retrieved by the Federated Catalog; therefore, they will not appear in the Data Catalogue in the Portal.
 
 <br/>
 
