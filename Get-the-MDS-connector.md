@@ -16,11 +16,9 @@ Together with our partner Think-it we provide a platform that acts as a mediator
 
 The CaaS is the simplest way to receive a registered and compliant connector.
 
-If you want to order a CaaS for your organization please [contact us](mailto:technik@mobility-dataspace.eu). 
+Just use the 'add CaaS' Button on the Connector-page of the MDS-Portal and you'll get an instance deployed automatically.
 
-Later you will have a possibility to order CaaS through the portal automaically, but for now please use our contact address.
-
-After the deployment of your CaaS, you will get a mail from our provider and find your newly registered CaaS in the Connectors list.
+After the deployment of your CaaS, you will receive a mail from our provider and find your newly registered CaaS in the Connectors list.
 
 <img width="949" height="368" alt="image" src="https://github.com/user-attachments/assets/e8b7c84a-dca5-44d3-9dea-a5a3eff5609b" />
 
