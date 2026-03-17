@@ -13,8 +13,8 @@ The CaaS is based on the current operating version of the MDS Connector and has 
 <br/>
 
 ## Federated Catalog
-The Federated Catalog is a crawling mechanism. It crawls all connectors registered in the MDS to retrieve the metadata of data offers hosted on them. This information is then displayed in the Data Catalogue within the Portal. The Federated Catalog is based on EDC components for its core functionality, while adding specific features using the EDC extensibility mechanism.
-The Federated Catalog can only retrieve metadata for data offers that have been published for everyone ("unrestricted publication"). Data offers published only to specific connectors ("restricted publication to a consumer's participant ID") cannot be retrieved by the Federated Catalog; therefore, they will not appear in the Data Catalogue in the Portal.
+The Federated Catalog is a crawling mechanism. It crawls all connectors registered in the MDS to retrieve the metadata of data offers hosted on them. This information is then displayed in the Data Catalogue within the Portal. The Federated Catalog is based on EDC components for its core functionality, while adding specific features using the EDC extensibility mechanism. <br/>
+The Federated Catalog can only retrieve metadata for data offers that have been published for everyone ("publish unrestricted"). Data offers published only to specific connectors ("publish restricted" to  "consumer's participant ID") cannot be retrieved by the Federated Catalog; therefore, they will not appear in the Data Catalogue in the Portal.
 
 <br/>
 
