@@ -26,8 +26,10 @@ The Connector-as-a-Service (CaaS) is a data space Connector hosted and operated 
 The CaaS is based on the latest operational version of the MDS Connector and includes its full range of functionalities. Currently, each member can use up to 2 CaaS instances free of charge in each environment (Test and Prod). Ordering a CaaS instance is quick and straightforward through the MDS Portal.
 <br/>
 
-## Catalogue
-The Catalogue is a service that enables users to search and view metadata for data offers available within the MDS. It includes a crawling mechanism that periodically retrieves data offers from all known Connectors and displays them in the Catalogue UI. If a Connector is temporarily unreachable, its associated data offers are marked as offline in the Catalogue. Should the connection remain unavailable for an extended period, those data offers will eventually be removed from the Catalogue. This approach ensures that only currently accessible data offers are shown, while any temporary unavailability remains transparent to users.
+## Federated Catalogue
+The Federated Catalog is a crawling mechanism. It crawls all connectors registered in the MDS to retrieve the metadata of data offers hosted on them. This information is then displayed in the Data Catalogue within the Portal. The Federated Catalog is based on EDC components for its core functionality, while adding specific features using the EDC extensibility mechanism.
+The Federated Catalog can only retrieve metadata for data offers that have been published for everyone ("publish unrestricted"). Data offers published only to specific connectors ("publish restricted" to "consumer's participant ID") cannot be retrieved by the Federated Catalog; therefore, they will not appear in the Data Catalogue in the Portal.
+
 <br/>
 
 ## Logging House
