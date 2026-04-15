@@ -95,7 +95,7 @@ As soon as the DFRS group within MDS is established, the connector restricted po
 
 <a href="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb"><img width=250 alt="kafka" src="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb" /></a>
 
-9. The provided Kafka topic is now available in your client. Additionally you can find all relevant information in the Tab `EDRs.`
+10. The provided Kafka topic is now available in your client. Additionally you can find all relevant information in the Tab `EDRs.`
 
 ## Useful Links
 
