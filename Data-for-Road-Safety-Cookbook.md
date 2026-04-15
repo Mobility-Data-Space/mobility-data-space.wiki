@@ -69,33 +69,33 @@ As soon as the DFRS group within MDS is established, the connector restricted po
 
 ## Step 3b: Consumer Kafka Guide
 
-Later you will be able to find all relevant offers in the catalog. As first mover, you need to know the provider's connector address. The MDS will provide this address to you as soon as the provider deploys the connector.
+1. Find a relevant offers in our catalog, e.g. use the word "DFRS" for the search.
 
-1. At first you need to negotiate contract. Select the `Catalog Browser` tab and paste the provider connector address. 
+2. Then you need to negotiate contract. Select the `Catalog Browser` tab and paste the provider connector address. 
 
 <a href="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967"><img width=250 alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" /></a>
 
-2. Select a relevant asset and click on `Negotiate`. Please confirm that you agree with the provider's terms and conditions. Provider will now receive and approve your request. Please allow some time for this approval.
+3. Select a relevant asset and click on `Negotiate`. Please confirm that you agree with the provider's terms and conditions. Provider will now receive and approve your request. Please allow some time for this approval.
 
-3. After the approval by the provider, the contract is successfully negotiated. 
+4. After the approval by the provider, the contract is successfully negotiated. 
 
-4. Go to the `Contract Agreements` tab. You are now able to see the negotiated contract.
+5. Go to the `Contract Agreements` tab. You are now able to see the negotiated contract.
 
 <a href="https://github.com/user-attachments/assets/39444df6-8fcd-459e-b83e-bf798c287d50"><img width=250 alt="contract agreements" src="https://github.com/user-attachments/assets/39444df6-8fcd-459e-b83e-bf798c287d50" /></a>
 
-5. Select the negotiated contract.
+6. Select the negotiated contract.
 
-6. Click on the `Transfer` button.
+7. Click on the `Transfer` button.
 
 <a href="https://github.com/user-attachments/assets/6737e48d-2bf9-4396-bc92-c5614f1f18b4"><img width=250 alt="transfer" src="https://github.com/user-attachments/assets/6737e48d-2bf9-4396-bc92-c5614f1f18b4" /></a>
 
-7. Select `Kafka Streaming` from the `Type` dropdown list. 
+8. Select `Kafka Streaming` from the `Type` dropdown list. 
 
-8. Provide a callback address to automatically connect with your client or use the information in the [endpoint data reference](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka) to manually configure the transfer.
+9. Provide a callback address to automatically connect with your client or use the information in the [endpoint data reference](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka) to manually configure the transfer.
 
 <a href="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb"><img width=250 alt="kafka" src="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb" /></a>
 
-9. The provided Kafka topic is now available in your client. 
+9. The provided Kafka topic is now available in your client. Additionally you can find all relevant information in the Tab `EDRs.`
 
 ## Useful Links
 
@@ -106,5 +106,3 @@ Later you will be able to find all relevant offers in the catalog. As first move
 * [Process flows for different data transfer modes](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md)
 * [Which policies are available besides manual approval?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#policies)
 * [Description of the MDS Kafka approach](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/EDC-Kafka-Extension)
-
-
