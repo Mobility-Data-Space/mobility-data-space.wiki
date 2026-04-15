@@ -12,7 +12,7 @@ If you have any questions or are interested in becoming a member, feel free to c
 
 
 # Architecture Overview #
-*Add new architecture image*
+<img width="949" height="511" alt="image" src="https://github.com/user-attachments/assets/7548a789-59b3-4367-9a65-d544d2f1b2ec" />
 
 ## Connector 
 A Connector is a software component used for secure and sovereign data exchange within data spaces. As the dedicated point for data exchange and the enforcement of usage policies, the Connector is the central element of the data space concept. It enables each participant to connect to and interact within the data space according to agreed rules and standards.
