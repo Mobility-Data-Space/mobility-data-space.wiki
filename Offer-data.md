@@ -6,6 +6,8 @@
 * Apache Kafka. Your connector allows your Kafka cluster to stream data to a consumer Kafka client.
 * Data offer on request (without data source). 
 
+You find more information about data transfer modes [here](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md).
+
 # Data offer creation 
 
 ## Data offer wizard
