@@ -1,3 +1,5 @@
+**DEPRECATED.** Please use [this documentation](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md).
+
 A comprehensive guide to building and deploying Kafka-based data streaming solutions in the Mobility Data Space (MDS)
 using Eclipse Dataspace Connector (EDC) and the MDS Kafka extension.
 
