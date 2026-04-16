@@ -72,8 +72,6 @@ For Kafka-based assets, the transfer establishes a streaming connection between 
 
 If you don't provide a callback address you will get an EDR from the provider (visible under the tab `EDRs`) with all informations you needed to initiate the transfer process [manually](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#transfer-process)
 
-If you provide a callback endpoint the connection with your Kafka client will be established manually.
-
 <img width="751" height="784" alt="Bildschirmfoto 2025-12-01 um 11 52 05" src="https://github.com/user-attachments/assets/268baefb-d7e1-4e5b-a903-0d865f07b346" />
 
 ### Amazon S3
