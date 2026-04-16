@@ -105,4 +105,4 @@ As soon as the DFRS group within MDS is established, the connector restricted po
 * [How to consume data using other transfer modes than Kafka?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#data-transfer)
 * [Process flows for different data transfer modes](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md)
 * [Which policies are available besides manual approval?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#policies)
-* [Description of the MDS Kafka approach](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/EDC-Kafka-Extension)
+* [Description of the MDS Kafka extension](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md
