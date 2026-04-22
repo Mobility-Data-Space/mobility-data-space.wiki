@@ -23,5 +23,5 @@
 | NUTS location |  0..*  |  String | NUTS code(s) for the relevant geolocation. | DE60 |
 | Data samples |  0..*  |  URL | Dataset samples if available | - |
 | Reference files |  0..*  |  URL | Dataset schemas or other references | - |
-| Temporal coverage |  0..2  |  Date | Start and/or end date for the dataset | 14.05.2024 - 14.05.2024 |
+| Temporal coverage |  0..2  |  Date | Start and/or end date for the dataset | 14.05.2026 - 14.05.2026 |
 | Condition for use |  0..1  |  String | Additional condiotions for use, source reference, copyright etc. | Source reference: Freie und Hansestadt Hamburg, Behörde für Verkehr und Mobilitätswende  |
