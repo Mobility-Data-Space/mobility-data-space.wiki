@@ -75,7 +75,7 @@ As soon as the DFRS group within MDS is established, the connector restricted po
 
 <a href="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967"><img width=250 alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" /></a>
 
-3. Select a relevant asset and click on `Negotiate`. Please confirm that you agree with the provider's terms and conditions. Provider will now receive and approve your request. Please allow some time for this approval.
+3. Select a relevant asset and click on `Negotiate`. Please confirm that you agree with the provider's terms and conditions. Provider will now receive and approve your request. To speed up the process, please feel free to send a brief message to your contact at the provider regarding your request, as the system does not send an automatic notification.
 
 4. After the approval by the provider, the contract is successfully negotiated. 
 
