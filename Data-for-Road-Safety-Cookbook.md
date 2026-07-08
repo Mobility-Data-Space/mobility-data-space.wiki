@@ -49,6 +49,8 @@ If you are using CaaS you need additionally contact our provider to allow [exter
 
 2. Please fill in the general information (metadata) about your asset. 
 
+As DFRS participant please use the tag `DFRS` to describe your offer. In the case you are providing your data via Kafka we also recommend to use the tag `Kafka` additionally or at least mention this in the asset description.
+
 To use more metadata fields, please select `Show advanced fields`. We recommend to use as much optional attibutes for the offer description as possible to make it easier for data consumers to find your offer.
 
 <a href="https://github.com/user-attachments/assets/6715a7bb-7caf-4444-8575-4b4aaa1fb631"><img width=250 alt="general information" src="https://github.com/user-attachments/assets/6715a7bb-7caf-4444-8575-4b4aaa1fb631" /></a>
