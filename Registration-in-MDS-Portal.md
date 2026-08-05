@@ -1,6 +1,6 @@
 ## Organization Registration
-<br>
-Access the MDS Portal at: [https://portal.mobility-dataspace.eu/](https://portal.mobility-dataspace.eu/)
+
+Access the MDS Portal at [portal.mobility-dataspace.eu](https://portal.mobility-dataspace.eu/)
 
 If your organization has a participant contract with MDS, the designated representative will receive an **email invitation link**. This person acts as the initial Organization Admin. Use the link to set up your account, personal profile, and organization profile. Once registered, you can invite additional users.
 <br>
