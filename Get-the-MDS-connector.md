@@ -14,9 +14,9 @@ A CaaS is a cloud-based service that enables integration and data exchange betwe
 
 Together with our partner Think-it we provide a platform that acts as a mediator between your system and those of other MDS members. Thus, the CaaS helps you to reduce the complexity of integrating and exchanging data, as no own operating environment and no detailed IT-knowledge is needed. 
 
-The CaaS is the simplest way to receive a registered and compliant connector.
+CaaS is the simplest way to receive a registered and compliant connector; however, all CaaS deployments must be approved by the MDS.
 
-Just use the 'add CaaS' Button on the Connector-page of the MDS-Portal and you'll get an instance deployed automatically.
+Therefore, we recommend speaking with your MDS contact. Once the purpose and use case are defined, please use the 'Add CaaS' button on the Connector page of the MDS Portal. After MDS approval, a CaaS instance will be deployed automatically.
 
 After the deployment of your CaaS, you will receive a mail from our provider and find your newly registered CaaS in the Connectors list.
 
