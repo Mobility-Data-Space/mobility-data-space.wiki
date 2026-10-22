@@ -44,4 +44,4 @@ Following MDS approval, a CaaS instance will be automatically deployed for you, 
 
 Then you can access the CaaS frontend by clicking on the symbol in the column **"Frontend"**.
 
-*Note: Alternatively, you can deploy the connector yourself on-premise.* In this case, please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc#deployment).
+*Note: Alternatively, you can deploy the connector yourself on-premise. In this case, please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc#deployment).*
