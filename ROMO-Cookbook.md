@@ -33,3 +33,15 @@ If your organisation is a ROMO participant, but not registered in the MDS Portal
 If your organisation is already registered in the MDS Portal, the Admin can register further users by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend granting your colleagues [Admin or Key User rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) to allow them to work with Connector-as-a-Service (CaaS).
 
 Feel free to contact our [Tech Support](technik@mobility-dataspace.eu) if something is not working properly during these or later steps.
+
+## Step 2: CaaS Ordering
+
+The Connector-as-a-Service (CaaS) is the simplest way to receive a registered and compliant connector and is free of charge for MDS participants.
+
+If you want to order a CaaS for your organisation, please use the button **"Add CaaS"** below the connector list in the MDS Portal. In order to streamline our setup, please ensure that the requested CaaS aligns with your immediate project needs for ROMO.
+
+Following MDS approval, a CaaS instance will be automatically deployed for you, and you will be notified via email once your instance is ready to use and find your newly registered CaaS in the Connectors list.
+
+Then you can access the CaaS frontend by clicking on the symbol in the column **"Frontend"**.
+
+*Note: Alternatively, you can deploy the connector yourself on-premise. *
