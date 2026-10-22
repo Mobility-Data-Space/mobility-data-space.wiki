@@ -1,0 +1,27 @@
+This cookbook serves as a practical guide for onboarding and sharing road safety data within the ROMO project hosted on the Mobility Data Space (MDS).
+
+Currently, we recommend to rely on a **Connector-as-a-Service (CaaS)** with a web frontend. For data exchange, two transfer modes are supported: **Kafka Streaming** and **HTTP REST-API**.
+
+For access control, we currently recommend to rely on **manual approval** so providers maintain full, direct control over their data offers. Please note that manual approval is a temporary mechanism for first movers: starting in early 2027, ROMO and MDS will transition to **decentralized identities and group management with group policies**.
+
+## Prerequisites
+
+Before getting started, ensure the following requirements are met:
+
+### 1. General & Organizational Requirements
+* **MDS Participation:** Your organization has signed the MDS participant agreement and is registered as a participant in the Mobility Data Space.
+
+### 2. Technical Infrastructure Requirements
+
+Depending on your role (Provider or Consumer) and chosen transfer mode, your technical infrastructure must fulfill the following criteria:
+
+* **For HTTP REST-API Mode:**
+  * **Providers:** An operational HTTP REST server/endpoint accessible to the connector.
+  * **Consumers:** An HTTP/REST API client capable of handling response payloads.
+
+* **For Kafka Streaming Mode:**
+  * **Consumers:** A functional Kafka client capable of connecting to internet-accessible endpoints.
+  * **Providers (Kafka Configuration):** An up-and-running Kafka cluster accessible from the internet, meeting the following specifications:
+    * Kafka broker configured with **SASL_PLAINTEXT** and **OAUTHBEARER** support.
+    * Integrated **OIDC provider** for client registration and token validation.
+    * **Kafka ACLs** enabled on the broker level for fine-grained topic access control.
