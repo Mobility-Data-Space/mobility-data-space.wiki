@@ -8,5 +8,5 @@ Please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc/tree/m
 
 ## Postman collection
 
-Use [Postman](https://www.postman.com/) or [Bruno](https://www.usebruno.com/) and import the [collection](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/management_api/MDS%20EDC%20Management%20API%20Collection.postman_collection.json). 
+Use [Postman](https://www.postman.com/) or [Bruno](https://www.usebruno.com/) and import the [collection](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/management_api/v3/MDS%20EDC%20Management%20API%20Collection.postman_collection.json). 
 
