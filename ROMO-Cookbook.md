@@ -25,3 +25,11 @@ Depending on your role (Provider or Consumer) and chosen transfer mode, your tec
     * Kafka broker configured with **SASL_PLAINTEXT** and **OAUTHBEARER** support.
     * Integrated **OIDC provider** for client registration and token validation.
     * **Kafka ACLs** enabled on the broker level for fine-grained topic access control.
+
+## Step 1: Portal Registration
+
+If your organisation is a ROMO participant, but not registered in the MDS Portal yet, please contact our [Community Team](community@mobility-dataspace.eu) and [follow the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). Please do not use the self-registration option.
+
+If your organisation is already registered in the MDS Portal, the Admin can register further users by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend granting your colleagues [Admin or Key User rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) to allow them to work with Connector-as-a-Service (CaaS).
+
+Feel free to contact our [Tech Support](technik@mobility-dataspace.eu) if something is not working properly during these or later steps.
