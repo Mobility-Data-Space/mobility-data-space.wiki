@@ -21,7 +21,7 @@ If your organisation is DFRS participant, but **not registered** in the MDS Port
 
 If your organisation is already registered in the MDS Portal, the Admin can register further users by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend to grant your colleagues [Admin or Key Users rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) to allow to work with Connector-as-a-Service (CaaS). 
 
-Feel free to contact our [Technik Team](mailto:technik@mobility-dataspace.eu) if something is not working properly during these or later steps.
+Feel free to contact our [Technik Team](mailto:technik@mobility-dataspace.eu) or just [open a new issue](https://github.com/Mobility-Data-Space/mds-edc/issues) if something is not working properly during these or later steps.
 
 ## Step 2: CaaS Ordering
 
@@ -77,7 +77,9 @@ As soon as the DFRS group within MDS is established, the connector restricted po
 
 <a href="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967"><img width=250 alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" /></a>
 
-3. Select a relevant asset and click on `Negotiate`. Please confirm that you agree with the provider's terms and conditions. Provider will now receive and approve your request. To speed up the process, please feel free to send a brief message to your contact at the provider regarding your request, as the system does not send an automatic notification.
+3. Select a relevant asset and click on `Negotiate`. Please confirm that you agree with the provider's terms and conditions. The provider will now receive and approve your request. To speed up the process, please feel free to send a brief message to your contact at the provider regarding your request, as the system does not send an automatic notification.
+
+Note: Please do not submit duplicate requests, but simply wait for the approval. You can verify that your request was successfully sent at any time in the Connector area under `Contract Negotiations`. The request will remain in the 'REQUESTED' status until approved.
 
 4. After the approval by the provider, the contract is successfully negotiated. 
 
