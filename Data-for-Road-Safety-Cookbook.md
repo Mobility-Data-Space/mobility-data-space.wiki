@@ -103,7 +103,7 @@ Once the DFRS group structure within MDS is fully established, automated group p
 
 <a href="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb"><img width=250 alt="kafka" src="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb" /></a>
 
-10. The provisioned Kafka topic is now accessible in your client. All associated configuration details can be referenced at any time under the `EDRs` tab.
+10. The provisioned Kafka topic is now accessible in your client. All relevant configuration details can be found under the `EDRs` tab.
 
 ## Useful Links
 
