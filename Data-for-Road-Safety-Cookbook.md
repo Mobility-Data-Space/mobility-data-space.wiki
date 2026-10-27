@@ -1,105 +1,109 @@
 # DFRS Cookbook for First Movers
 
-The cookbook is intended as a guide for a standard implementation in accordance with **the requirements of DFRS Tech Group**. We are recommending to use a **Connector-as-a-Service** (CaaS) with **frontend** functionalities, **Kafka streaming** as data transfer mode and (for first movers) **manual approval** as restriction mechanism.
+This cookbook serves as a guide for a standard implementation aligned with **the requirements of the DFRS Tech Group**. We recommend using **Connector-as-a-Service** (CaaS) with **front-end** functionality, **Kafka streaming** as the data transfer mode, and (for first movers) **manual approval** as the access-control mechanism.
 
-There are also other data sharing options available. The connector can be installed on-premise. You can use the CaaS API (so-called management API) directly without the CaaS frontend. You can choose other data transfer modes and other policies. For all these variations, see the section [Useful Links](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#useful-links). The MDS team will be happy to provide an individual support if needed.
+Alternative data-sharing setups are also available. The connector can be deployed on-premises, or you can interact directly with the CaaS API (the management API) without using the CaaS front end. You can also select alternative data transfer modes and policy configurations. For details on these variations, see the section [Useful Links](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#useful-links). The MDS team is happy to provide tailored support upon request.
 
-For a compact view, we integrated image previews into the text. Please click on the preview to see the full image.
+To keep this guide concise, inline image previews are embedded throughout the text. Click any preview to expand it to full size.
 
-* **Step 1: [Portal Registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers)
-* **Step 2: [CaaS Ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
-* **Step 3a: [Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3a-provider-kafka-guide)**
-* **Step 3b: [Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3b-consumer-kafka-guide)**
+- **Step 1: [Portal Registration](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-1-portal-registration)** (optional, for newcomers)
+
+- **Step 2: [CaaS Ordering](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-2-caas-ordering)**
+
+- **Step 3a: [Provider Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3a-provider-kafka-guide)**
+
+- **Step 3b: [Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3b-consumer-kafka-guide)**
 
 **Prerequisites:** 
-1. Your organisation has signed the MDS participant agreement.
-2. (For Kafka approach) You have an up and running Kafka cluster which is accessible from the internet (for providers) or a Kafka client (for consumers).
+1. Your organization has signed the MDS Participant Agreement.
+
+2. (For the Kafka approach) You have an active Kafka cluster accessible via the internet (for providers) or a configured Kafka client (for consumers).
 
 ## Step 1: Portal Registration
 
-If your organisation is DFRS participant, but **not registered** in the MDS Portal yet, please contact our [Community Team](mailto:community@mobility-dataspace.eu) and follow [the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). Please do not use the self-registration option. 
+If your organization is a DFRS participant but **not yet registered** in the MDS Portal, please contact our [Community Team](mailto:community@mobility-dataspace.eu) and follow [the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). Please do not use the self-registration option. 
 
-If your organisation is already registered in the MDS Portal, the Admin can register further users by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend to grant your colleagues [Admin or Key Users rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) to allow to work with Connector-as-a-Service (CaaS). 
+If your organization is already registered in the MDS Portal, your administrator can add additional team members by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend granting your colleagues [Admin or Key User rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) so they can work with Connector-as-a-Service (CaaS). 
 
-Feel free to contact our [Technik Team](mailto:technik@mobility-dataspace.eu) or just [open a new issue](https://github.com/Mobility-Data-Space/mds-edc/issues) if something is not working properly during these or later steps.
+Feel free to contact our [Technical Support Team](mailto:technik@mobility-dataspace.eu) or simply [open an issue](https://github.com/Mobility-Data-Space/mds-edc/issues) if you encounter any difficulties during this or subsequent steps.
 
 ## Step 2: CaaS Ordering
 
-The CaaS is the simplest way to receive a registered and compliant connector and is free of charge for MDS participants.
+CaaS offers the most straightforward way to deploy a fully registered, compliant connector and is available free of charge to MDS participants.
 
-If you want to order a CaaS for your organisation, please use the button "Add CaaS" below the connector list. In order to streamline our setup, please ensure that the requested CaaS aligns with your immediate project needs.
+To request a CaaS instance for your organization, click the **"Add CaaS"** button located beneath the connector list. To help us streamline provisioning, please verify that your request aligns with your immediate project requirements.
 
-After the deployment of your CaaS, you will get an email from our provider Think-It and find your newly registered CaaS in the connectors list.
+Once deployed, you will receive a notification email from our hosting provider, Think-iT, and your newly registered CaaS instance will appear in the connector overview.
 
 <a href="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d"><img width=250 alt="CaaS List" src="https://github.com/user-attachments/assets/25984fde-cba5-4bea-9834-8818ac1d5d5d"/></a>
 
-Then you can access the CaaS frontend by clicking on the symbol in the column "Frontend".
+You can then access the CaaS front end by clicking the icon in the **"Frontend"** column.
 
-Alternatively, you can deploy the connector yourself (on-premise). In this case, please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc#deployment).
+Alternatively, you can self-host the connector on-premises. If you prefer this approach, please follow [this deployment guide](https://github.com/Mobility-Data-Space/mds-edc#deployment).
 
 ## Step 3a: Provider Kafka Guide
 
-As a provider, you can publish your data offer using the connector frontend. 
+As a provider, you can publish your data offers via the connector front end.
 
-1. Please select `Create Data Offer` and fill in all relevant fields. The description of Kafka fields can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#kafka).
+1. Select `Create Data Offer` and complete all relevant fields. A detailed breakdown of the Kafka configuration fields is available [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#kafka).
 
-<a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img width= 250 alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
+<a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img width=250 alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
 
-If you are using CaaS you need additionally contact our provider to allow [external OAuthBearer token/JWKS endpoint URLs ](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#oauthbearer-allowed-urls)
+If you are using CaaS, you must also contact our provider to allowlist [external OAuthBearer token/JWKS endpoint URLs](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#oauthbearer-allowed-urls).
 
-2. Please fill in the general information (metadata) about your asset. 
+2. Enter the general metadata for your asset.
 
-As DFRS participant please use the tag `DFRS` to describe your offer. In the case you are providing your data via Kafka we also recommend to use the tag `Kafka` additionally or at least mention this in the asset description.
+As a DFRS participant, please apply the tag `DFRS` to categorize your offer. If you are serving data via Kafka, we also recommend adding the tag `Kafka` or explicitly stating this in the asset description.
 
-To use more metadata fields, please select `Show advanced fields`. We recommend to use as much optional attibutes for the offer description as possible to make it easier for data consumers to find your offer.
+Click `Show advanced fields` to reveal additional metadata options. We recommend completing as many optional attributes as possible so that potential consumers can discover your offer more easily.
 
 <a href="https://github.com/user-attachments/assets/6715a7bb-7caf-4444-8575-4b4aaa1fb631"><img width=250 alt="general information" src="https://github.com/user-attachments/assets/6715a7bb-7caf-4444-8575-4b4aaa1fb631" /></a>
 
-Explanations about the meaning of each metadata field can be found [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes). 
+Detailed explanations for each metadata attribute are documented [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
 
-**Note:** If you find typos in your metadata or would like to add some informations after the publishing, don't worry: assets are [editable](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#editing-and-deleting-of-data-offers-and-assets). However, the editing feature is not intended for complete changes of the data offer. If you want to change the data offer or essential parts of the data offer description, please create a new asset and delete the old one.
+**Note:** If you spot typos or wish to append information after publishing, existing assets remain [editable](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#editing-and-deleting-of-data-offers-and-assets). However, this feature is not intended for sweeping revisions. If you need to make fundamental changes to the data offer or its scope, please publish a new asset and retire the previous one.
 
-3. For first movers we are strongly recommending to use an unrestricted policy and **the [manual approval feature](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#manual-approval)**.
+3. For early adopters, we strongly recommend applying an unrestricted policy combined with the **[manual approval feature](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#manual-approval)**.
 
 <a href="https://github.com/user-attachments/assets/e6911371-e0db-44dd-ae28-55e093f2a3ef"><img width=250 alt="manual approval" src="https://github.com/user-attachments/assets/e6911371-e0db-44dd-ae28-55e093f2a3ef" /></a>
 
-In this way, providers always obtain a full control over the own data offers and can manually approve the requests from DFRS consumers.
+This ensures providers retain end-to-end control over their data offerings, allowing each inbound request from DFRS consumers to be reviewed and approved manually.
 
-As soon as the DFRS group within MDS is established, the connector restricted policy can be applied instead of manual approval.  
+Once the DFRS group structure within MDS is fully established, automated group policies can replace manual approvals.
 
-4. Select the tab `Manual approvals` to check whether you already have requests from the consumer. 
+4. Open the `Manual approvals` tab to review and manage incoming consumer requests.
 
 ## Step 3b: Consumer Kafka Guide
 
-1. Find a relevant offers in our catalog, e.g. use the word "DFRS" for the search.
+1. Search for relevant offers in the catalog (e.g., filter by the keyword "DFRS").
 
-2. Then you need to negotiate contract. Select the `Catalog Browser` tab and paste the provider connector address. 
+2. Initiate contract negotiation: Navigate to the `Catalog Browser` tab and enter the provider connector address.
 
 <a href="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967"><img width=250 alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" /></a>
 
-3. Select a relevant asset and click on `Negotiate`. Please confirm that you agree with the provider's terms and conditions. The provider will now receive and approve your request. To speed up the process, please feel free to send a brief message to your contact at the provider regarding your request, as the system does not send an automatic notification.
+3. Select the required asset and click `Negotiate`. Confirm your acceptance of the provider's terms and conditions. The provider will then review and approve your request. Because the system does not dispatch automated notifications, we recommend sending a brief note directly to your provider contact to accelerate the approval process.
 
-**Note:** Please do not submit duplicate requests, but simply wait for the approval. You can verify that your request was successfully sent at any time in the Connector UI tab `Contract Negotiations`. The request will remain in the 'REQUESTED' status until approved.
+**Note:** Please avoid submitting duplicate requests and wait for the provider's confirmation. You can track the status of your request at any time under the `Contract Negotiations` tab; it will remain in `REQUESTED` status until approved.
 
-4. After the approval by the provider, the contract is successfully negotiated. 
+4. Once the provider grants approval, the contract negotiation is complete.
 
-5. Go to the `Contract Agreements` tab. You are now able to see the negotiated contract.
+5. Navigate to the `Contract Agreements` tab to view the finalized agreement.
 
 <a href="https://github.com/user-attachments/assets/39444df6-8fcd-459e-b83e-bf798c287d50"><img width=250 alt="contract agreements" src="https://github.com/user-attachments/assets/39444df6-8fcd-459e-b83e-bf798c287d50" /></a>
 
-6. Select the negotiated contract.
+6. Select the negotiated agreement.
 
-7. Click on the `Transfer` button.
+7. Click the `Transfer` button.
 
 <a href="https://github.com/user-attachments/assets/6737e48d-2bf9-4396-bc92-c5614f1f18b4"><img width=250 alt="transfer" src="https://github.com/user-attachments/assets/6737e48d-2bf9-4396-bc92-c5614f1f18b4" /></a>
 
-8. Select `Kafka Streaming` from the `Type` dropdown list. 
+8. Select `Kafka Streaming` from the `Type` dropdown menu.
 
-9. Provide a callback address to automatically connect with your client or use the information in the [endpoint data reference](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka) to manually configure the transfer.
+9. Enter a callback address to connect automatically with your client, or use the details in the [Endpoint Data Reference](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#kafka) to configure the data transfer manually.
 
 <a href="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb"><img width=250 alt="kafka" src="https://github.com/user-attachments/assets/dfd303d4-e328-421a-b2b9-111c8274efeb" /></a>
 
-10. The provided Kafka topic is now available in your client. Additionally you can find all relevant information in the Tab `EDRs.`
+10. The provisioned Kafka topic is now accessible in your client. All associated configuration details can be referenced at any time under the `EDRs` tab.
 
 ## Useful Links
 
