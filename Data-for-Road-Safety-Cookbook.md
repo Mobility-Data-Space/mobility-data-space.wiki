@@ -79,7 +79,7 @@ As soon as the DFRS group within MDS is established, the connector restricted po
 
 3. Select a relevant asset and click on `Negotiate`. Please confirm that you agree with the provider's terms and conditions. The provider will now receive and approve your request. To speed up the process, please feel free to send a brief message to your contact at the provider regarding your request, as the system does not send an automatic notification.
 
-Note: Please do not submit duplicate requests, but simply wait for the approval. You can verify that your request was successfully sent at any time in the Connector area under `Contract Negotiations`. The request will remain in the 'REQUESTED' status until approved.
+**Note:** Please do not submit duplicate requests, but simply wait for the approval. You can verify that your request was successfully sent at any time in the Connector UI tab `Contract Negotiations`. The request will remain in the 'REQUESTED' status until approved.
 
 4. After the approval by the provider, the contract is successfully negotiated. 
 
