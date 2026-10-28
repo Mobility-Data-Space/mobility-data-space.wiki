@@ -105,6 +105,8 @@ Once the DFRS group structure within MDS is fully established, automated group p
 
 10. The provisioned Kafka topic is now accessible in your client. All relevant configuration details can be found under the `EDRs` tab.
 
+**Note**: There is no need to repeat this step as long as the credentials for Kafka cluster access remain valid. Please avoid running scripts with short retry intervals here.
+
 ## Useful Links
 
 * [How to deploy the connector on-premise?](https://github.com/Mobility-Data-Space/mds-edc/tree/main#deployment)
