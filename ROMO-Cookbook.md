@@ -40,6 +40,12 @@ The Connector-as-a-Service (CaaS) is the simplest way to receive a registered an
 
 If you want to order a CaaS for your organisation, please use the button **"Add CaaS"** below the connector list in the MDS Portal. In order to streamline our setup, please ensure that the requested CaaS aligns with your immediate project needs for ROMO.
 
+Following MDS approval, a CaaS instance will be automatically deployed for you, and you will be notified via email once your instance is ready to use and find your newly registered CaaS in the Connectors list.
+
+Then you can access the CaaS frontend by clicking on the symbol in the column **"Frontend"**.
+
+*Note: Alternatively, you can deploy the connector yourself on-premise. In this case, please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc#deployment).*
+
 ## Step 3a: Provider Kafka Guide
 
 As a provider, you can publish your data offers via the connector front end.
@@ -115,9 +121,3 @@ The MDS will in the near future implement group claims which can replace manual 
 * [Process flows for different data transfer modes](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md)
 * [Which policies are available besides manual approval?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#policies)
 * [Description of the MDS Kafka extension](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md)
-
-Following MDS approval, a CaaS instance will be automatically deployed for you, and you will be notified via email once your instance is ready to use and find your newly registered CaaS in the Connectors list.
-
-Then you can access the CaaS frontend by clicking on the symbol in the column **"Frontend"**.
-
-*Note: Alternatively, you can deploy the connector yourself on-premise. In this case, please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc#deployment).*
