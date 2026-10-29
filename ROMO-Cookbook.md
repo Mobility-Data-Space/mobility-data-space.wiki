@@ -46,11 +46,14 @@ Then you can access the CaaS frontend by clicking on the symbol in the column **
 
 *Note: Alternatively, you can deploy the connector yourself on-premise. In this case, please follow [this guide](https://github.com/Mobility-Data-Space/mds-edc#deployment).*
 
-## Step 3a: Provider Kafka Guide
+## Step 3.1: Provider Guide
 
 As a provider, you can publish your data offers via the connector front end.
 
-1. Select `Create Data Offer` and complete all relevant fields. A detailed breakdown of the Kafka configuration fields is available [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#kafka).
+1. Select `Create Data Offer` and complete all relevant fields. TBD
+
+
+A detailed breakdown of the Kafka configuration fields is available [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#kafka).
 
 <a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img width=250 alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
 
@@ -78,7 +81,7 @@ The MDS will in the near future implement group claims which can replace manual 
 
 4. Open the `Manual approvals` tab to review and manage incoming consumer requests.
 
-## Step 3b: Consumer Kafka Guide
+## Step 3.1.2: Consumer Kafka Guide
 
 1. Search for relevant offers in the catalog (e.g., filter by the keyword "ROMO").
 
@@ -111,6 +114,8 @@ The MDS will in the near future implement group claims which can replace manual 
 10. The provisioned Kafka topic is now accessible in your client. All relevant configuration details can be found under the `EDRs` tab.
 
 **Note**: There is no need to repeat this step as long as the credentials for Kafka cluster access remain valid. Please avoid running scripts with short retry intervals here.
+
+## Step 3.1.3: HTTP Provider Guide
 
 ## Useful Links
 
