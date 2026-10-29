@@ -53,7 +53,7 @@ If you are using CaaS, you must also contact our provider to allowlist [external
 
 2. Enter the general metadata for your asset.
 
-As a DFRS participant, please apply the tag `DFRS` to categorize your offer. If you are serving data via Kafka, we also recommend adding the tag `Kafka` or explicitly stating this in the asset description.
+As a DFRS participant, please apply the tag `DFRS` to label your offer. If you are serving data via Kafka, we also recommend adding the tag `Kafka` or explicitly stating this in the asset description.
 
 Click `Show advanced fields` to reveal additional metadata options. We recommend completing as many optional attributes as possible so that potential consumers can discover your offer more easily.
 
