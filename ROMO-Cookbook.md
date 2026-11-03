@@ -52,14 +52,17 @@ Then you can access the CaaS frontend by clicking on the symbol in the column **
 
 As a provider, you can publish your data offers via the connector front end.
 
-1. Select `Create Data Offer` and complete all relevant fields. TBD
+1. Select `Create Data Offer` and complete all relevant fields. 
 
+Select `REST-API Endpoint` if you are planning to use a REST-API method.
 
-A detailed breakdown of the Kafka configuration fields is available [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#kafka).
+Select `Kafka Streaming` if you are planning to use Kafka.
+
+**Note: **A detailed breakdown of the Kafka configuration fields is available [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#kafka).
 
 <a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img width=250 alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
 
-If you are using CaaS, you must also contact our provider to allowlist [external OAuthBearer token/JWKS endpoint URLs](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#oauthbearer-allowed-urls).
+If you are using CaaS, you must also contact our provider to allow [external OAuthBearer token/JWKS endpoint URLs](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#oauthbearer-allowed-urls).
 
 2. Enter the general metadata for your asset.
 
@@ -117,7 +120,7 @@ The MDS will in the near future implement group claims which can replace manual 
 
 **Note**: There is no need to repeat this step as long as the credentials for Kafka cluster access remain valid. Please avoid running scripts with short retry intervals here.
 
-## Step 3.1.3: HTTP Provider Guide
+## Step 3.1.3: HTTP Consumer Guide
 
 ## Useful Links
 
