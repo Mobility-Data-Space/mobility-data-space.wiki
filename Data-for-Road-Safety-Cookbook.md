@@ -75,9 +75,9 @@ Once the DFRS group structure within MDS is fully established, automated group p
 
 ## Step 3b: Consumer Kafka Guide
 
-1. Search for relevant offers in the catalog (e.g., filter by the keyword "DFRS").
+1. Search for relevant offers in the catalog (e.g., filter by the keyword "DFRS") and copy a provider connector endpoint from the `Provider and Conditions` tab .
 
-2. Initiate contract negotiation: Navigate to the `Catalog Browser` tab and enter the provider connector address.
+2. Initiate contract negotiation: Navigate to the `Catalog Browser` tab and enter the provider connector endpoint.
 
 <a href="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967"><img width=250 alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" /></a>
 
