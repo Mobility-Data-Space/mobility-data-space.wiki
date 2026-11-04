@@ -86,9 +86,9 @@ The MDS will in the near future implement group claims which can replace manual 
 
 ## Step 3.2.1: Consumer Kafka Guide
 
-1. Search for relevant offers in the catalog (e.g., filter by the keyword "ROMO").
+1. Search for relevant offers in the catalog (e.g., filter by the keyword "ROMO")  and copy a provider connector endpoint from the `Provider and Conditions` tab .
 
-2. Initiate contract negotiation: Navigate to the `Catalog Browser` tab and enter the provider connector address.
+2. Initiate contract negotiation: Navigate to the `Catalog Browser` tab and enter the provider connector endpoint.
 
 <a href="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967"><img width=250 alt="catalog browser" src="https://github.com/user-attachments/assets/ae8252ba-20c2-4b13-afb4-bee48c519967" /></a>
 
@@ -122,11 +122,11 @@ The MDS will in the near future implement group claims which can replace manual 
 
 As a consumer, you can receive data via HTTP REST-API using either a **Push** or a **Pull** transfer.
 
-1. Find relevant offers in the MDS catalog (e.g., search for the tag `ROMO`) and copy the provider connector endpoint from the `Provider and Conditions` tab .
+1. Find relevant offers in the MDS catalog (e.g., search for the tag `ROMO`) and copy a provider connector endpoint from the `Provider and Conditions` tab .
 2. Negotiate the contract:
    * Select the **Catalog Browser** tab on the connector UI and enter the provider connector endpoint.
    * Select the relevant asset and click on **Negotiate**.
-   * Confirm that you agree with the provider's terms and conditions. The provider will now receive your request for manual approval.
+   * Confirm that you agree with the provider's terms and conditions. The provider will now receive your request for manual approval. Because the system does not dispatch automated notifications, we recommend sending a brief note directly to your provider contact to accelerate the approval process.
 3. After approval by the provider, go to the **Contract Agreements** tab to find the negotiated contract.
 4. Select the contract and click on the **Transfer** button.
 
