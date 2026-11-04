@@ -74,53 +74,6 @@ If you don't provide a callback address you will get an EDR from the provider (v
 
 <img width="751" height="784" alt="Bildschirmfoto 2025-12-01 um 11 52 05" src="https://github.com/user-attachments/assets/268baefb-d7e1-4e5b-a903-0d865f07b346" />
 
-### Amazon S3
-
-For S3-based assets, a transfer allows the consumer to retrieve one or multiple objects from the configured S3 bucket. Please select `Amazon S3` option. 
-Fill in the fields shown in the transfer dialog:
-
-- **Multiple S3 Objects**  
-  Enable this option if the transfer should include more than one object from the bucket.
-- **Region \***  
-  The AWS region where the S3 bucket is located.
-- **Bucket Name \***  
-  The name of the bucket that contains the S3 object(s).
-- **Object Name**  
-  The exact file to be retrieved during the transfer.  
-  Required when *Multiple S3 Objects* is not selected.
-- **Folder Name**  
-  Used when *Multiple S3 Objects* is enabled.  
-  Defines the folder/prefix inside the bucket from which objects will be retrieved.
-- **Keyname**  
-  Optional. Reference to S3-related client properties stored in your environment.
-
-During an S3 transfer, the connector fetches the selected object or all objects under the specified folder and provides them to the consumer.
-
-<img width="751" height="784" alt="Bildschirmfoto 2025-12-01 um 11 48 30" src="https://github.com/user-attachments/assets/4da249cd-2aaa-47cd-83aa-799f626e523f" />
-
-### Azure Blob Storage
-
-For Azure Blob–based assets, the transfer retrieves one or multiple blobs from the configured Azure Storage account. Please select `Azure Blob Storage` option. 
-
-- **Multiple Azure Blobs**  
-  Enable this option if the transfer should include multiple blobs from the same container.
-- **Container \***  
-  The Azure Blob container that holds the blob(s) to be retrieved.
-- **Account \***  
-  The name of the Azure Storage account that contains the container.
-- **Folder Name**  
-  Used when *Multiple Azure Blobs* is enabled.  
-  Defines the prefix/folder inside the container from which blobs will be retrieved.
-- **Blob Name**  
-  Required when *Multiple Azure Blobs* is not selected.  
-  Specifies the exact blob to be transferred.
-- **Keyname \***  
-  A required reference to Azure Blob client properties stored in your environment.
-
-During the transfer, the connector fetches the blob or blobs from the container and makes them available to the consumer.
-
-<img width="751" height="784" alt="Bildschirmfoto 2025-12-01 um 11 53 18" src="https://github.com/user-attachments/assets/f443cddf-2c94-4b67-a478-d18448511977" />
-
 ### Transfer history
 
 The `Transfer History` tab provides a list of all incoming and outgoing data transfers that were started with this Connector.
