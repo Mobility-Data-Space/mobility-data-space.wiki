@@ -1,8 +1,6 @@
 # Data offer types
 
 * REST-API Endpoint.  The data will be provided from your backend to the consumer using [PULL or PUSH flow](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md#push-vs-pull-flows).
-* Amazon S3
-* Azure Blob Storage
 * Apache Kafka. Your connector allows your Kafka cluster to stream data to a consumer Kafka client.
 * Data offer on request (without data source). 
 
@@ -40,51 +38,6 @@ Please select the `Kafka Streaming` option and fill in the required fields to co
 - **Admin Properties Key \***  
   Points to the additional Kafka client properties (e.g., security configs) stored in your environment.
 <img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 15 40" src="https://github.com/user-attachments/assets/1c267de8-2218-4cda-8bdb-b08c83297c4f" />
-
-### Amazon S3
-
-Please select the **`Amazon S3`** option and fill in the required fields to configure your S3 data source.
-
-- **Multiple S3 Objects**  
-  Enable this option if you want to expose multiple objects from the same bucket.  
-  When enabled, you must provide an **Object Prefix** instead of a single object name.
-- **Region \***  
-  The AWS region where the S3 bucket is located (e.g., `eu-central-1`).
-- **Bucket Name \***  
-  The name of the S3 bucket that contains your data.
-- **Object Name \***  
-  Required when *Multiple S3 Objects* is **not** selected.  
-  Defines the exact S3 object (file) that will be shared with the consumer.
-- **Object Prefix**  
-  Required when *Multiple S3 Objects* **is** selected.  
-  Defines the folder/prefix inside the bucket from which all matching objects will be exposed.
-- **Keyname**  
-  Optional reference to additional S3-related client properties stored in your environment.
-
-This option is suitable for providing either a single S3 object (file) or multiple objects under the same prefix.
-<img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 54 09" src="https://github.com/user-attachments/assets/cbaff92c-7bb6-479c-8b6c-09555e79c065" />
-
-### Azure Blob Storage
-Please select the **`Azure Blob Storage`** option and fill in the required fields to configure your Azure data source.
-
-- **Multiple Azure Blobs**  
-  Enable this option if you want to expose multiple blobs from the same container.  
-  When enabled, you must provide a **Blob Prefix** instead of a single blob name.
-- **Container \***  
-  The Azure Blob container that holds your data.
-- **Account \***  
-  The name of the Azure Storage account where the container is located.
-- **Blob Name**  
-  Required when *Multiple Azure Blobs* is **not** selected.  
-  Specifies the exact blob (file) to be shared.
-- **Blob Prefix**  
-  Required when *Multiple Azure Blobs* **is** selected.  
-  Defines the folder/prefix inside the container from which all matching blobs will be exposed.
-- **Keyname \***  
-  A required reference to additional Azure Blob client properties stored in your environment.
-
-This option is suitable for providing either a single blob or multiple blobs under the same prefix within a container.
-<img width="700" height="400" alt="Bildschirmfoto 2025-12-01 um 09 59 19" src="https://github.com/user-attachments/assets/49da8a57-e4c4-44c3-a0b0-aaf628582475" />
 
 ### Data offer on request
 
