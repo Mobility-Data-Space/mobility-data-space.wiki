@@ -30,7 +30,7 @@ Depending on your role (Provider or Consumer) and chosen transfer mode, your tec
 
 ## Step 1: Portal Registration
 
-If your organisation is a ROMO participant, but not registered in the MDS Portal yet, please contact our [Community Team](community@mobility-dataspace.eu) and [follow the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). 
+If your organisation is a ROMO participant, but not registered in the MDS Portal yet, please contact our [Community Team](community@mobility-dataspace.eu) and [follow the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). Please note that invitation links **expire after 12 hours.**
 
 If your organisation is already registered in the MDS Portal, the Admin can register further users by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend granting your colleagues [Admin or Key User rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) to allow them to work with Connector-as-a-Service (CaaS).
 
@@ -120,14 +120,45 @@ The MDS will in the near future implement group claims which can replace manual 
 
 **Note**: There is no need to repeat this step as long as the credentials for Kafka cluster access remain valid. Please avoid running scripts with short retry intervals here.
 
-## Step 3.1.3: HTTP Consumer Guide
+## Step 3.1.3: Consumer HTTP REST-API Guide
+
+As a consumer, you can receive data via HTTP REST-API using either a **Push** or a **Pull** transfer.
+
+1. Find relevant offers in the MDS catalog (e.g., search for the tag `ROMO`) and copy the provider connector endpoint from the `Provider and Conditions` tab .
+2. Negotiate the contract:
+   * Select the **Catalog Browser** tab on the connector UI and enter the provider connector endpoint.
+   * Select the relevant asset and click on **Negotiate**.
+   * Confirm that you agree with the provider's terms and conditions. The provider will now receive your request for manual approval.
+3. After approval by the provider, go to the **Contract Agreements** tab to find the negotiated contract.
+4. Select the contract and click on the **Transfer** button.
+
+As a consumer, you can receive data pushed directly to your own endpoint using the connector frontend.
+
+### Option A: Push Transfer
+In a **Push** transfer, the provider sends the data directly to the consumer’s endpoint. To initiate a Push transfer, fill in the following fields:
+
+* **Type:** The transfer type: REST-API Endpoint.
+* **Method:** The HTTP method used to send the data (e.g., `POST`).
+* **Base URL \*:** The consumer’s endpoint that will receive the pushed data. This field is mandatory.
+* **Headers / Authentication:** If your data-sink is protected by, for example, required headers or authentication, these can also be added in here.
+
+Click to start the transfer. The provider's connector will push data directly to your configured endpoint.
+
+### Option B: Pull Transfer
+In a **Pull** transfer, the consumer retrieves the data from the provider. Pull is typically used when the consumer initiates the data request and the provider exposes an endpoint where the data can be retrieved.
+
+**Note:** Only the first part of the two-step pull process is supported through the frontend.
+
+1. Select the transfer type **REST-API Endpoint**.
+2. Activate the checkbox **Data address PULL**:
+   * Check this box to switch the transfer mode to Pull and start the transfer.
+3. As an answer, you will receive an **EDR (Endpoint Data Reference)** from the provider, which contains the provider's endpoint and an authorization token (if authorization is needed). These are available under the **EDRs** tab in the connector UI.
+4. **Final Step:** The final step to actively retrieve the data using the EDR credentials can be done using the [Management API](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/http-data.md#3-data-retrieval).
 
 ## Useful Links
 
 * [How to deploy the connector on-premise?](https://github.com/Mobility-Data-Space/mds-edc/tree/main#deployment)
 * [How to use CaaS API without frontend?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API)
-* [Which data offer types other than Kafka streaming are available?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#data-offer-wizard)
-* [How to consume data using other transfer modes than Kafka?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Consume-data#data-transfer)
 * [Process flows for different data transfer modes](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md)
 * [Which policies are available besides manual approval?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#policies)
 * [Description of the MDS Kafka extension](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md)
