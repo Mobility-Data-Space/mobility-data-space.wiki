@@ -1,6 +1,10 @@
 # DFRS Cookbook for First Movers
 
-This cookbook serves as a guide for a standard implementation aligned with **the requirements of the DFRS Tech Group**. We recommend using **Connector-as-a-Service** (CaaS) with **front-end** functionality, **Kafka streaming** as the data transfer mode, and (for first movers) **manual approval** as the access-control mechanism.
+This cookbook serves as a practical guide for onboarding and sharing road safety data within the DFRS project hosted on the Mobility Data Space (MDS).
+
+Currently, we recommend to rely on a **Connector-as-a-Service (CaaS)** with a web frontend and on **Kafka Streaming** as transfer mode.
+
+For access control, we currently recommend to rely on **manual approval** so providers maintain full, direct control over their data offers. Please note that manual approval is a temporary mechanism for first movers: starting in early 2027, DFRS and MDS will transition to **decentralized identities and group management with group policies**.
 
 Alternative data-sharing setups are also available. The connector can be deployed on-premises, or you can interact directly with the CaaS API (the management API) without using the CaaS front end. You can also select alternative data transfer modes and policy configurations. For details on these variations, see the section [Useful Links](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#useful-links). The MDS team is happy to provide tailored support upon request.
 
@@ -14,18 +18,23 @@ To keep this guide concise, inline image previews are embedded throughout the te
 
 - **Step 3b: [Consumer Kafka Guide](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Data-For-Road-Safety-Cookbook#step-3b-consumer-kafka-guide)**
 
-**Prerequisites:** 
-1. Your organization has signed the MDS Participant Agreement.
+## Prerequisites
 
-2. (For the Kafka approach) You have an active Kafka cluster accessible via the internet (for providers) or a configured Kafka client (for consumers).
+Before getting started, ensure the following requirements are met:
 
-## Step 1: Portal Registration
+### 1. General & Organizational Requirements
+* **MDS Participation:** Your organization has signed the MDS participant agreement and is registered as a participant in the Mobility Data Space.
 
-If your organization is a DFRS participant but **not yet registered** in the MDS Portal, please contact our [Community Team](mailto:community@mobility-dataspace.eu) and follow [the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). 
+### 2. Technical Infrastructure Requirements
 
-If your organization is already registered in the MDS Portal, your administrator can add additional team members by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend granting your colleagues [Admin or Key User rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) so they can work with Connector-as-a-Service (CaaS). 
+Depending on your role (Provider or Consumer), your technical infrastructure must fulfill the following criteria:
 
-Feel free to contact our [Technical Support Team](mailto:technik@mobility-dataspace.eu) or simply [open an issue](https://github.com/Mobility-Data-Space/mds-edc/issues) if you encounter any difficulties during this or subsequent steps.
+* **For Kafka Streaming Mode:**
+  * **Consumers:** A functional Kafka client capable of connecting to internet-accessible endpoints.
+  * **Providers (Kafka Configuration):** An up-and-running Kafka cluster accessible from the internet, meeting the following specifications:
+    * Kafka broker configured with **SASL_PLAINTEXT** and **OAUTHBEARER** support.
+    * Integrated **OIDC provider** for client registration and token validation.
+    * **Kafka ACLs** enabled on the broker level for fine-grained topic access control.
 
 ## Step 2: CaaS Ordering
 
