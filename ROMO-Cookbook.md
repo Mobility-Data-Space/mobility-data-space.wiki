@@ -1,5 +1,3 @@
-# WORK IN PROGRESS
-
 This cookbook serves as a practical guide for onboarding and sharing road safety data within the ROMO project hosted on the Mobility Data Space (MDS).
 
 Currently, we recommend to rely on a **Connector-as-a-Service (CaaS)** with a web frontend. For data exchange, two transfer modes are supported: **Kafka Streaming** and **HTTP REST-API**.
@@ -86,7 +84,7 @@ The MDS will in the near future implement group claims which can replace manual 
 
 4. Open the `Manual approvals` tab to review and manage incoming consumer requests.
 
-## Step 3.1.2: Consumer Kafka Guide
+## Step 3.2.1: Consumer Kafka Guide
 
 1. Search for relevant offers in the catalog (e.g., filter by the keyword "ROMO").
 
@@ -120,7 +118,7 @@ The MDS will in the near future implement group claims which can replace manual 
 
 **Note**: There is no need to repeat this step as long as the credentials for Kafka cluster access remain valid. Please avoid running scripts with short retry intervals here.
 
-## Step 3.1.3: Consumer HTTP REST-API Guide
+## Step 3.2.2: Consumer HTTP REST-API Guide
 
 As a consumer, you can receive data via HTTP REST-API using either a **Push** or a **Pull** transfer.
 
@@ -159,6 +157,6 @@ In a **Pull** transfer, the consumer retrieves the data from the provider. Pull 
 
 * [How to deploy the connector on-premise?](https://github.com/Mobility-Data-Space/mds-edc/tree/main#deployment)
 * [How to use CaaS API without frontend?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Access-to-API)
-* [Process flows for different data transfer modes](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md)
+* [Process flows for different data transfer modes, especially PUSH and PULL](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/README.md)
 * [Which policies are available besides manual approval?](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#policies)
 * [Description of the MDS Kafka extension](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md)
