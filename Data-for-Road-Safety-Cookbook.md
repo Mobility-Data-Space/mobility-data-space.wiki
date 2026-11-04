@@ -21,7 +21,7 @@ To keep this guide concise, inline image previews are embedded throughout the te
 
 ## Step 1: Portal Registration
 
-If your organization is a DFRS participant but **not yet registered** in the MDS Portal, please contact our [Community Team](mailto:community@mobility-dataspace.eu) and follow [the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). Please do not use the self-registration option. 
+If your organization is a DFRS participant but **not yet registered** in the MDS Portal, please contact our [Community Team](mailto:community@mobility-dataspace.eu) and follow [the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). 
 
 If your organization is already registered in the MDS Portal, your administrator can add additional team members by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend granting your colleagues [Admin or Key User rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) so they can work with Connector-as-a-Service (CaaS). 
 
