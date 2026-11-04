@@ -1,4 +1,4 @@
-This cookbook serves as a practical guide for onboarding and sharing road safety data within the ROMO project hosted on the Mobility Data Space (MDS).
+"This cookbook serves as a practical guide for onboarding and sharing data on road safety and asset management within the ROMO project hosted on the Mobility Data Space (MDS).
 
 Currently, we recommend to rely on a **Connector-as-a-Service (CaaS)** with a web frontend. For data exchange, two transfer modes are supported: **Kafka Streaming** and **HTTP REST-API**.
 
