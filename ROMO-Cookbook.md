@@ -30,7 +30,7 @@ Depending on your role (Provider or Consumer) and chosen transfer mode, your tec
 
 ## Step 1: Portal Registration
 
-If your organisation is a ROMO participant, but not registered in the MDS Portal yet, please contact our [Community Team](community@mobility-dataspace.eu) and [follow the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). Please do not use the self-registration option.
+If your organisation is a ROMO participant, but not registered in the MDS Portal yet, please contact our [Community Team](community@mobility-dataspace.eu) and [follow the registration process](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#invitation). 
 
 If your organisation is already registered in the MDS Portal, the Admin can register further users by [inviting them](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Administration#user-management). We recommend granting your colleagues [Admin or Key User rights](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Registration-in-MDS-Portal#roles--rights) to allow them to work with Connector-as-a-Service (CaaS).
 
@@ -62,11 +62,11 @@ Select `Kafka Streaming` if you are planning to use Kafka.
 
 <a href="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822"><img width=250 alt="Kafka" src="https://github.com/user-attachments/assets/51d4c1aa-5295-4610-98b9-22b1335ab822" /></a>
 
-If you are using CaaS, you must also contact our provider to allow [external OAuthBearer token/JWKS endpoint URLs](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#oauthbearer-allowed-urls).
+If you are using CaaS for Kafka Streaming, you must also contact our provider to allow [external OAuthBearer token/JWKS endpoint URLs](https://github.com/Mobility-Data-Space/mds-edc/blob/main/docs/usage/mds_transfer_modes/kafka.md#oauthbearer-allowed-urls).
 
 2. Enter the general metadata for your asset.
 
-As a ROMO participant, please apply the tag `ROMO` to label your offer. If you are serving data via Kafka, we also recommend adding the tag `Kafka` or explicitly stating this in the asset description.
+As a ROMO participant, please apply the tag `ROMO` to label your offer. If you are providing data via Kafka, we also recommend adding the tag `Kafka` or explicitly stating this in the asset description.
 
 Click `Show advanced fields` to reveal additional metadata options. We recommend completing as many optional attributes as possible so that potential consumers can discover your offer more easily.
 
@@ -74,7 +74,7 @@ Click `Show advanced fields` to reveal additional metadata options. We recommend
 
 Detailed explanations for each metadata attribute are documented [here](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Asset-Attributes).
 
-**Note:** If you spot typos or wish to append information after publishing, existing assets remain [editable](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#editing-and-deleting-of-data-offers-and-assets). However, this feature is not intended for sweeping revisions. If you need to make fundamental changes to the data offer or its scope, please publish a new asset and retire the previous one.
+**Note:** If you spot typos or wish to append information after publishing, existing assets remain [editable](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#editing-and-deleting-of-data-offers-and-assets). However, this feature is not intended for sweeping revisions. If you need to make fundamental changes to the data offer or its scope, please publish a new asset and delete the previous one.
 
 3. For early adopters, we strongly recommend applying an unrestricted policy combined with the **[manual approval feature](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/Offer-data#manual-approval)**.
 
@@ -82,7 +82,7 @@ Detailed explanations for each metadata attribute are documented [here](https://
 
 This ensures providers retain end-to-end control over their data offerings, allowing each inbound request from ROMO consumers to be reviewed and approved manually.
 
-The MDS will in the near future implement group claims which can replace manual approvals.
+The MDS will in the near future implement group claims which can replace manual approvals, however it will be possible to use both restrictions together.
 
 4. Open the `Manual approvals` tab to review and manage incoming consumer requests.
 
