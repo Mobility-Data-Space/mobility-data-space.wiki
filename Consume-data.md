@@ -40,8 +40,6 @@ To initiate a Push transfer, fill in the following fields:
 - **Base URL \***  
   The consumer’s endpoint that will receive the pushed data.  
   This field is mandatory.
-- **Path**  
-  Optional URL path appended to the Base URL.
 
 If your data-sink is protected by, for example, required headers or authentification, these can also be added in here.
 
