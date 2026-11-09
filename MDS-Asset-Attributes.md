@@ -12,10 +12,10 @@
 | Publisher |  0..1  | URL | Homepage of the participant who makes the dataset available within the MDS | https://mobility-dataspace.eu/ |
 | Organization |  1  | String | Legal name of the participant who makes the dataset available within the MDS | DRM GmbH |
 | Standard licence |  0..1  | URL | License under which is the dataset available | https://www.govdata.de/dl-de/by-2-0 |
-| Data Category |  1  |  Enumeration | Vordefined [MDS Data Category](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#data-category) | Traffic Flow Information |
-| Data Subcategory |  0..1  |  Enumeration | Vordefined [MDS Data Subcategory](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#data-subcategory) | Realtime Traffic Flow Data |
+| Data Category |  1  |  Enumeration | Vordefined [MDS Data Category](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#data-category) | Real-Time Traffic Data |
+| Data Subcategory |  0..1  |  Enumeration | Vordefined [MDS Data Subcategory](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#data-subcategory) | Traffic Volume |
 | Data Model |  0..1  |  String | Mobility Data Standard (e.g. DATEX II, TPEG) | Proprietary |
-| Transport Mode |  0..1  |  Enumeration | Vordefined [Transport Mode](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#transport-mode) | Road |
+| Transport Mode |  0..1  |  Enumeration | Vordefined [Transport Mode](https://github.com/Mobility-Data-Space/mobility-data-space/wiki/MDS-Ontology#transport-mode) | Car |
 | Geo Reference Model |  0..1  |  String | Geo Referencing Method (e.g. OpenLR) | GeoJSON |
 | Sovereign |  0..1  |  String | Legal name of the owner of the dataset | LGV Hamburg |
 | Data update frequency |  0..1  |  String | How often is the dataset updated. | Every 5 min. |
