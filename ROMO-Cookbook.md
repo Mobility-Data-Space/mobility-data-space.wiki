@@ -137,7 +137,7 @@ In a **Push** transfer, the provider sends the data directly to the consumer’s
 
 * **Type:** The transfer type: REST-API Endpoint.
 * **Method:** The HTTP method used to send the data (e.g., `POST`).
-* **Base URL \*:** The consumer’s endpoint that will receive the pushed data. This field is mandatory.
+* **Base URL:** The consumer’s endpoint that will receive the pushed data. This field is mandatory.
 * **Headers / Authentication:** If your data-sink is protected by, for example, required headers or authentication, these can also be added in here.
 
 Click to start the transfer. The provider's connector will push data directly to your configured endpoint.
