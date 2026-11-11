@@ -127,6 +127,9 @@ As a consumer, you can receive data via HTTP REST-API using either a **Push** or
    * Select the **Catalog Browser** tab on the connector UI and enter the provider connector endpoint.
    * Select the relevant asset and click on **Negotiate**.
    * Confirm that you agree with the provider's terms and conditions. The provider will now receive your request for manual approval. Because the system does not dispatch automated notifications, we recommend sending a brief note directly to your provider contact to accelerate the approval process.
+
+**Note:** Please avoid submitting duplicate requests and wait for the provider's confirmation. You can track the status of your request at any time under the `Contract Negotiations` tab; it will remain in `REQUESTED` status until approved.
+ 
 3. After approval by the provider, go to the **Contract Agreements** tab to find the negotiated contract.
 4. Select the contract and click on the **Transfer** button.
 
